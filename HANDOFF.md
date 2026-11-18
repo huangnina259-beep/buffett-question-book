@@ -1,3 +1,80 @@
+# Runtime candidate — 2026-11-18
+
+This is an isolated candidate, not the currently deployed website. The hosted owner-private Site was checked on 18 November and remains version 6, environment revision 5, with the old Qwen model and an absolute 9-call trial allocation. The official Sites source helper's credential-input step was rejected by automatic approval policy in this session; no source upload or environment mutation was made.
+
+The user's 14 November instruction supersedes the old 20-call/CNY5 authorization ceiling below. Existing MarsAPI resources may be used for necessary quality work with finite operational allocations and durable accounting. It does not authorize new services, recharging or an unlimited task. Domestic models available in this account are the current scope.
+
+## What changed
+
+- Planner, writer and source editor now have separate explicit model/timeout/token profiles. Default requests omit forced JSON and provider-specific thinking flags. Exact model names must match the checked catalog; a new pricing alias requires paired conservative reservation rates, explicitly distinguished from billing.
+- `SOURCE_EDITOR_ENABLED=true` opts into a source-editing candidate: planner → bounded original-source retrieval → raw draft → source edit → final structure/citation validation. The legacy binary-review path remains available. Editing is an AI process, not proof of semantic accuracy. A failed editor or invalid final answer is withheld, with no automatic model retry.
+- Each actual stage reserves separately against the same permanent budget ID. Larger explicit finite ceilings preserve historical counters. Unknown usage stays unknown. Private diagnostics retain bounded drafts and edited responses for replay; API responses/history exclude them.
+- `/api/session` advertises the configured total wait bound. The browser follows that bound (capped 420 seconds) instead of aborting every request at 150 seconds. The first POST still waits for generation; this is not a durable background queue or latency promise.
+- A failed cached question can be retried by an explicit new submission. The original failed job and its charges remain; the same submission ID only replays/polls, while processing and successful base jobs retain deduplication. Separate new retry submissions are separate charged attempts. This change passed focused mocked state tests after the five recorded live requests; it has not had another paid hosted test.
+- The actual-loopback harness in `diagnostics/local-http-acceptance.mjs` submits one new question, tests duplicate handling, exact replay and history restoration, and records timings without cookies/CSRF. It calls real inference only when explicitly run against a configured local Worker.
+
+## Verification
+
+TypeScript, production build, 54 mocked backend scenarios, 28 mocked transport cases and the source-editor input/composition check passed. These verify implementation, not source fidelity. Actual HTTP and independent source audits are recorded separately in the dated candidate assessment. No schema migration beyond the existing 0000–0002 set was added.
+
+## Actual requests and remaining defects
+
+The [18 November assessment](diagnostics/model-quality-2026-11-18.json) records five actual local Worker requests: two generated answers, two writer timeouts and one quotation-validation rejection. The two generated answers took **129.736s and143.130s**. Independent source review did not accept either unchanged: one narrowed the owner-earnings formula and inferred unresolved attribution; the other compared total business value directly with a share price. Successful duplicate/replay/history checks establish request behavior, not answer quality.
+
+The quotation rejection exposed a real parser boundary defect (`'restricted'—...`). Version3.11 recognizes a closing straight quote before an em/en dash while still requiring exact wording in a cited original. The unchanged failed output now passes mechanical replay, but contains separate formula errors and remains unapproved. Do not publish it as a repaired answer.
+
+The first four Worker runs actually used MiniMax-M3-W8A8 as writer. Editing ignored local `.dev.vars` did not hot reload that process. The fifth run used DeepSeek-V4-Flash only after an explicit restart, confirmed by persisted stage profiles. Files named `deepseek-http-valuation` preserve a misleading original experiment label; the correction is retained with the fixtures. This was not a controlled model comparison.
+
+The full offline runner is **not green**: four of nine direct, unplanned essential-passage retrieval cases fail. An isolated HEAD/current comparison reproduces identical failures and selected contexts in both, establishing that they predate this patch. No fixtures or assertions were loosened. Query planning can change the selected sources, but does not turn this raw-retrieval gate into a pass.
+
+The isolated source-editor experiments used5 provider calls, and actual Worker requests used13 more. The permanent local counter was carried forward from11 to24 attempts; five isolated editor calls have their own durable record. Some calls have unknown token usage, and conservative reservations are not verified bills. The old ledger file was unchanged. Local test processes were stopped and the ephemeral build credential removed; no live keys or session databases are included in Git.
+
+The sections below are historical records. Their old allocation restrictions, model parameters and validation counts are not the current candidate configuration.
+
+---
+
+# Repair status — 2026-11-13
+
+**Not ready for release: no free-form answer in the new local experiment passed independent source review.** This branch contains concrete retrieval/parser fixes and private diagnostics. The hosted owner-private Site remains version 6 (`a9267cfed1468743983ac05c5b9500532613b65b`); these later changes have not been deployed. Source publication was blocked by automatic approval of the official Sites helper credential input. GitHub delivery is separate from Site deployment.
+
+## What was reproduced and fixed
+
+- The imported source index contains 3,219 complete contexts from 117 sources. This is the eligible imported collection, not all Buffett material or a complete semantic audit.
+- Actual provider response to `how to pick up stocks` returned **five valid search variants**. The four-query parser rejected the whole question before retrieval. The parser now validates every variant, deduplicates, and keeps a bounded four-query/600-character prefix. Unknown keys, invalid types, URLs and malformed plans are still rejected. The captured response is a permanent offline regression.
+- Fused lexical ranking could drop a separate planned facet. Selection now first represents each normalized planned query with an eligible complete context, then fills from fused ranking. Six-context/42,000-character bounds, overlap handling, source limits and mandatory companion qualifications remain. Retrieval has its own cache version. All 22 raw/unplanned fixture results remain unchanged; this is not a new held-out semantic success rate.
+- A real rejected draft added a financial rule absent from its sources. The writer prompt no longer supplies financial-rule examples as apparent answer content; it now emphasizes exact sentence citations, original decision/object, uncertainty, historical conditions and unresolved attribution. This is a mitigation, not verified general reliability.
+- Private `generation_jobs.diagnostics_json` retains bounded parsed plans, selected source IDs, draft, review verdict and stage usage. It is never returned by POST, polling or history. Apply the additive migration `0002_private_generation_diagnostics.sql` before serving the updated schema; historical failures cannot be reconstructed.
+
+## Evidence that still blocks acceptance
+
+The complete concise run record is [core-reproduction-2026-11-13.json](diagnostics/fixtures/core-reproduction-2026-11-13.json). Provider thinking/headers/credentials are not included.
+
+1. Baseline: 32.9 seconds, three real calls, rejected for an unsupported growth/capital-return rule.
+2. First candidate: 25.2 seconds, three real calls, automated `supported:true`, **independent review rejected** the manager-selection-to-stock-selection transfer and missing exact citations. This must not be advertised as a successful answer.
+3. Stricter review: the provider returned 33 issue entries, including supported statements and self-discussion, despite a 12-entry bound. Parser rejected the result. This is evidence of model/output-contract instability, not a useful validated verdict.
+4. Later writer replay timed out at 60 seconds. An explicit no-thinking experiment completed writing in 16.683 seconds but failed exact quotation checks; the no-thinking setting was **not** adopted.
+
+Do not infer all these failures are retrieval misses, turn off grounding, publish a withheld draft, or accept the model's `supported:true` as sufficient evidence. Per-query coverage also does not prove that the top lexical hit answers the facet: the saved valuation query still prefers a Berkshire-securities component discussion over a general cash-flow calculation.
+
+## Validation and deployment
+
+TypeScript, production build, 40 offline backend checks, 24 response-format checks, query-plan regression and planned-coverage checks pass. These verify code behavior, not answer quality. The fresh build includes migration 0002. The old `candidate-v2.tar.gz` predates that migration and must not be deployed.
+
+No new service, larger audience or budget was authorized. To bound the local reproduction, the original shared trial was split without resetting either ledger: hosted cap 9 attempts/CNY2.5, local cap 11 attempts/CNY2.5. Hosted historical usage remains 9 attempts; local reproduction used 11. **Combined 20/20 attempts are now used**, with CNY2.753181 conservatively reserved in total (not a verified bill; some usage is unknown). Runtime environment revision 5 contains the hosted allocation. Do not silently restore the hosted cap to20: that would reuse the locally consumed allowance. Further paid experiments require a renewed bounded allocation.
+
+Useful offline commands:
+
+```sh
+node diagnostics/check-query-plan.mjs
+node diagnostics/check-planned-coverage.mjs
+node diagnostics/offline-backend-checks.mjs
+node diagnostics/flat-writer-32-checks.mjs
+```
+
+The original version-5 handoff below is historical context. Its corpus sizes, limits and pipeline do not describe this branch.
+
+---
+
 # Buffett Question Book: engineering handoff
 
 The main problem is **unreliable free-form, source-grounded answers**. A concrete failure occurs before any model call: **“how to be a great investor” retrieves zero source contexts** in the current website, even though the wider archive contains relevant material. The live site uses a small lexical index, not the full knowledge archive. Start with the [retrieval diagnosis](diagnostics/retrieval/README.md). Do not treat the seven reviewed answers, a working input box, a passing build, or a model response with citations as proof that this problem is solved.

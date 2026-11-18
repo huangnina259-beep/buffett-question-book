@@ -26,6 +26,14 @@ export type GenerationValidationResult = {
       after: string;
       referenceKey: string;
     }[];
+    /** Presentation-only removal of already-authorized, paragraph-local keys. */
+    duplicateCitationMarkers?: {
+      kind: "duplicate_citation_parenthetical_removed";
+      paragraph: string;
+      offset: number;
+      before: string;
+      referenceKeys: string[];
+    }[];
     semanticGroundingChecked: false;
   };
 };
@@ -122,7 +130,7 @@ export function parseGeneratedAnswer(raw: string, options: GenerationValidationO
     });
     // Single straight quotes are recognized only at word boundaries, so an
     // ordinary apostrophe in owner's or Buffett's is not treated as a quote.
-    unquoted = unquoted.replace(/(^|[\s(])'([^'\n]+)'(?=[\s.,;:!?)]|$)/g, (match, prefix, quotation, offset) => {
+    unquoted = unquoted.replace(/(^|[\s(])'([^'\n]+)'(?=[\s.,;:!?)—–]|$)/g, (match, prefix, quotation, offset) => {
       quotes.push({ text: quotation, start: offset + prefix.length, end: offset + match.length });
       return prefix + " ".repeat(match.length - prefix.length);
     });

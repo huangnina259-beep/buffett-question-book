@@ -1,0 +1,2022 @@
+{
+  "reviewedAt": "2026-11-18T02:57:38.024166+00:00",
+  "baselineCommit": "1e0d4598b68da41c5b770ab934f0434d21ef78a9",
+  "currentHead": "1e0d4598b68da41c5b770ab934f0434d21ef78a9",
+  "method": "Execute unmodified diagnostics/check-retrieval.mjs and its exact nine fixtures separately in isolated baseline-commit and current-working-tree snapshots using the same installed dependencies. Both scripts forbid fetch. No live planner or writer calls.",
+  "snapshotRoot": "/var/folders/r1/qykrqs814sj6qhv_yj43wr400000gn/T/buffett-retrieval-baseline-ny8secbo",
+  "networkCalls": 0,
+  "providerCalls": 0,
+  "applicationFilesEdited": false,
+  "testsOrFixturesChanged": false,
+  "scope": "Raw/unplanned retrieval only. Known passage-presence regression fixtures, not held-out or semantic answer evaluation.",
+  "fileIdentityChecks": {
+    "diagnostics/check-retrieval.mjs": {
+      "baseline": "b291cd1d7a19bfe85eb2459ecd5962eeeaa597ab39fdc0bc8448063ce3e11aa8",
+      "current": "b291cd1d7a19bfe85eb2459ecd5962eeeaa597ab39fdc0bc8448063ce3e11aa8",
+      "identical": true
+    },
+    "diagnostics/fixtures/source-hashes.json": {
+      "baseline": "058c9a77f5cf7182fcad01a221021b213df93f650ad3bd3ca7d210685fda529b",
+      "current": "058c9a77f5cf7182fcad01a221021b213df93f650ad3bd3ca7d210685fda529b",
+      "identical": true
+    },
+    "diagnostics/fixtures/archive-essential-passages.json": {
+      "baseline": "cc84126ca808eb19cc1c8a0ec3948d086a89c8cdaeb3084ac24e317c69f895d0",
+      "current": "cc84126ca808eb19cc1c8a0ec3948d086a89c8cdaeb3084ac24e317c69f895d0",
+      "identical": true
+    },
+    "lib/retrieved-evidence.ts": {
+      "baseline": "2ec7b1b7334843e7ec76037718a16872d1e5d6e65b8b6c977ac5c976b3c74c1a",
+      "current": "2ec7b1b7334843e7ec76037718a16872d1e5d6e65b8b6c977ac5c976b3c74c1a",
+      "identical": true
+    },
+    "lib/content/archive-index.json": {
+      "baseline": "b9593444f7e08430697627a114d6d76a4f0ea19c4282891ff16534b0500c801a",
+      "current": "b9593444f7e08430697627a114d6d76a4f0ea19c4282891ff16534b0500c801a",
+      "identical": true
+    },
+    "lib/content/live-evidence-packets.json": {
+      "baseline": "c23730df1c75c2f77bdcce3e67b9e43dd49e180a6d2fb46b4deab4fcd69e437e",
+      "current": "c23730df1c75c2f77bdcce3e67b9e43dd49e180a6d2fb46b4deab4fcd69e437e",
+      "identical": true
+    },
+    "lib/content/live-retrieval-index.json": {
+      "baseline": "94af8008648561f19f13f1ddfac774c2d16fd7f94eff8f4412f5530eba9fa108",
+      "current": "94af8008648561f19f13f1ddfac774c2d16fd7f94eff8f4412f5530eba9fa108",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-buffett-thanksgiving-2025.ts": {
+      "baseline": "264fb52a20593730db7f4713db96f7918a7f9a23bc2a6772002c5e8a8bdaf133",
+      "current": "264fb52a20593730db7f4713db96f7918a7f9a23bc2a6772002c5e8a8bdaf133",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-1977.ts": {
+      "baseline": "f6e6f49efccf1dac3ff13f55c348b5b495b19111fcf0502fc982346ac360da3f",
+      "current": "f6e6f49efccf1dac3ff13f55c348b5b495b19111fcf0502fc982346ac360da3f",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-1978.ts": {
+      "baseline": "edc2800dd2e754736fa77fa41e31d4382a2df44817ca89a3b0d5218840e851fd",
+      "current": "edc2800dd2e754736fa77fa41e31d4382a2df44817ca89a3b0d5218840e851fd",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-1979.ts": {
+      "baseline": "54de26209902b591c03b102905267e943e226f6067ce108095503f6237523d5a",
+      "current": "54de26209902b591c03b102905267e943e226f6067ce108095503f6237523d5a",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-1980.ts": {
+      "baseline": "2a26205fb8e34f596d2ca435765c9c64e432b510a6c7f8c6af9f4a0a9cb87868",
+      "current": "2a26205fb8e34f596d2ca435765c9c64e432b510a6c7f8c6af9f4a0a9cb87868",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-1981.ts": {
+      "baseline": "84440daee1ce6b63ff81d3a1913dd471f361e9446dd866e402d9c2ea7566593b",
+      "current": "84440daee1ce6b63ff81d3a1913dd471f361e9446dd866e402d9c2ea7566593b",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-1982.ts": {
+      "baseline": "27b2c1775e7aebecf4a39a46b789e8be05ef10dbdbf3bf2f3d72a202a92de5a8",
+      "current": "27b2c1775e7aebecf4a39a46b789e8be05ef10dbdbf3bf2f3d72a202a92de5a8",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-1983.ts": {
+      "baseline": "06adbe55726e09284c104e39f692f74a945fa4cdf6b5fc92edef57fd6b2b2066",
+      "current": "06adbe55726e09284c104e39f692f74a945fa4cdf6b5fc92edef57fd6b2b2066",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-1984.ts": {
+      "baseline": "666d127747a46440c1b32edc01e7e33492be0cad3927b4d7c9cb18ebf0efc0e2",
+      "current": "666d127747a46440c1b32edc01e7e33492be0cad3927b4d7c9cb18ebf0efc0e2",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-1985.ts": {
+      "baseline": "658e1daf24163c34e8d352d106ec8181f3d97cbbb986e2481a3f0326111b488e",
+      "current": "658e1daf24163c34e8d352d106ec8181f3d97cbbb986e2481a3f0326111b488e",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-1986.ts": {
+      "baseline": "9d484ab3f4dfa594787bcb8fa33623270a042d3f47b155c6519e415cbfd1a4d4",
+      "current": "9d484ab3f4dfa594787bcb8fa33623270a042d3f47b155c6519e415cbfd1a4d4",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-1987.ts": {
+      "baseline": "211461fc527f921c60cfea45d78a1c9f355310762913bda861c90511cb0aac9a",
+      "current": "211461fc527f921c60cfea45d78a1c9f355310762913bda861c90511cb0aac9a",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-1988.ts": {
+      "baseline": "f29cd83967e82cb068eee3668c87364e42408dbfb6e62fa34bb427547ea8d509",
+      "current": "f29cd83967e82cb068eee3668c87364e42408dbfb6e62fa34bb427547ea8d509",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-1989.ts": {
+      "baseline": "a1c345cd9feb50af39b8ef272025152e458c88b07fbaafa4f2037bf079a7f238",
+      "current": "a1c345cd9feb50af39b8ef272025152e458c88b07fbaafa4f2037bf079a7f238",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-1990.ts": {
+      "baseline": "15773103f1ab7b7e16530f8cfebfdacc20f3eef2e226174a1a8b53030bed4661",
+      "current": "15773103f1ab7b7e16530f8cfebfdacc20f3eef2e226174a1a8b53030bed4661",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-1991.ts": {
+      "baseline": "47797c358b86f75c678c81801ca9d7219a1bb2f72c92169c1a94488d920cc0a7",
+      "current": "47797c358b86f75c678c81801ca9d7219a1bb2f72c92169c1a94488d920cc0a7",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-1992.ts": {
+      "baseline": "2c76c862ea51ab181d8b3605f0d96d32904b1d8c2e249e7dc84fa263c2890d38",
+      "current": "2c76c862ea51ab181d8b3605f0d96d32904b1d8c2e249e7dc84fa263c2890d38",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-1993.ts": {
+      "baseline": "86dfb93964486b81882a3ae82606d3047ce495fab03b28097802f30c8d837af0",
+      "current": "86dfb93964486b81882a3ae82606d3047ce495fab03b28097802f30c8d837af0",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-1994.ts": {
+      "baseline": "51d39246d269ffcd7181be8dd5e14552b2fe881c8b7ddd878aa6afdc4e6be8c9",
+      "current": "51d39246d269ffcd7181be8dd5e14552b2fe881c8b7ddd878aa6afdc4e6be8c9",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-1995.ts": {
+      "baseline": "102bb8392d58b8b2eda7cf09bf8b08d8d9f8b8ac26b8ddcbfce90dfdcaa3d773",
+      "current": "102bb8392d58b8b2eda7cf09bf8b08d8d9f8b8ac26b8ddcbfce90dfdcaa3d773",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-1996.ts": {
+      "baseline": "e682ddc652e73a00a7112a534e59e740c46bb80715d81952e72e4be77ea927e2",
+      "current": "e682ddc652e73a00a7112a534e59e740c46bb80715d81952e72e4be77ea927e2",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-1997.ts": {
+      "baseline": "64115586856c653fc8fa21433d00310bf2f98e4e26848b699dff0c2f125e87c8",
+      "current": "64115586856c653fc8fa21433d00310bf2f98e4e26848b699dff0c2f125e87c8",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-1998.ts": {
+      "baseline": "ce04c801cc39f7299beb43debe446bed129bf6799c1dee02d6c6c953d9deec4b",
+      "current": "ce04c801cc39f7299beb43debe446bed129bf6799c1dee02d6c6c953d9deec4b",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-1999.ts": {
+      "baseline": "5be3a736e7bca4cf2cb365c9f697af50a34c412e0b88e773cc5d46cb6ba2eae7",
+      "current": "5be3a736e7bca4cf2cb365c9f697af50a34c412e0b88e773cc5d46cb6ba2eae7",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-2000.ts": {
+      "baseline": "8fc62de43ac2752b55d1eab214322573aade9e580031d09d5e8f4b136e69b595",
+      "current": "8fc62de43ac2752b55d1eab214322573aade9e580031d09d5e8f4b136e69b595",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-2001.ts": {
+      "baseline": "957f5ae4636edf61c8298c36c979d262dbc4b1b50b82b74d2a6dc103283b4943",
+      "current": "957f5ae4636edf61c8298c36c979d262dbc4b1b50b82b74d2a6dc103283b4943",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-2002.ts": {
+      "baseline": "c1ac9a08bde315826217106f1ddf44cdde4f4b163b324d925028282dd7976bb7",
+      "current": "c1ac9a08bde315826217106f1ddf44cdde4f4b163b324d925028282dd7976bb7",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-2003.ts": {
+      "baseline": "2e258165bf40853ab67d21a8f23671a7502259966e820fe640afaa06b1e45a46",
+      "current": "2e258165bf40853ab67d21a8f23671a7502259966e820fe640afaa06b1e45a46",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-2004.ts": {
+      "baseline": "d327ed7d6395a42362cdf93442f1d3b176ed1cabfee9b7f134a5e6a03a317f87",
+      "current": "d327ed7d6395a42362cdf93442f1d3b176ed1cabfee9b7f134a5e6a03a317f87",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-2005.ts": {
+      "baseline": "c2f868c76eb78c3cde9b6c12dc00c724faa9804a87391b8ea8d776d56362f4af",
+      "current": "c2f868c76eb78c3cde9b6c12dc00c724faa9804a87391b8ea8d776d56362f4af",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-2006.ts": {
+      "baseline": "0f38344eb385823a3a6f8fdc1184f619eb4790ce4462d6e7fbae207a62ee6a9d",
+      "current": "0f38344eb385823a3a6f8fdc1184f619eb4790ce4462d6e7fbae207a62ee6a9d",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-2007.ts": {
+      "baseline": "85b7b81f10784b1924bf1a006573c30c85cf667b3ba7af75b144035c815e0ee0",
+      "current": "85b7b81f10784b1924bf1a006573c30c85cf667b3ba7af75b144035c815e0ee0",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-2008.ts": {
+      "baseline": "f3821930afcfba8da89495909a00cf9ce7b68b42d50870e0ea4488c0bc1b6ef3",
+      "current": "f3821930afcfba8da89495909a00cf9ce7b68b42d50870e0ea4488c0bc1b6ef3",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-2009.ts": {
+      "baseline": "670e2194e656db52079117bac5385b0d5655bd90d37cc61464c6421e26d6511e",
+      "current": "670e2194e656db52079117bac5385b0d5655bd90d37cc61464c6421e26d6511e",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-2010.ts": {
+      "baseline": "677e9371fae89857988622663e6f52939c7101ce847500ab0ce8c1a6369a484c",
+      "current": "677e9371fae89857988622663e6f52939c7101ce847500ab0ce8c1a6369a484c",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-2011.ts": {
+      "baseline": "94ad93104c3dcd1180d76bcd554db7bada27e0b96f0417706ac81ce5a85cb40e",
+      "current": "94ad93104c3dcd1180d76bcd554db7bada27e0b96f0417706ac81ce5a85cb40e",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-2012.ts": {
+      "baseline": "e277b03c13336c891bc8b7f8f71c8c9d3c064ea3c893fabad3e3b2394796ffb5",
+      "current": "e277b03c13336c891bc8b7f8f71c8c9d3c064ea3c893fabad3e3b2394796ffb5",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-2013.ts": {
+      "baseline": "4665180ec2b184effc66dd1df925efc52d02cd054d0febf1a27b7f028f7f4a72",
+      "current": "4665180ec2b184effc66dd1df925efc52d02cd054d0febf1a27b7f028f7f4a72",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-2014.ts": {
+      "baseline": "8c4d65acd28cee6f4e81d6196df8e6322fb884e3fa64acfa7fc0e38f62cb161a",
+      "current": "8c4d65acd28cee6f4e81d6196df8e6322fb884e3fa64acfa7fc0e38f62cb161a",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-2015.ts": {
+      "baseline": "6fad80bae2b06a1e9277a36ace1f8ed3c377c34e6f36b561d8c927c83bf7ae74",
+      "current": "6fad80bae2b06a1e9277a36ace1f8ed3c377c34e6f36b561d8c927c83bf7ae74",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-2016.ts": {
+      "baseline": "58deca9f7c63ea395d49b51d7e2425eff3ac762c8f81c7bbf0f9840004d8f8a1",
+      "current": "58deca9f7c63ea395d49b51d7e2425eff3ac762c8f81c7bbf0f9840004d8f8a1",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-2017.ts": {
+      "baseline": "80d62941673203fb67e0c1cdb0c928922a324c5f3f8b91d32057d5422653b691",
+      "current": "80d62941673203fb67e0c1cdb0c928922a324c5f3f8b91d32057d5422653b691",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-2018.ts": {
+      "baseline": "4838e7d216f10fb10e0e91977e0b37b5cedd6384535f25eea56bc30e3810d64d",
+      "current": "4838e7d216f10fb10e0e91977e0b37b5cedd6384535f25eea56bc30e3810d64d",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-2019.ts": {
+      "baseline": "c3714aa833e571fdafafb6fdfe8b2c7a0d857cc452b2cca577efbf1ea88a1554",
+      "current": "c3714aa833e571fdafafb6fdfe8b2c7a0d857cc452b2cca577efbf1ea88a1554",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-2020.ts": {
+      "baseline": "e0805034daa918acd84b44e677e0deecc67f602649d86be302c5160f828b820b",
+      "current": "e0805034daa918acd84b44e677e0deecc67f602649d86be302c5160f828b820b",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-2021.ts": {
+      "baseline": "fef0da7833b660ab3ac7d12f4f2db0686aac903bc3199a27c271de4455731c05",
+      "current": "fef0da7833b660ab3ac7d12f4f2db0686aac903bc3199a27c271de4455731c05",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-2022.ts": {
+      "baseline": "5c5e85fb3a87aa170c39ac9b6f19f92895f8f245d603f669e0bd6acdf407f895",
+      "current": "5c5e85fb3a87aa170c39ac9b6f19f92895f8f245d603f669e0bd6acdf407f895",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-2023.ts": {
+      "baseline": "f033291a7d4a1d250540195841c6117e1d8ae5ce390ca4147978f7f613ca10e3",
+      "current": "f033291a7d4a1d250540195841c6117e1d8ae5ce390ca4147978f7f613ca10e3",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-letter-2024.ts": {
+      "baseline": "061852bf0d93f7af1266e6fc3499da8f01fc0434ffbc0c7c4628ac41815479b7",
+      "current": "061852bf0d93f7af1266e6fc3499da8f01fc0434ffbc0c7c4628ac41815479b7",
+      "identical": true
+    },
+    "lib/content/archive-shards/berkshire-owner-manual.ts": {
+      "baseline": "11f3af8af7f9e5ee59a4dc837f7472c66132b15c9f9e4defab600d94fc02be9c",
+      "current": "11f3af8af7f9e5ee59a4dc837f7472c66132b15c9f9e4defab600d94fc02be9c",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-ask-warren-2012-02-27.ts": {
+      "baseline": "f0d629393a5f317741130c17e58ab2382045f635c8dbbd4ba9609798d80f641a",
+      "current": "f0d629393a5f317741130c17e58ab2382045f635c8dbbd4ba9609798d80f641a",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-ask-warren-2013-03-04.ts": {
+      "baseline": "219a3f2e06c515875a8876fb10d5b431aa6af8ede454fa82e5bdf4a1d0d1a95c",
+      "current": "219a3f2e06c515875a8876fb10d5b431aa6af8ede454fa82e5bdf4a1d0d1a95c",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-fortune-interview-2009-09-14.ts": {
+      "baseline": "c008149a6a24e93fdd103c0b635549d450565cbfbae63a874bc644edd2fd3fcd",
+      "current": "c008149a6a24e93fdd103c0b635549d450565cbfbae63a874bc644edd2fd3fcd",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-1994-afternoon.ts": {
+      "baseline": "61c752d8f04f082b44a61c0c4e235b141b93813319998e977c6e6c75797becd2",
+      "current": "61c752d8f04f082b44a61c0c4e235b141b93813319998e977c6e6c75797becd2",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-1994-morning.ts": {
+      "baseline": "81644e6472d9d284f61f33cc70485b30040ff74f3853d3feb621256296c7ed74",
+      "current": "81644e6472d9d284f61f33cc70485b30040ff74f3853d3feb621256296c7ed74",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-1995-afternoon.ts": {
+      "baseline": "cc539c30ec49f7a987470c324d85cb9f6fa7119d0f49fe4362c09d416d804b2b",
+      "current": "cc539c30ec49f7a987470c324d85cb9f6fa7119d0f49fe4362c09d416d804b2b",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-1995-morning.ts": {
+      "baseline": "8ae0941ab8315727881a74b15c78f3636627878f0fb9cd36efdf3249046c312a",
+      "current": "8ae0941ab8315727881a74b15c78f3636627878f0fb9cd36efdf3249046c312a",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-1996-afternoon.ts": {
+      "baseline": "89d24adbd6ce188e1dfb29c2c9a16212bfdfc66394bbdee8dc6252534b87482c",
+      "current": "89d24adbd6ce188e1dfb29c2c9a16212bfdfc66394bbdee8dc6252534b87482c",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-1996-morning.ts": {
+      "baseline": "e9a7665bbeb7bd65129652a95a03f884c95d343558a8bb66ab858af10e073b0e",
+      "current": "e9a7665bbeb7bd65129652a95a03f884c95d343558a8bb66ab858af10e073b0e",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-1997-afternoon.ts": {
+      "baseline": "be85014f1649b79d16b60d35d76196ab303fb8d35de2fe4fe6216bfd7126133d",
+      "current": "be85014f1649b79d16b60d35d76196ab303fb8d35de2fe4fe6216bfd7126133d",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-1997-morning.ts": {
+      "baseline": "0f928bd953ab8db69057f6da711f3700e5907737ebffb500ef487757d8a4827b",
+      "current": "0f928bd953ab8db69057f6da711f3700e5907737ebffb500ef487757d8a4827b",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-1998-afternoon.ts": {
+      "baseline": "d12942a4121b4a25f9c656c88c32a7453240e943efd064f9ff5484f4344be3be",
+      "current": "d12942a4121b4a25f9c656c88c32a7453240e943efd064f9ff5484f4344be3be",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-1998-morning.ts": {
+      "baseline": "71e3d427ac8713c342a8210902353220490911e5f8016555d1db98568b9bb26e",
+      "current": "71e3d427ac8713c342a8210902353220490911e5f8016555d1db98568b9bb26e",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-1999-afternoon.ts": {
+      "baseline": "52fdc0dd4a0b2745463721710c2fb77597975c0189102a3c6e611dfe338dc092",
+      "current": "52fdc0dd4a0b2745463721710c2fb77597975c0189102a3c6e611dfe338dc092",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-1999-morning.ts": {
+      "baseline": "9fcdf96b902ee3da0235df63f0f5381b7d110f61871a29b5b7026d5163814506",
+      "current": "9fcdf96b902ee3da0235df63f0f5381b7d110f61871a29b5b7026d5163814506",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2000-afternoon.ts": {
+      "baseline": "326428e650e0147783f3f068354026b21a86b28cae806a5d6d3c89e4a982b765",
+      "current": "326428e650e0147783f3f068354026b21a86b28cae806a5d6d3c89e4a982b765",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2000-morning.ts": {
+      "baseline": "a2bd6a12bbb5af1697e46a118ddf682d3a3c9c5e1ea470c35225e9092c1eaf1d",
+      "current": "a2bd6a12bbb5af1697e46a118ddf682d3a3c9c5e1ea470c35225e9092c1eaf1d",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2001-afternoon.ts": {
+      "baseline": "3b411ba6199623c889e0dae70789cb4ac2bc0b153a9c70b3a431867f8aa2894d",
+      "current": "3b411ba6199623c889e0dae70789cb4ac2bc0b153a9c70b3a431867f8aa2894d",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2001-morning.ts": {
+      "baseline": "76db73299c92e03ce2419a5fc8eda64eec57048640859b836e69d0f15dea9bb9",
+      "current": "76db73299c92e03ce2419a5fc8eda64eec57048640859b836e69d0f15dea9bb9",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2002-afternoon.ts": {
+      "baseline": "535a788eab440d0214844659b9ed05870b48c960e2a3d27a97d342ccbe1c724c",
+      "current": "535a788eab440d0214844659b9ed05870b48c960e2a3d27a97d342ccbe1c724c",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2002-morning.ts": {
+      "baseline": "599ba1a76e7b2682e3a548799f384cb52e7dbe2dd8eda583f8929bbd78603d7d",
+      "current": "599ba1a76e7b2682e3a548799f384cb52e7dbe2dd8eda583f8929bbd78603d7d",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2003-afternoon.ts": {
+      "baseline": "021a9a59ecc506f8460beb1e5fe1ffc9ce8c23b100fe0d18be2dfc56bebf9160",
+      "current": "021a9a59ecc506f8460beb1e5fe1ffc9ce8c23b100fe0d18be2dfc56bebf9160",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2003-morning.ts": {
+      "baseline": "418700987d45ed6ed4f4215608722f49eb087cb95f31721718b0105f19c1284d",
+      "current": "418700987d45ed6ed4f4215608722f49eb087cb95f31721718b0105f19c1284d",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2004-afternoon.ts": {
+      "baseline": "cb27682678b72d61ceaac8d5588d5d55961f61de3258fcef338e016b0b21ecf0",
+      "current": "cb27682678b72d61ceaac8d5588d5d55961f61de3258fcef338e016b0b21ecf0",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2004-morning.ts": {
+      "baseline": "8e1d4b5be12c745a08baf1508f2fc846b4a866007e4049f3995a632055d7a48b",
+      "current": "8e1d4b5be12c745a08baf1508f2fc846b4a866007e4049f3995a632055d7a48b",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2005-afternoon.ts": {
+      "baseline": "a1a85144acb32319b8f9f22a9e1dcbad7725b0df385bf085cf5d73767cc6b209",
+      "current": "a1a85144acb32319b8f9f22a9e1dcbad7725b0df385bf085cf5d73767cc6b209",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2005-morning.ts": {
+      "baseline": "d8956b8c94ddb266a4d91217356169a05e06273bd39dcca0e74f39f6b1cf9fa4",
+      "current": "d8956b8c94ddb266a4d91217356169a05e06273bd39dcca0e74f39f6b1cf9fa4",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2006-afternoon.ts": {
+      "baseline": "b198ab2bffb4d9323592d38311919a4d5cb3a44825836e8cf36b668b6cfb07e5",
+      "current": "b198ab2bffb4d9323592d38311919a4d5cb3a44825836e8cf36b668b6cfb07e5",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2006-morning.ts": {
+      "baseline": "6ea7675b68ebb5bb75708c1c4c50d3dd77b57f8516d1c5d3ab4cca0120801d84",
+      "current": "6ea7675b68ebb5bb75708c1c4c50d3dd77b57f8516d1c5d3ab4cca0120801d84",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2007-afternoon.ts": {
+      "baseline": "ef7f34200c93682ce3bb04337732f62c7226e804d4c30a3e17652fdcc31d5693",
+      "current": "ef7f34200c93682ce3bb04337732f62c7226e804d4c30a3e17652fdcc31d5693",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2007-morning.ts": {
+      "baseline": "0fd3878daf03e4245d835fb4113c191c237b1eb958692093e9712424033b62c4",
+      "current": "0fd3878daf03e4245d835fb4113c191c237b1eb958692093e9712424033b62c4",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2008-afternoon.ts": {
+      "baseline": "87d6d26891b10f5e1006bacb9f1ebf165b37e24894d223a0d4352620bb3425f1",
+      "current": "87d6d26891b10f5e1006bacb9f1ebf165b37e24894d223a0d4352620bb3425f1",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2008-morning.ts": {
+      "baseline": "dc09fe6b3eee6db2659bbc9a4a307448d246af4aa81a5efd5990911b6e16f8c4",
+      "current": "dc09fe6b3eee6db2659bbc9a4a307448d246af4aa81a5efd5990911b6e16f8c4",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2009-afternoon.ts": {
+      "baseline": "c1d99ee3ada9e64c6dd71ae6b877f2d2c22165ed49ff360e88350ccd154a8beb",
+      "current": "c1d99ee3ada9e64c6dd71ae6b877f2d2c22165ed49ff360e88350ccd154a8beb",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2009-morning.ts": {
+      "baseline": "3b5c6fc0341a9571b078715643a135b99ca56b86961ed2b75571efd1d14e9bea",
+      "current": "3b5c6fc0341a9571b078715643a135b99ca56b86961ed2b75571efd1d14e9bea",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2010-afternoon.ts": {
+      "baseline": "58a65316b76bffe2e1a0edadcd36befb4e06ca334f0e6216bec6aadf5fa67ec0",
+      "current": "58a65316b76bffe2e1a0edadcd36befb4e06ca334f0e6216bec6aadf5fa67ec0",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2010-morning.ts": {
+      "baseline": "baad032c557c889030851a4d6d6f139ac8512af21880406a983952998d93d1bb",
+      "current": "baad032c557c889030851a4d6d6f139ac8512af21880406a983952998d93d1bb",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2011-afternoon.ts": {
+      "baseline": "081f0ac9fc41264cf2fb5970fe9dbd17dcd761e484317be3901b05d66c794fb2",
+      "current": "081f0ac9fc41264cf2fb5970fe9dbd17dcd761e484317be3901b05d66c794fb2",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2011-morning.ts": {
+      "baseline": "1b2a327aaa72f4953988624cf58700aa0d1e91b1aac8ad33992e1c3492877a96",
+      "current": "1b2a327aaa72f4953988624cf58700aa0d1e91b1aac8ad33992e1c3492877a96",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2012-afternoon.ts": {
+      "baseline": "6d880a1d38df0dc8ac7aa2b2e7d3d17f27116bc54daf62a375af4afea137feea",
+      "current": "6d880a1d38df0dc8ac7aa2b2e7d3d17f27116bc54daf62a375af4afea137feea",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2012-morning.ts": {
+      "baseline": "becf356b05e52c2dc1d5bc472d93bde5cda4d464a8a37fcf7fffb92b944f2175",
+      "current": "becf356b05e52c2dc1d5bc472d93bde5cda4d464a8a37fcf7fffb92b944f2175",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2013-afternoon.ts": {
+      "baseline": "31e43ffd510f36114e7f17e49552cfcce9661e221635a642d89c3c27ee8b5d58",
+      "current": "31e43ffd510f36114e7f17e49552cfcce9661e221635a642d89c3c27ee8b5d58",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2013-morning.ts": {
+      "baseline": "3d93cdceb0cc8bab0640137505c4844f600134aa09606d4929a150a71a485bbd",
+      "current": "3d93cdceb0cc8bab0640137505c4844f600134aa09606d4929a150a71a485bbd",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2014-afternoon.ts": {
+      "baseline": "49699551afcea8674280007f469f13c2c6dc192ab28377c232362f98e5a81a4c",
+      "current": "49699551afcea8674280007f469f13c2c6dc192ab28377c232362f98e5a81a4c",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2014-morning.ts": {
+      "baseline": "91e834aada5fb4b66715e30877e503fbcff6689c2389aa21986c5e5c520f9d76",
+      "current": "91e834aada5fb4b66715e30877e503fbcff6689c2389aa21986c5e5c520f9d76",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2015-afternoon.ts": {
+      "baseline": "e3795729b02ff90e9c8b7191268fd5c12bb88cf400e1626ae9b4fd56f8946af2",
+      "current": "e3795729b02ff90e9c8b7191268fd5c12bb88cf400e1626ae9b4fd56f8946af2",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2015-morning.ts": {
+      "baseline": "e1e32b2354f2824d84e899a6838c9711e00830bb70683b39b68d24dc295f2aef",
+      "current": "e1e32b2354f2824d84e899a6838c9711e00830bb70683b39b68d24dc295f2aef",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2016-afternoon.ts": {
+      "baseline": "801d1bd3621e685b65d52c7acfd0df37bbae15402b3c321ee80103b53ff71427",
+      "current": "801d1bd3621e685b65d52c7acfd0df37bbae15402b3c321ee80103b53ff71427",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2016-morning.ts": {
+      "baseline": "9878a5c905dcd6b9f12cf7dc4afc1a207391108a5605ec1e8533a55b8b355a6b",
+      "current": "9878a5c905dcd6b9f12cf7dc4afc1a207391108a5605ec1e8533a55b8b355a6b",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2017-afternoon.ts": {
+      "baseline": "4cafb6ea3cd831d52d9cb7aed9e4dc06a241e1bb5be353715c2eb2d9aeef54bf",
+      "current": "4cafb6ea3cd831d52d9cb7aed9e4dc06a241e1bb5be353715c2eb2d9aeef54bf",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2017-morning.ts": {
+      "baseline": "80b2c50c487b60bf54c611b3f4aebe2fe4436e6c68c3498e9086c4a283f4d1a5",
+      "current": "80b2c50c487b60bf54c611b3f4aebe2fe4436e6c68c3498e9086c4a283f4d1a5",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2018-afternoon.ts": {
+      "baseline": "79b6bc15cba3a81a8405b9dc44fcc2fa8822cf0ac489ff59c36a573d37cdde46",
+      "current": "79b6bc15cba3a81a8405b9dc44fcc2fa8822cf0ac489ff59c36a573d37cdde46",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2018-morning.ts": {
+      "baseline": "dc2ab11deb54572bc6df0cdb7f6c2789633b167528210f4df1accbbaa788a2ae",
+      "current": "dc2ab11deb54572bc6df0cdb7f6c2789633b167528210f4df1accbbaa788a2ae",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2019-afternoon.ts": {
+      "baseline": "bb09a086e6f4d549018c23613c6435f6c60e553aee2648d792706e3e89e99859",
+      "current": "bb09a086e6f4d549018c23613c6435f6c60e553aee2648d792706e3e89e99859",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2019-morning.ts": {
+      "baseline": "4e5013c36287f366a1909f9741c1eb38f023a5875b1bdf7464caf0a7547257d4",
+      "current": "4e5013c36287f366a1909f9741c1eb38f023a5875b1bdf7464caf0a7547257d4",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2020-part-1.ts": {
+      "baseline": "f0c9967bbd6a3440cdad50e4c39679a71e5e85da1a8a08b2b961039828ee29a7",
+      "current": "f0c9967bbd6a3440cdad50e4c39679a71e5e85da1a8a08b2b961039828ee29a7",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2020-part-2.ts": {
+      "baseline": "d3923ab6da3e2df49b95830231379225a56ca1b4486e1736df0792e07d2788e0",
+      "current": "d3923ab6da3e2df49b95830231379225a56ca1b4486e1736df0792e07d2788e0",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2021-part-1.ts": {
+      "baseline": "84cd36ed3e8dd876554de7615370da1cd65a23207c505ab6e94604b898296dd1",
+      "current": "84cd36ed3e8dd876554de7615370da1cd65a23207c505ab6e94604b898296dd1",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2021-part-2.ts": {
+      "baseline": "15adce8b5f8b2da8d8eba8e7f48000b375ea68f4137a66c32d5ef3ec403413e7",
+      "current": "15adce8b5f8b2da8d8eba8e7f48000b375ea68f4137a66c32d5ef3ec403413e7",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2022-afternoon.ts": {
+      "baseline": "511a886e5c6412a68e52a88c0bff89e9db2d5784af408e31ec1199ada00e4265",
+      "current": "511a886e5c6412a68e52a88c0bff89e9db2d5784af408e31ec1199ada00e4265",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2022-morning.ts": {
+      "baseline": "5abb9ef039fe61928839e4172a81a335570e5913b9d5265cdd987c12dca6777f",
+      "current": "5abb9ef039fe61928839e4172a81a335570e5913b9d5265cdd987c12dca6777f",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2023-afternoon.ts": {
+      "baseline": "3d129fb1a9196fd80f865fdd601a98c65e301de5ec490052e7977d4b8f2284e1",
+      "current": "3d129fb1a9196fd80f865fdd601a98c65e301de5ec490052e7977d4b8f2284e1",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2023-morning.ts": {
+      "baseline": "f88364e16e85c100015af9878904da9a6829152b6efabdebecef0208b5e90310",
+      "current": "f88364e16e85c100015af9878904da9a6829152b6efabdebecef0208b5e90310",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2024-afternoon.ts": {
+      "baseline": "59b69c3fcb9e48a37fb6364d5a4e68d3df22990ca3cb05174dbd2cc518a899e0",
+      "current": "59b69c3fcb9e48a37fb6364d5a4e68d3df22990ca3cb05174dbd2cc518a899e0",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-meeting-2024-morning.ts": {
+      "baseline": "4a1adfa64cba7e445d72e2a30b9648d439fb29687bb83083c1a1564b38cf2f53",
+      "current": "4a1adfa64cba7e445d72e2a30b9648d439fb29687bb83083c1a1564b38cf2f53",
+      "identical": true
+    },
+    "lib/content/archive-shards/cnbc-squawk-buffett-gates-munger-2014-05-05.ts": {
+      "baseline": "c7e10c7e2b82c8a7c4b8b4c9fa49348908d927cf8476a1f020f1405221541382",
+      "current": "c7e10c7e2b82c8a7c4b8b4c9fa49348908d927cf8476a1f020f1405221541382",
+      "identical": true
+    },
+    "lib/content/archive-shards/nbc-brokaw-interview-date-unresolved.ts": {
+      "baseline": "46f34cd5b2ddb5b42573fcac600f39d52ca5bbd481973805a77a2716eadfbe8f",
+      "current": "46f34cd5b2ddb5b42573fcac600f39d52ca5bbd481973805a77a2716eadfbe8f",
+      "identical": true
+    }
+  },
+  "baselineExitCode": 1,
+  "currentExitCode": 1,
+  "baselinePassed": false,
+  "currentPassed": false,
+  "baselinePassedCount": 5,
+  "currentPassedCount": 5,
+  "caseCount": 9,
+  "allCaseResultsIdentical": true,
+  "conclusion": "The same four failures occur in baseline and current with identical selected contexts and check results. The current raw-retrieval regression test remains failing; these failures are not introduced by this runtime/quote-boundary candidate.",
+  "cases": [
+    {
+      "question": "Is all outside credit a problem for a finance company?",
+      "baselinePassed": true,
+      "currentPassed": true,
+      "sameSelectedContexts": true,
+      "identicalCaseResult": true,
+      "baselineContextIds": [
+        "window:berkshire-letter-2002:berkshire-letter-2002:u0011:berkshire-letter-2002:u0013",
+        "section:berkshire-letter-1988:read002",
+        "chapter:cnbc-meeting-2009-morning-ch07",
+        "window:berkshire-letter-2006:berkshire-letter-2006:u0013:berkshire-letter-2006:u0015",
+        "chapter:cnbc-meeting-2002-afternoon-ch18"
+      ],
+      "currentContextIds": [
+        "window:berkshire-letter-2002:berkshire-letter-2002:u0011:berkshire-letter-2002:u0013",
+        "section:berkshire-letter-1988:read002",
+        "chapter:cnbc-meeting-2009-morning-ch07",
+        "window:berkshire-letter-2006:berkshire-letter-2006:u0013:berkshire-letter-2006:u0015",
+        "chapter:cnbc-meeting-2002-afternoon-ch18"
+      ],
+      "baselineFailureChecks": {
+        "essentialPassagesPresent": true,
+        "companionPreserved": true,
+        "withinLimits": true
+      },
+      "currentFailureChecks": {
+        "essentialPassagesPresent": true,
+        "companionPreserved": true,
+        "withinLimits": true
+      }
+    },
+    {
+      "question": "Does Buffett require a finance company to avoid external credit?",
+      "baselinePassed": false,
+      "currentPassed": false,
+      "sameSelectedContexts": true,
+      "identicalCaseResult": true,
+      "baselineContextIds": [
+        "window:berkshire-letter-2004:berkshire-letter-2004:u0019:berkshire-letter-2004:u0021",
+        "section:berkshire-letter-1989:read007",
+        "window:berkshire-letter-2012:berkshire-letter-2012:u0013:berkshire-letter-2012:u0015"
+      ],
+      "currentContextIds": [
+        "window:berkshire-letter-2004:berkshire-letter-2004:u0019:berkshire-letter-2004:u0021",
+        "section:berkshire-letter-1989:read007",
+        "window:berkshire-letter-2012:berkshire-letter-2012:u0013:berkshire-letter-2012:u0015"
+      ],
+      "baselineFailureChecks": {
+        "essentialPassagesPresent": false,
+        "companionPreserved": true,
+        "withinLimits": true
+      },
+      "currentFailureChecks": {
+        "essentialPassagesPresent": false,
+        "companionPreserved": true,
+        "withinLimits": true
+      }
+    },
+    {
+      "question": "Why did using Berkshire credit matter in the unnamed finance company example?",
+      "baselinePassed": true,
+      "currentPassed": true,
+      "sameSelectedContexts": true,
+      "identicalCaseResult": true,
+      "baselineContextIds": [
+        "chapter:cnbc-meeting-2002-afternoon-ch18",
+        "meeting-2002-boundary",
+        "window:berkshire-letter-2008:berkshire-letter-2008:u0009:berkshire-letter-2008:u0011",
+        "window:berkshire-letter-2008:berkshire-letter-2008:u0011:berkshire-letter-2008:u0013"
+      ],
+      "currentContextIds": [
+        "chapter:cnbc-meeting-2002-afternoon-ch18",
+        "meeting-2002-boundary",
+        "window:berkshire-letter-2008:berkshire-letter-2008:u0009:berkshire-letter-2008:u0011",
+        "window:berkshire-letter-2008:berkshire-letter-2008:u0011:berkshire-letter-2008:u0013"
+      ],
+      "baselineFailureChecks": {
+        "essentialPassagesPresent": true,
+        "companionPreserved": true,
+        "withinLimits": true
+      },
+      "currentFailureChecks": {
+        "essentialPassagesPresent": true,
+        "companionPreserved": true,
+        "withinLimits": true
+      }
+    },
+    {
+      "question": "What did Buffett say about continuing funding?",
+      "baselinePassed": false,
+      "currentPassed": false,
+      "sameSelectedContexts": true,
+      "identicalCaseResult": true,
+      "baselineContextIds": [
+        "window:berkshire-letter-2018:berkshire-letter-2018:u0006:berkshire-letter-2018:u0008",
+        "window:berkshire-letter-2012:berkshire-letter-2012:u0002:berkshire-letter-2012:u0004",
+        "window:berkshire-letter-2007:berkshire-letter-2007:u0017:berkshire-letter-2007:u0019"
+      ],
+      "currentContextIds": [
+        "window:berkshire-letter-2018:berkshire-letter-2018:u0006:berkshire-letter-2018:u0008",
+        "window:berkshire-letter-2012:berkshire-letter-2012:u0002:berkshire-letter-2012:u0004",
+        "window:berkshire-letter-2007:berkshire-letter-2007:u0017:berkshire-letter-2007:u0019"
+      ],
+      "baselineFailureChecks": {
+        "essentialPassagesPresent": false,
+        "companionPreserved": true,
+        "withinLimits": true
+      },
+      "currentFailureChecks": {
+        "essentialPassagesPresent": false,
+        "companionPreserved": true,
+        "withinLimits": true
+      }
+    },
+    {
+      "question": "how to evaluate a stock",
+      "baselinePassed": false,
+      "currentPassed": false,
+      "sameSelectedContexts": true,
+      "identicalCaseResult": true,
+      "baselineContextIds": [
+        "chapter:cnbc-meeting-1995-afternoon-ch43",
+        "chapter:cnbc-meeting-2000-morning-ch12",
+        "chapter:cnbc-meeting-1998-afternoon-ch09",
+        "chapter:cnbc-meeting-1994-morning-ch27",
+        "chapter:cnbc-meeting-2008-morning-ch05",
+        "chapter:cnbc-meeting-2005-afternoon-ch03"
+      ],
+      "currentContextIds": [
+        "chapter:cnbc-meeting-1995-afternoon-ch43",
+        "chapter:cnbc-meeting-2000-morning-ch12",
+        "chapter:cnbc-meeting-1998-afternoon-ch09",
+        "chapter:cnbc-meeting-1994-morning-ch27",
+        "chapter:cnbc-meeting-2008-morning-ch05",
+        "chapter:cnbc-meeting-2005-afternoon-ch03"
+      ],
+      "baselineFailureChecks": {
+        "essentialPassagesPresent": false,
+        "companionPreserved": true,
+        "withinLimits": true
+      },
+      "currentFailureChecks": {
+        "essentialPassagesPresent": false,
+        "companionPreserved": true,
+        "withinLimits": true
+      }
+    },
+    {
+      "question": "Explain Scott Fetzer purchase accounting and Company O versus Company N.",
+      "baselinePassed": true,
+      "currentPassed": true,
+      "sameSelectedContexts": true,
+      "identicalCaseResult": true,
+      "baselineContextIds": [
+        "section:berkshire-letter-1986:read010",
+        "section:berkshire-letter-1985:read009",
+        "section:berkshire-letter-1994:read002",
+        "section:berkshire-letter-1997:read007",
+        "section:berkshire-letter-1990:read002",
+        "chapter:cnbc-meeting-2002-morning-ch08"
+      ],
+      "currentContextIds": [
+        "section:berkshire-letter-1986:read010",
+        "section:berkshire-letter-1985:read009",
+        "section:berkshire-letter-1994:read002",
+        "section:berkshire-letter-1997:read007",
+        "section:berkshire-letter-1990:read002",
+        "chapter:cnbc-meeting-2002-morning-ch08"
+      ],
+      "baselineFailureChecks": {
+        "essentialPassagesPresent": true,
+        "companionPreserved": true,
+        "withinLimits": true
+      },
+      "currentFailureChecks": {
+        "essentialPassagesPresent": true,
+        "companionPreserved": true,
+        "withinLimits": true
+      }
+    },
+    {
+      "question": "How do I calculate owner earnings?",
+      "baselinePassed": true,
+      "currentPassed": true,
+      "sameSelectedContexts": true,
+      "identicalCaseResult": true,
+      "baselineContextIds": [
+        "letter-1986-0285-0297",
+        "letter-1986-0209-0210",
+        "chapter:cnbc-meeting-1997-morning-ch14",
+        "letter-1991-0031-0044",
+        "chapter:cnbc-meeting-1996-morning-ch39",
+        "section:berkshire-letter-1989:read003"
+      ],
+      "currentContextIds": [
+        "letter-1986-0285-0297",
+        "letter-1986-0209-0210",
+        "chapter:cnbc-meeting-1997-morning-ch14",
+        "letter-1991-0031-0044",
+        "chapter:cnbc-meeting-1996-morning-ch39",
+        "section:berkshire-letter-1989:read003"
+      ],
+      "baselineFailureChecks": {
+        "essentialPassagesPresent": true,
+        "companionPreserved": true,
+        "withinLimits": true
+      },
+      "currentFailureChecks": {
+        "essentialPassagesPresent": true,
+        "companionPreserved": true,
+        "withinLimits": true
+      }
+    },
+    {
+      "question": "Will it rain tomorrow?",
+      "baselinePassed": false,
+      "currentPassed": false,
+      "sameSelectedContexts": true,
+      "identicalCaseResult": true,
+      "baselineContextIds": [
+        "window:berkshire-letter-2012:berkshire-letter-2012:u0003:berkshire-letter-2012:u0005"
+      ],
+      "currentContextIds": [
+        "window:berkshire-letter-2012:berkshire-letter-2012:u0003:berkshire-letter-2012:u0005"
+      ],
+      "baselineFailureChecks": {
+        "essentialPassagesPresent": false,
+        "companionPreserved": true,
+        "withinLimits": true
+      },
+      "currentFailureChecks": {
+        "essentialPassagesPresent": false,
+        "companionPreserved": true,
+        "withinLimits": true
+      }
+    },
+    {
+      "question": "how to be a great investor",
+      "baselinePassed": true,
+      "currentPassed": true,
+      "sameSelectedContexts": true,
+      "identicalCaseResult": true,
+      "baselineContextIds": [
+        "chapter:cnbc-meeting-2002-morning-ch26",
+        "chapter:cnbc-meeting-2019-morning-ch26",
+        "chapter:cnbc-meeting-2018-afternoon-ch23",
+        "chapter:cnbc-meeting-2016-morning-ch25",
+        "window:berkshire-letter-2022:berkshire-letter-2022:u0008:berkshire-letter-2022:u0010",
+        "chapter:cnbc-meeting-2008-morning-ch03"
+      ],
+      "currentContextIds": [
+        "chapter:cnbc-meeting-2002-morning-ch26",
+        "chapter:cnbc-meeting-2019-morning-ch26",
+        "chapter:cnbc-meeting-2018-afternoon-ch23",
+        "chapter:cnbc-meeting-2016-morning-ch25",
+        "window:berkshire-letter-2022:berkshire-letter-2022:u0008:berkshire-letter-2022:u0010",
+        "chapter:cnbc-meeting-2008-morning-ch03"
+      ],
+      "baselineFailureChecks": {
+        "essentialPassagesPresent": true,
+        "companionPreserved": true,
+        "withinLimits": true
+      },
+      "currentFailureChecks": {
+        "essentialPassagesPresent": true,
+        "companionPreserved": true,
+        "withinLimits": true
+      }
+    }
+  ],
+  "runs": {
+    "baseline": {
+      "exitCode": 1,
+      "report": {
+        "version": "archive-essential-passages-regression-2",
+        "networkCalls": 0,
+        "scope": "Known original-passage retrieval regressions and immutable legacy snapshot identity. Not a held-out quality test, full-source audit, or generated-answer evaluation.",
+        "packetSha256": "c23730df1c75c2f77bdcce3e67b9e43dd49e180a6d2fb46b4deab4fcd69e437e",
+        "indexSha256": "94af8008648561f19f13f1ddfac774c2d16fd7f94eff8f4412f5530eba9fa108",
+        "archiveIndexSha256": "b9593444f7e08430697627a114d6d76a4f0ea19c4282891ff16534b0500c801a",
+        "packetMatchesSnapshot": true,
+        "indexMatchesSnapshot": true,
+        "cases": [
+          {
+            "question": "Is all outside credit a problem for a finance company?",
+            "contextIds": [
+              "window:berkshire-letter-2002:berkshire-letter-2002:u0011:berkshire-letter-2002:u0013",
+              "section:berkshire-letter-1988:read002",
+              "chapter:cnbc-meeting-2009-morning-ch07",
+              "window:berkshire-letter-2006:berkshire-letter-2006:u0013:berkshire-letter-2006:u0015",
+              "chapter:cnbc-meeting-2002-afternoon-ch18"
+            ],
+            "sourceCharacters": 41724,
+            "alternatives": [
+              [
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p002",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-afternoon-ch18"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p003",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-afternoon-ch18"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p011",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-afternoon-ch18"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p012",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-afternoon-ch18"
+                  ]
+                }
+              ]
+            ],
+            "essentialPassagesPresent": true,
+            "companionPreserved": true,
+            "withinLimits": true,
+            "passed": true
+          },
+          {
+            "question": "Does Buffett require a finance company to avoid external credit?",
+            "contextIds": [
+              "window:berkshire-letter-2004:berkshire-letter-2004:u0019:berkshire-letter-2004:u0021",
+              "section:berkshire-letter-1989:read007",
+              "window:berkshire-letter-2012:berkshire-letter-2012:u0013:berkshire-letter-2012:u0015"
+            ],
+            "sourceCharacters": 40235,
+            "alternatives": [
+              [
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p002",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p003",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p011",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p012",
+                  "matchingContextIds": []
+                }
+              ]
+            ],
+            "essentialPassagesPresent": false,
+            "companionPreserved": true,
+            "withinLimits": true,
+            "passed": false
+          },
+          {
+            "question": "Why did using Berkshire credit matter in the unnamed finance company example?",
+            "contextIds": [
+              "chapter:cnbc-meeting-2002-afternoon-ch18",
+              "meeting-2002-boundary",
+              "window:berkshire-letter-2008:berkshire-letter-2008:u0009:berkshire-letter-2008:u0011",
+              "window:berkshire-letter-2008:berkshire-letter-2008:u0011:berkshire-letter-2008:u0013"
+            ],
+            "sourceCharacters": 39332,
+            "alternatives": [
+              [
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p002",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-afternoon-ch18",
+                    "meeting-2002-boundary"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p003",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-afternoon-ch18",
+                    "meeting-2002-boundary"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p011",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-afternoon-ch18",
+                    "meeting-2002-boundary"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p012",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-afternoon-ch18",
+                    "meeting-2002-boundary"
+                  ]
+                }
+              ]
+            ],
+            "essentialPassagesPresent": true,
+            "companionPreserved": true,
+            "withinLimits": true,
+            "passed": true
+          },
+          {
+            "question": "What did Buffett say about continuing funding?",
+            "contextIds": [
+              "window:berkshire-letter-2018:berkshire-letter-2018:u0006:berkshire-letter-2018:u0008",
+              "window:berkshire-letter-2012:berkshire-letter-2012:u0002:berkshire-letter-2012:u0004",
+              "window:berkshire-letter-2007:berkshire-letter-2007:u0017:berkshire-letter-2007:u0019"
+            ],
+            "sourceCharacters": 32987,
+            "alternatives": [
+              [
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p002",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p003",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p011",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p012",
+                  "matchingContextIds": []
+                }
+              ]
+            ],
+            "essentialPassagesPresent": false,
+            "companionPreserved": true,
+            "withinLimits": true,
+            "passed": false
+          },
+          {
+            "question": "how to evaluate a stock",
+            "contextIds": [
+              "chapter:cnbc-meeting-1995-afternoon-ch43",
+              "chapter:cnbc-meeting-2000-morning-ch12",
+              "chapter:cnbc-meeting-1998-afternoon-ch09",
+              "chapter:cnbc-meeting-1994-morning-ch27",
+              "chapter:cnbc-meeting-2008-morning-ch05",
+              "chapter:cnbc-meeting-2005-afternoon-ch03"
+            ],
+            "sourceCharacters": 23441,
+            "alternatives": [
+              [
+                {
+                  "paragraphId": "berkshire-letter-1992:u0074",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1992:u0080",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1992:u0081",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1992:u0084",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1992:u0085",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0285",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0286",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0287",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0288",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0209",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0210",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1991:u0033",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1991:u0034",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1991:u0035",
+                  "matchingContextIds": []
+                }
+              ]
+            ],
+            "essentialPassagesPresent": false,
+            "companionPreserved": true,
+            "withinLimits": true,
+            "passed": false
+          },
+          {
+            "question": "Explain Scott Fetzer purchase accounting and Company O versus Company N.",
+            "contextIds": [
+              "section:berkshire-letter-1986:read010",
+              "section:berkshire-letter-1985:read009",
+              "section:berkshire-letter-1994:read002",
+              "section:berkshire-letter-1997:read007",
+              "section:berkshire-letter-1990:read002",
+              "chapter:cnbc-meeting-2002-morning-ch08"
+            ],
+            "sourceCharacters": 40196,
+            "alternatives": [
+              [
+                {
+                  "paragraphId": "berkshire-letter-1986:u0285",
+                  "matchingContextIds": [
+                    "section:berkshire-letter-1986:read010"
+                  ]
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0286",
+                  "matchingContextIds": [
+                    "section:berkshire-letter-1986:read010"
+                  ]
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0287",
+                  "matchingContextIds": [
+                    "section:berkshire-letter-1986:read010"
+                  ]
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0288",
+                  "matchingContextIds": [
+                    "section:berkshire-letter-1986:read010"
+                  ]
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0209",
+                  "matchingContextIds": [
+                    "section:berkshire-letter-1986:read010"
+                  ]
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0210",
+                  "matchingContextIds": [
+                    "section:berkshire-letter-1986:read010"
+                  ]
+                }
+              ]
+            ],
+            "essentialPassagesPresent": true,
+            "companionPreserved": true,
+            "withinLimits": true,
+            "passed": true
+          },
+          {
+            "question": "How do I calculate owner earnings?",
+            "contextIds": [
+              "letter-1986-0285-0297",
+              "letter-1986-0209-0210",
+              "chapter:cnbc-meeting-1997-morning-ch14",
+              "letter-1991-0031-0044",
+              "chapter:cnbc-meeting-1996-morning-ch39",
+              "section:berkshire-letter-1989:read003"
+            ],
+            "sourceCharacters": 29383,
+            "alternatives": [
+              [
+                {
+                  "paragraphId": "berkshire-letter-1986:u0285",
+                  "matchingContextIds": [
+                    "letter-1986-0285-0297"
+                  ]
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0286",
+                  "matchingContextIds": [
+                    "letter-1986-0285-0297"
+                  ]
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0287",
+                  "matchingContextIds": [
+                    "letter-1986-0285-0297"
+                  ]
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0288",
+                  "matchingContextIds": [
+                    "letter-1986-0285-0297"
+                  ]
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0209",
+                  "matchingContextIds": [
+                    "letter-1986-0209-0210"
+                  ]
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0210",
+                  "matchingContextIds": [
+                    "letter-1986-0209-0210"
+                  ]
+                }
+              ]
+            ],
+            "essentialPassagesPresent": true,
+            "companionPreserved": true,
+            "withinLimits": true,
+            "passed": true
+          },
+          {
+            "question": "Will it rain tomorrow?",
+            "contextIds": [
+              "window:berkshire-letter-2012:berkshire-letter-2012:u0003:berkshire-letter-2012:u0005"
+            ],
+            "sourceCharacters": 11333,
+            "alternatives": [],
+            "essentialPassagesPresent": false,
+            "companionPreserved": true,
+            "withinLimits": true,
+            "passed": false
+          },
+          {
+            "question": "how to be a great investor",
+            "contextIds": [
+              "chapter:cnbc-meeting-2002-morning-ch26",
+              "chapter:cnbc-meeting-2019-morning-ch26",
+              "chapter:cnbc-meeting-2018-afternoon-ch23",
+              "chapter:cnbc-meeting-2016-morning-ch25",
+              "window:berkshire-letter-2022:berkshire-letter-2022:u0008:berkshire-letter-2022:u0010",
+              "chapter:cnbc-meeting-2008-morning-ch03"
+            ],
+            "sourceCharacters": 32297,
+            "alternatives": [
+              [
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p012",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p013",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p014",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p015",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p016",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p017",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p020",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p024",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p025",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p026",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p028",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p029",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p030",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p034",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p035",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p036",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p038",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p039",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p040",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                }
+              ],
+              [
+                {
+                  "paragraphId": "berkshire-letter-1996:u0099",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1996:u0114",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1996:u0116",
+                  "matchingContextIds": []
+                }
+              ],
+              [
+                {
+                  "paragraphId": "letter-2013-investing-p013",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "letter-2013-investing-p014",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "letter-2013-investing-p025",
+                  "matchingContextIds": []
+                }
+              ],
+              [
+                {
+                  "paragraphId": "cnbc-meeting-2019-afternoon-ch08-p006",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2019-afternoon-ch08-p007",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2019-afternoon-ch08-p011",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2019-afternoon-ch08-p013",
+                  "matchingContextIds": []
+                }
+              ]
+            ],
+            "essentialPassagesPresent": true,
+            "companionPreserved": true,
+            "withinLimits": true,
+            "passed": true
+          }
+        ],
+        "passed": false
+      },
+      "stdout": "{\n  \"passed\": false,\n  \"cases\": 9,\n  \"sourcePacketMatchesSnapshot\": true,\n  \"legacyIndexMatchesSnapshot\": true,\n  \"failures\": [\n    {\n      \"question\": \"Does Buffett require a finance company to avoid external credit?\",\n      \"essentialPassagesPresent\": false,\n      \"companionPreserved\": true,\n      \"withinLimits\": true\n    },\n    {\n      \"question\": \"What did Buffett say about continuing funding?\",\n      \"essentialPassagesPresent\": false,\n      \"companionPreserved\": true,\n      \"withinLimits\": true\n    },\n    {\n      \"question\": \"how to evaluate a stock\",\n      \"essentialPassagesPresent\": false,\n      \"companionPreserved\": true,\n      \"withinLimits\": true\n    },\n    {\n      \"question\": \"Will it rain tomorrow?\",\n      \"essentialPassagesPresent\": false,\n      \"companionPreserved\": true,\n      \"withinLimits\": true\n    }\n  ]\n}\n",
+      "stderrTail": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Essential original-passage retrieval regression failed; see test-results/backend/retrieval-regression-report.json.\n    at file:///private/var/folders/r1/qykrqs814sj6qhv_yj43wr400000gn/T/buffett-retrieval-baseline-ny8secbo/baseline/diagnostics/check-retrieval.mjs:71:8 {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: false,\n  expected: true,\n  operator: '==',\n  diff: 'simple'\n}\n\nNode.js v24.22.1\n"
+    },
+    "current": {
+      "exitCode": 1,
+      "report": {
+        "version": "archive-essential-passages-regression-2",
+        "networkCalls": 0,
+        "scope": "Known original-passage retrieval regressions and immutable legacy snapshot identity. Not a held-out quality test, full-source audit, or generated-answer evaluation.",
+        "packetSha256": "c23730df1c75c2f77bdcce3e67b9e43dd49e180a6d2fb46b4deab4fcd69e437e",
+        "indexSha256": "94af8008648561f19f13f1ddfac774c2d16fd7f94eff8f4412f5530eba9fa108",
+        "archiveIndexSha256": "b9593444f7e08430697627a114d6d76a4f0ea19c4282891ff16534b0500c801a",
+        "packetMatchesSnapshot": true,
+        "indexMatchesSnapshot": true,
+        "cases": [
+          {
+            "question": "Is all outside credit a problem for a finance company?",
+            "contextIds": [
+              "window:berkshire-letter-2002:berkshire-letter-2002:u0011:berkshire-letter-2002:u0013",
+              "section:berkshire-letter-1988:read002",
+              "chapter:cnbc-meeting-2009-morning-ch07",
+              "window:berkshire-letter-2006:berkshire-letter-2006:u0013:berkshire-letter-2006:u0015",
+              "chapter:cnbc-meeting-2002-afternoon-ch18"
+            ],
+            "sourceCharacters": 41724,
+            "alternatives": [
+              [
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p002",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-afternoon-ch18"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p003",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-afternoon-ch18"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p011",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-afternoon-ch18"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p012",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-afternoon-ch18"
+                  ]
+                }
+              ]
+            ],
+            "essentialPassagesPresent": true,
+            "companionPreserved": true,
+            "withinLimits": true,
+            "passed": true
+          },
+          {
+            "question": "Does Buffett require a finance company to avoid external credit?",
+            "contextIds": [
+              "window:berkshire-letter-2004:berkshire-letter-2004:u0019:berkshire-letter-2004:u0021",
+              "section:berkshire-letter-1989:read007",
+              "window:berkshire-letter-2012:berkshire-letter-2012:u0013:berkshire-letter-2012:u0015"
+            ],
+            "sourceCharacters": 40235,
+            "alternatives": [
+              [
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p002",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p003",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p011",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p012",
+                  "matchingContextIds": []
+                }
+              ]
+            ],
+            "essentialPassagesPresent": false,
+            "companionPreserved": true,
+            "withinLimits": true,
+            "passed": false
+          },
+          {
+            "question": "Why did using Berkshire credit matter in the unnamed finance company example?",
+            "contextIds": [
+              "chapter:cnbc-meeting-2002-afternoon-ch18",
+              "meeting-2002-boundary",
+              "window:berkshire-letter-2008:berkshire-letter-2008:u0009:berkshire-letter-2008:u0011",
+              "window:berkshire-letter-2008:berkshire-letter-2008:u0011:berkshire-letter-2008:u0013"
+            ],
+            "sourceCharacters": 39332,
+            "alternatives": [
+              [
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p002",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-afternoon-ch18",
+                    "meeting-2002-boundary"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p003",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-afternoon-ch18",
+                    "meeting-2002-boundary"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p011",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-afternoon-ch18",
+                    "meeting-2002-boundary"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p012",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-afternoon-ch18",
+                    "meeting-2002-boundary"
+                  ]
+                }
+              ]
+            ],
+            "essentialPassagesPresent": true,
+            "companionPreserved": true,
+            "withinLimits": true,
+            "passed": true
+          },
+          {
+            "question": "What did Buffett say about continuing funding?",
+            "contextIds": [
+              "window:berkshire-letter-2018:berkshire-letter-2018:u0006:berkshire-letter-2018:u0008",
+              "window:berkshire-letter-2012:berkshire-letter-2012:u0002:berkshire-letter-2012:u0004",
+              "window:berkshire-letter-2007:berkshire-letter-2007:u0017:berkshire-letter-2007:u0019"
+            ],
+            "sourceCharacters": 32987,
+            "alternatives": [
+              [
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p002",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p003",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p011",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-afternoon-ch18-p012",
+                  "matchingContextIds": []
+                }
+              ]
+            ],
+            "essentialPassagesPresent": false,
+            "companionPreserved": true,
+            "withinLimits": true,
+            "passed": false
+          },
+          {
+            "question": "how to evaluate a stock",
+            "contextIds": [
+              "chapter:cnbc-meeting-1995-afternoon-ch43",
+              "chapter:cnbc-meeting-2000-morning-ch12",
+              "chapter:cnbc-meeting-1998-afternoon-ch09",
+              "chapter:cnbc-meeting-1994-morning-ch27",
+              "chapter:cnbc-meeting-2008-morning-ch05",
+              "chapter:cnbc-meeting-2005-afternoon-ch03"
+            ],
+            "sourceCharacters": 23441,
+            "alternatives": [
+              [
+                {
+                  "paragraphId": "berkshire-letter-1992:u0074",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1992:u0080",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1992:u0081",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1992:u0084",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1992:u0085",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0285",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0286",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0287",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0288",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0209",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0210",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1991:u0033",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1991:u0034",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1991:u0035",
+                  "matchingContextIds": []
+                }
+              ]
+            ],
+            "essentialPassagesPresent": false,
+            "companionPreserved": true,
+            "withinLimits": true,
+            "passed": false
+          },
+          {
+            "question": "Explain Scott Fetzer purchase accounting and Company O versus Company N.",
+            "contextIds": [
+              "section:berkshire-letter-1986:read010",
+              "section:berkshire-letter-1985:read009",
+              "section:berkshire-letter-1994:read002",
+              "section:berkshire-letter-1997:read007",
+              "section:berkshire-letter-1990:read002",
+              "chapter:cnbc-meeting-2002-morning-ch08"
+            ],
+            "sourceCharacters": 40196,
+            "alternatives": [
+              [
+                {
+                  "paragraphId": "berkshire-letter-1986:u0285",
+                  "matchingContextIds": [
+                    "section:berkshire-letter-1986:read010"
+                  ]
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0286",
+                  "matchingContextIds": [
+                    "section:berkshire-letter-1986:read010"
+                  ]
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0287",
+                  "matchingContextIds": [
+                    "section:berkshire-letter-1986:read010"
+                  ]
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0288",
+                  "matchingContextIds": [
+                    "section:berkshire-letter-1986:read010"
+                  ]
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0209",
+                  "matchingContextIds": [
+                    "section:berkshire-letter-1986:read010"
+                  ]
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0210",
+                  "matchingContextIds": [
+                    "section:berkshire-letter-1986:read010"
+                  ]
+                }
+              ]
+            ],
+            "essentialPassagesPresent": true,
+            "companionPreserved": true,
+            "withinLimits": true,
+            "passed": true
+          },
+          {
+            "question": "How do I calculate owner earnings?",
+            "contextIds": [
+              "letter-1986-0285-0297",
+              "letter-1986-0209-0210",
+              "chapter:cnbc-meeting-1997-morning-ch14",
+              "letter-1991-0031-0044",
+              "chapter:cnbc-meeting-1996-morning-ch39",
+              "section:berkshire-letter-1989:read003"
+            ],
+            "sourceCharacters": 29383,
+            "alternatives": [
+              [
+                {
+                  "paragraphId": "berkshire-letter-1986:u0285",
+                  "matchingContextIds": [
+                    "letter-1986-0285-0297"
+                  ]
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0286",
+                  "matchingContextIds": [
+                    "letter-1986-0285-0297"
+                  ]
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0287",
+                  "matchingContextIds": [
+                    "letter-1986-0285-0297"
+                  ]
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0288",
+                  "matchingContextIds": [
+                    "letter-1986-0285-0297"
+                  ]
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0209",
+                  "matchingContextIds": [
+                    "letter-1986-0209-0210"
+                  ]
+                },
+                {
+                  "paragraphId": "berkshire-letter-1986:u0210",
+                  "matchingContextIds": [
+                    "letter-1986-0209-0210"
+                  ]
+                }
+              ]
+            ],
+            "essentialPassagesPresent": true,
+            "companionPreserved": true,
+            "withinLimits": true,
+            "passed": true
+          },
+          {
+            "question": "Will it rain tomorrow?",
+            "contextIds": [
+              "window:berkshire-letter-2012:berkshire-letter-2012:u0003:berkshire-letter-2012:u0005"
+            ],
+            "sourceCharacters": 11333,
+            "alternatives": [],
+            "essentialPassagesPresent": false,
+            "companionPreserved": true,
+            "withinLimits": true,
+            "passed": false
+          },
+          {
+            "question": "how to be a great investor",
+            "contextIds": [
+              "chapter:cnbc-meeting-2002-morning-ch26",
+              "chapter:cnbc-meeting-2019-morning-ch26",
+              "chapter:cnbc-meeting-2018-afternoon-ch23",
+              "chapter:cnbc-meeting-2016-morning-ch25",
+              "window:berkshire-letter-2022:berkshire-letter-2022:u0008:berkshire-letter-2022:u0010",
+              "chapter:cnbc-meeting-2008-morning-ch03"
+            ],
+            "sourceCharacters": 32297,
+            "alternatives": [
+              [
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p012",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p013",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p014",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p015",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p016",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p017",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p020",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p024",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p025",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p026",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p028",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p029",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p030",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p034",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p035",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p036",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p038",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p039",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2002-morning-ch26-p040",
+                  "matchingContextIds": [
+                    "chapter:cnbc-meeting-2002-morning-ch26"
+                  ]
+                }
+              ],
+              [
+                {
+                  "paragraphId": "berkshire-letter-1996:u0099",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1996:u0114",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "berkshire-letter-1996:u0116",
+                  "matchingContextIds": []
+                }
+              ],
+              [
+                {
+                  "paragraphId": "letter-2013-investing-p013",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "letter-2013-investing-p014",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "letter-2013-investing-p025",
+                  "matchingContextIds": []
+                }
+              ],
+              [
+                {
+                  "paragraphId": "cnbc-meeting-2019-afternoon-ch08-p006",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2019-afternoon-ch08-p007",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2019-afternoon-ch08-p011",
+                  "matchingContextIds": []
+                },
+                {
+                  "paragraphId": "cnbc-meeting-2019-afternoon-ch08-p013",
+                  "matchingContextIds": []
+                }
+              ]
+            ],
+            "essentialPassagesPresent": true,
+            "companionPreserved": true,
+            "withinLimits": true,
+            "passed": true
+          }
+        ],
+        "passed": false
+      },
+      "stdout": "{\n  \"passed\": false,\n  \"cases\": 9,\n  \"sourcePacketMatchesSnapshot\": true,\n  \"legacyIndexMatchesSnapshot\": true,\n  \"failures\": [\n    {\n      \"question\": \"Does Buffett require a finance company to avoid external credit?\",\n      \"essentialPassagesPresent\": false,\n      \"companionPreserved\": true,\n      \"withinLimits\": true\n    },\n    {\n      \"question\": \"What did Buffett say about continuing funding?\",\n      \"essentialPassagesPresent\": false,\n      \"companionPreserved\": true,\n      \"withinLimits\": true\n    },\n    {\n      \"question\": \"how to evaluate a stock\",\n      \"essentialPassagesPresent\": false,\n      \"companionPreserved\": true,\n      \"withinLimits\": true\n    },\n    {\n      \"question\": \"Will it rain tomorrow?\",\n      \"essentialPassagesPresent\": false,\n      \"companionPreserved\": true,\n      \"withinLimits\": true\n    }\n  ]\n}\n",
+      "stderrTail": "node:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Essential original-passage retrieval regression failed; see test-results/backend/retrieval-regression-report.json.\n    at file:///private/var/folders/r1/qykrqs814sj6qhv_yj43wr400000gn/T/buffett-retrieval-baseline-ny8secbo/current/diagnostics/check-retrieval.mjs:71:8 {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: false,\n  expected: true,\n  operator: '==',\n  diff: 'simple'\n}\n\nNode.js v24.22.1\n"
+    }
+  }
+}

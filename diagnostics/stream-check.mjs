@@ -69,6 +69,12 @@ async function check(name, callback) {
 }
 
 try {
+  await check('120-second stage bound is accepted and values above it fail before fetch', async () => {
+    const output=await run(stream(valid()),{timeoutMs:120000});assert.equal(output.text,'A complete answer.');
+    let called=0;
+    await assert.rejects(()=>callChatCompletion(config,{...baseRequest,timeoutMs:120001},async()=>{called++;return stream(valid()).response;}),error=>error instanceof ProviderError&&error.code==='invalid_request');
+    assert.equal(called,0);
+  });
   await check('cross-origin 302 is cancelled without reading its body or forwarding credentials', async () => {
     let attempts=0, bodyReads=0, cancellations=0;
     const body=new ReadableStream({pull(){bodyReads++;},cancel(){cancellations++;}},{highWaterMark:0});

@@ -1,0 +1,91 @@
+{
+  "scope": "Offline mechanical replay of unchanged captured editor output against its saved exact original evidence. No provider call, no answer rewrite, no semantic acceptance.",
+  "modelCalls": 0,
+  "savedPromptVersion": "source-grounded-writer-3.10",
+  "currentParserVersion": "source-grounded-writer-3.11",
+  "promptProseUnchanged": true,
+  "preparedSha256": "ad1c525235a5ec95415191b4aa163a9f367851a5db732110f7577c56ea3275e0",
+  "resultSha256": "a5eebb8b118973903510e14113e8e0c17b82ed300e3249e2f1b180affc6623ed",
+  "rawContentSha256": "fd623e5a63b02ea2a0931bbf21d1da50c495c830d50d34d308bd1bddc5bcf09b",
+  "bundleHash": "6550e386a5a5ab587f052f92592b25523fdad4950154ff019c0a34aad7550fd4",
+  "passedMechanicalChecks": true,
+  "checks": {
+    "kind": "structure_citations_and_exact_quotes_only",
+    "referenceKeys": [
+      "P02-057",
+      "P02-133",
+      "P02-139",
+      "P03-003",
+      "P02-129",
+      "P01-002",
+      "P02-134",
+      "P02-138",
+      "P02-137",
+      "P03-004",
+      "P03-005",
+      "P03-006"
+    ],
+    "exactQuotes": [
+      {
+        "text": "restricted",
+        "referenceKey": "P03-003"
+      },
+      {
+        "text": "a particularly unattractive expense because the cash outlay it represents is paid up front, before the asset acquired has delivered any benefits to the business",
+        "referenceKey": "P01-002"
+      },
+      {
+        "text": "non-cash",
+        "referenceKey": "P01-002"
+      },
+      {
+        "text": "nonsense.",
+        "referenceKey": "P01-002"
+      },
+      {
+        "text": "cash flow",
+        "referenceKey": "P02-138"
+      },
+      {
+        "text": "ersatz",
+        "referenceKey": "P03-003"
+      },
+      {
+        "text": "restricted",
+        "referenceKey": "P03-003"
+      },
+      {
+        "text": "unrestricted",
+        "referenceKey": "P03-005"
+      }
+    ],
+    "normalizations": [
+      {
+        "kind": "quote_terminal_punctuation_moved",
+        "before": "'a particularly unattractive expense because the cash outlay it represents is paid up front, before the asset acquired has delivered any benefits to the business,'",
+        "after": "'a particularly unattractive expense because the cash outlay it represents is paid up front, before the asset acquired has delivered any benefits to the business',",
+        "referenceKey": "P01-002"
+      }
+    ],
+    "semanticGroundingChecked": false
+  },
+  "semanticStatus": "known_failure_not_approved",
+  "knownSemanticFailures": [
+    {
+      "location": "sections.1.paragraphs.0",
+      "claim": "less the average annual capitalized expenditure needed to maintain competitive position and unit volume, plus any required working capital",
+      "sourceKey": "P02-133",
+      "reason": "Required incremental working capital belongs inside subtractive component (c). The answer wording instead appears to add it to owner earnings."
+    },
+    {
+      "location": "sections.1.paragraphs.0",
+      "claim": "Wall Street's practice of reporting 'cash flow' as earnings plus depreciation",
+      "sourceKeys": [
+        "P02-133",
+        "P02-138",
+        "P02-139"
+      ],
+      "reason": "The original criticized measure is (a)+(b), where (b) contains depreciation, depletion, amortization and certain other non-cash charges; substituting depreciation alone changes the compared quantity."
+    }
+  ]
+}

@@ -1,0 +1,3099 @@
+{
+  "answer": {
+    "title": "Valuing a Company for a Bargain Decision",
+    "lead": "To work out a company's worth before deciding if its shares are a bargain, you estimate the future cash flows the business can distribute to owners, discount them to present value, and compare that intrinsic value to the market price, applying a margin of safety. [[P01-015]][[P01-016]][[P04-021]][[P04-022]][[P04-023]][[P02-008]][[P02-009]]",
+    "sections": [
+      [
+        "Estimate Future Cash Flows Using the Owner Earnings Framework",
+        "Start with GAAP reported earnings, add back non-cash charges like depreciation and amortization, then subtract the average annual capital expenditures and any additional working capital needed to maintain the business's long-term competitive position and unit volume; this yields owner earnings, the relevant figure for valuation. The future maintenance requirements are necessarily guesses, but you must estimate them because ignoring them distorts value. Be realistic in your assumptions with any errors on the conservative side. Often required maintenance capex exceeds reported depreciation, so using depreciation as a proxy can overstate owner earnings. Only value businesses you understand well enough to project their economics, staying within your circle of competency. [[P05-002]][[P05-003]][[P05-009]][[P02-008]][[P02-009]][[P01-017]][[P05-011]][[P04-019]][[P04-029]][[P02-023]]"
+      ],
+      [
+        "Discount Future Flows to Present Value and Apply a Margin of Safety",
+        "Discount the estimated future owner earnings to a present value using a desired rate of return, similar to evaluating a farm based on its expected annual yield. The intrinsic value is the present value of all cash the business can distribute from now until it ends, with additional value possible if retained cash earns above your discount rate. Compare that calculated present value to the current share price; if the price is well below that value, the shares may be a bargain. After making your conservative estimates, add an explicit margin of safety on top of the resulting valuation rather than building excessive pessimism into every input. For instance, assume a slightly worse outcome than history suggests and then require a price that provides an additional cushion. This final margin protects against unavoidable errors in your estimates. [[P04-012]][[P04-013]][[P04-014]][[P04-017]][[P01-015]][[P01-016]][[P04-018]][[P03-004]][[P02-008]][[P02-009]][[P02-016]][[P02-013]][[P02-014]][[P02-015]]"
+      ]
+    ],
+    "reference_keys": [
+      "P01-015",
+      "P01-016",
+      "P04-021",
+      "P04-022",
+      "P04-023",
+      "P02-008",
+      "P02-009",
+      "P05-002",
+      "P05-003",
+      "P05-009",
+      "P01-017",
+      "P05-011",
+      "P04-019",
+      "P04-029",
+      "P02-023",
+      "P04-012",
+      "P04-013",
+      "P04-014",
+      "P04-017",
+      "P04-018",
+      "P03-004",
+      "P02-016",
+      "P02-013",
+      "P02-014",
+      "P02-015"
+    ]
+  },
+  "references": {
+    "P01-015": {
+      "context_id": "chapter:cnbc-meeting-2004-afternoon-ch28",
+      "paragraph_ids": [
+        "cnbc-meeting-2004-afternoon-ch28-p015"
+      ],
+      "label": "28. Estimating intrinsic value · cnbc-meeting-2004-afternoon-ch28-p015",
+      "source_id": "cnbc-meeting-2004-afternoon",
+      "context_title": "28. Estimating intrinsic value",
+      "publisher_url": "https://buffett.cnbc.com/video/2004/05/01/afternoon-session---2004-berkshire-hathaway-annual-meeting.html",
+      "publisher_reading_url": null,
+      "date": "2004-05-01",
+      "date_kind": "event_date",
+      "event_date": "2004-05-01",
+      "signature_date": null,
+      "publication_date": null,
+      "report_year": null,
+      "date_basis": {
+        "catalog_date": "2004-05-01",
+        "catalog_year": 2004,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 1, 2004)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "6c555fb211e82a054d1092b8bf879931e54e664440f653fd070572911ec1bd4d",
+          "source_url": "https://buffett.cnbc.com/2004-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "speakers": [
+        null
+      ],
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-2004-afternoon-ch28-p015",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 15,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          }
+        }
+      ],
+      "excerpt": "But the approach, in general, the approach of trying to figure out distributable cash over a period of time. The business today is worth, the present value at some number — you're using 7 percent, but the question of what number to use —"
+    },
+    "P01-016": {
+      "context_id": "chapter:cnbc-meeting-2004-afternoon-ch28",
+      "paragraph_ids": [
+        "cnbc-meeting-2004-afternoon-ch28-p016"
+      ],
+      "label": "28. Estimating intrinsic value · cnbc-meeting-2004-afternoon-ch28-p016",
+      "source_id": "cnbc-meeting-2004-afternoon",
+      "context_title": "28. Estimating intrinsic value",
+      "publisher_url": "https://buffett.cnbc.com/video/2004/05/01/afternoon-session---2004-berkshire-hathaway-annual-meeting.html",
+      "publisher_reading_url": null,
+      "date": "2004-05-01",
+      "date_kind": "event_date",
+      "event_date": "2004-05-01",
+      "signature_date": null,
+      "publication_date": null,
+      "report_year": null,
+      "date_basis": {
+        "catalog_date": "2004-05-01",
+        "catalog_year": 2004,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 1, 2004)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "6c555fb211e82a054d1092b8bf879931e54e664440f653fd070572911ec1bd4d",
+          "source_url": "https://buffett.cnbc.com/2004-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "speakers": [
+        null
+      ],
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-2004-afternoon-ch28-p016",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 16,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          }
+        }
+      ],
+      "excerpt": "But it's worth the present value of all the cash it can distribute between now and Judgment Day. And if cash can be retained, and it's at a rate higher — it produces — at a rate higher than your discount rate, obviously, you'll get some benefit from that retention."
+    },
+    "P04-021": {
+      "context_id": "chapter:cnbc-meeting-2007-morning-ch20",
+      "paragraph_ids": [
+        "cnbc-meeting-2007-morning-ch20-p021"
+      ],
+      "label": "20. Quantitative approach to intrinsic value and investments · cnbc-meeting-2007-morning-ch20-p021",
+      "source_id": "cnbc-meeting-2007-morning",
+      "context_title": "20. Quantitative approach to intrinsic value and investments",
+      "publisher_url": "https://buffett.cnbc.com/video/2007/05/05/morning-session---2007-berkshire-hathaway-annual-meeting.html",
+      "publisher_reading_url": null,
+      "date": "2007-05-05",
+      "date_kind": "event_date",
+      "event_date": "2007-05-05",
+      "signature_date": null,
+      "publication_date": null,
+      "report_year": null,
+      "date_basis": {
+        "catalog_date": "2007-05-05",
+        "catalog_year": 2007,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 5, 2007)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "94c5210e45bb470523df8169a57514d06867c261deaa26240fa657e00cb2b4cd",
+          "source_url": "https://buffett.cnbc.com/2007-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "speakers": [
+        null
+      ],
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-2007-morning-ch20-p021",
+          "unit_id": "cnbc-meeting-2007-morning-ch20",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 21,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          }
+        }
+      ],
+      "excerpt": "But the mathematics of investment were set out by Aesop in 600BC. And he said, \"A bird in the hand is worth two in the bush.\""
+    },
+    "P04-022": {
+      "context_id": "chapter:cnbc-meeting-2007-morning-ch20",
+      "paragraph_ids": [
+        "cnbc-meeting-2007-morning-ch20-p022"
+      ],
+      "label": "20. Quantitative approach to intrinsic value and investments · cnbc-meeting-2007-morning-ch20-p022",
+      "source_id": "cnbc-meeting-2007-morning",
+      "context_title": "20. Quantitative approach to intrinsic value and investments",
+      "publisher_url": "https://buffett.cnbc.com/video/2007/05/05/morning-session---2007-berkshire-hathaway-annual-meeting.html",
+      "publisher_reading_url": null,
+      "date": "2007-05-05",
+      "date_kind": "event_date",
+      "event_date": "2007-05-05",
+      "signature_date": null,
+      "publication_date": null,
+      "report_year": null,
+      "date_basis": {
+        "catalog_date": "2007-05-05",
+        "catalog_year": 2007,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 5, 2007)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "94c5210e45bb470523df8169a57514d06867c261deaa26240fa657e00cb2b4cd",
+          "source_url": "https://buffett.cnbc.com/2007-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "speakers": [
+        null
+      ],
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-2007-morning-ch20-p022",
+          "unit_id": "cnbc-meeting-2007-morning-ch20",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 22,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          }
+        }
+      ],
+      "excerpt": "Now our question is, when do we get the two? How long do we wait? How sure are we that there are two in the bush? Could there be more, you know? What's the right discount rate?"
+    },
+    "P04-023": {
+      "context_id": "chapter:cnbc-meeting-2007-morning-ch20",
+      "paragraph_ids": [
+        "cnbc-meeting-2007-morning-ch20-p023"
+      ],
+      "label": "20. Quantitative approach to intrinsic value and investments · cnbc-meeting-2007-morning-ch20-p023",
+      "source_id": "cnbc-meeting-2007-morning",
+      "context_title": "20. Quantitative approach to intrinsic value and investments",
+      "publisher_url": "https://buffett.cnbc.com/video/2007/05/05/morning-session---2007-berkshire-hathaway-annual-meeting.html",
+      "publisher_reading_url": null,
+      "date": "2007-05-05",
+      "date_kind": "event_date",
+      "event_date": "2007-05-05",
+      "signature_date": null,
+      "publication_date": null,
+      "report_year": null,
+      "date_basis": {
+        "catalog_date": "2007-05-05",
+        "catalog_year": 2007,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 5, 2007)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "94c5210e45bb470523df8169a57514d06867c261deaa26240fa657e00cb2b4cd",
+          "source_url": "https://buffett.cnbc.com/2007-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "speakers": [
+        null
+      ],
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-2007-morning-ch20-p023",
+          "unit_id": "cnbc-meeting-2007-morning-ch20",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 23,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          }
+        }
+      ],
+      "excerpt": "And we measure one against the other that way. I mean, we are looking at a whole bunch of businesses, how many birds are they going to give us, when are they going to give them to us, and we try to decide which ones — basically, which bushes — we want to buy out in the future."
+    },
+    "P02-008": {
+      "context_id": "chapter:cnbc-meeting-2004-morning-ch29",
+      "paragraph_ids": [
+        "cnbc-meeting-2004-morning-ch29-p008"
+      ],
+      "label": "29. Method for estimating a companyâs future growth and establishing a margin of safety · cnbc-meeting-2004-morning-ch29-p008",
+      "source_id": "cnbc-meeting-2004-morning",
+      "context_title": "29. Method for estimating a companyâs future growth and establishing a margin of safety",
+      "publisher_url": "https://buffett.cnbc.com/video/2004/05/01/morning-session---2004-berkshire-hathaway-annual-meeting.html",
+      "publisher_reading_url": null,
+      "date": "2004-05-01",
+      "date_kind": "event_date",
+      "event_date": "2004-05-01",
+      "signature_date": null,
+      "publication_date": null,
+      "report_year": null,
+      "date_basis": {
+        "catalog_date": "2004-05-01",
+        "catalog_year": 2004,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 1, 2004)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "6c555fb211e82a054d1092b8bf879931e54e664440f653fd070572911ec1bd4d",
+          "source_url": "https://buffett.cnbc.com/2004-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "speakers": [
+        null
+      ],
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-2004-morning-ch29-p008",
+          "unit_id": "cnbc-meeting-2004-morning-ch29",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 8,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          }
+        }
+      ],
+      "excerpt": "You calculate — I think you take all of the variables and calculate them reasonably conservatively. But you don't try and put too much windage in at every level."
+    },
+    "P02-009": {
+      "context_id": "chapter:cnbc-meeting-2004-morning-ch29",
+      "paragraph_ids": [
+        "cnbc-meeting-2004-morning-ch29-p009"
+      ],
+      "label": "29. Method for estimating a companyâs future growth and establishing a margin of safety · cnbc-meeting-2004-morning-ch29-p009",
+      "source_id": "cnbc-meeting-2004-morning",
+      "context_title": "29. Method for estimating a companyâs future growth and establishing a margin of safety",
+      "publisher_url": "https://buffett.cnbc.com/video/2004/05/01/morning-session---2004-berkshire-hathaway-annual-meeting.html",
+      "publisher_reading_url": null,
+      "date": "2004-05-01",
+      "date_kind": "event_date",
+      "event_date": "2004-05-01",
+      "signature_date": null,
+      "publication_date": null,
+      "report_year": null,
+      "date_basis": {
+        "catalog_date": "2004-05-01",
+        "catalog_year": 2004,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 1, 2004)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "6c555fb211e82a054d1092b8bf879931e54e664440f653fd070572911ec1bd4d",
+          "source_url": "https://buffett.cnbc.com/2004-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "speakers": [
+        null
+      ],
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-2004-morning-ch29-p009",
+          "unit_id": "cnbc-meeting-2004-morning-ch29",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 9,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          }
+        }
+      ],
+      "excerpt": "And then when you get all through, you apply the margin of safety. So I would say, don't focus too much on taking it on each variable in terms of the discount rate and the growth rate and so on. But try to be as realistic as you can on those numbers, but with any errors being on the conservative side. And then when you get all through, you apply the margin of safety."
+    },
+    "P05-002": {
+      "context_id": "letter-1986-0285-0297",
+      "paragraph_ids": [
+        "berkshire-letter-1986:u0286"
+      ],
+      "label": "Owner earnings: full concluding discussion and qualifications · berkshire-letter-1986:u0286",
+      "source_id": "berkshire-letter-1986",
+      "context_title": "Owner earnings: full concluding discussion and qualifications",
+      "publisher_url": "https://www.berkshirehathaway.com/letters/1986.html",
+      "publisher_reading_url": null,
+      "date": "1987-02-27",
+      "date_kind": "signature_date",
+      "event_date": null,
+      "signature_date": "1987-02-27",
+      "publication_date": null,
+      "report_year": 1986,
+      "date_basis": "Signature date recorded in the reviewed original-source dossier; report year is separate.",
+      "speakers": [
+        "Warren Buffett"
+      ],
+      "paragraphs": [
+        {
+          "id": "berkshire-letter-1986:u0286",
+          "unit_id": "berkshire-letter-1986:u0286",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "locator": {
+            "extracted_text_character_end": 84771,
+            "extracted_text_character_start": 84018,
+            "html_line_end": 1848,
+            "html_line_start": 1848,
+            "paragraph": 286,
+            "type": "html_text_block"
+          }
+        }
+      ],
+      "excerpt": "If we think through these questions, we can gain some insights about what may be called \"owner earnings.\" These represent (a) reported earnings plus (b) depreciation, depletion, amortization, and certain other non-cash charges such as Company N's items (1) and (4) less ( c) the average annual amount of capitalized expenditures for plant and equipment, etc. that the business requires to fully maintain its long-term competitive position and its unit volume. (If the business requires additional working capital to maintain its competitive position and unit volume, the increment also should be included in ( c) . However, businesses following the LIFO inventory method usually do not require additional working capital if unit volume does not change.)"
+    },
+    "P05-003": {
+      "context_id": "letter-1986-0285-0297",
+      "paragraph_ids": [
+        "berkshire-letter-1986:u0287"
+      ],
+      "label": "Owner earnings: full concluding discussion and qualifications · berkshire-letter-1986:u0287",
+      "source_id": "berkshire-letter-1986",
+      "context_title": "Owner earnings: full concluding discussion and qualifications",
+      "publisher_url": "https://www.berkshirehathaway.com/letters/1986.html",
+      "publisher_reading_url": null,
+      "date": "1987-02-27",
+      "date_kind": "signature_date",
+      "event_date": null,
+      "signature_date": "1987-02-27",
+      "publication_date": null,
+      "report_year": 1986,
+      "date_basis": "Signature date recorded in the reviewed original-source dossier; report year is separate.",
+      "speakers": [
+        "Warren Buffett"
+      ],
+      "paragraphs": [
+        {
+          "id": "berkshire-letter-1986:u0287",
+          "unit_id": "berkshire-letter-1986:u0287",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "locator": {
+            "extracted_text_character_end": 85261,
+            "extracted_text_character_start": 84794,
+            "html_line_end": 1852,
+            "html_line_start": 1852,
+            "paragraph": 287,
+            "type": "html_text_block"
+          }
+        }
+      ],
+      "excerpt": "Our owner-earnings equation does not yield the deceptively precise figures provided by GAAP, since( c) must be a guess - and one sometimes very difficult to make. Despite this problem, we consider the owner earnings figure, not the GAAP figure, to be the relevant item for valuation purposes - both for investors in buying stocks and for managers in buying entire businesses. We agree with Keynes's observation: \"I would rather be vaguely right than precisely wrong.\""
+    },
+    "P05-009": {
+      "context_id": "letter-1986-0285-0297",
+      "paragraph_ids": [
+        "berkshire-letter-1986:u0293"
+      ],
+      "label": "Owner earnings: full concluding discussion and qualifications · berkshire-letter-1986:u0293",
+      "source_id": "berkshire-letter-1986",
+      "context_title": "Owner earnings: full concluding discussion and qualifications",
+      "publisher_url": "https://www.berkshirehathaway.com/letters/1986.html",
+      "publisher_reading_url": null,
+      "date": "1987-02-27",
+      "date_kind": "signature_date",
+      "event_date": null,
+      "signature_date": "1987-02-27",
+      "publication_date": null,
+      "report_year": 1986,
+      "date_basis": "Signature date recorded in the reviewed original-source dossier; report year is separate.",
+      "speakers": [
+        "Warren Buffett"
+      ],
+      "paragraphs": [
+        {
+          "id": "berkshire-letter-1986:u0293",
+          "unit_id": "berkshire-letter-1986:u0293",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "locator": {
+            "extracted_text_character_end": 89057,
+            "extracted_text_character_start": 88237,
+            "html_line_end": 1858,
+            "html_line_start": 1858,
+            "paragraph": 293,
+            "type": "html_text_block"
+          }
+        }
+      ],
+      "excerpt": "Why, then, are \"cash flow\" numbers so popular today? In answer, we confess our cynicism: we believe these numbers are frequently used by marketers of businesses and securities in attempts to justify the unjustifiable (and thereby to sell what should be the unsalable). When (a) - that is, GAAP earnings - looks by itself inadequate to service debt of a junk bond or justify a foolish stock price, how convenient it becomes for salesmen to focus on (a) + (b). But you shouldn't add (b) without subtracting ( c) : though dentists correctly claim that if you ignore your teeth they'll go away, the same is not true for ( c) . The company or investor believing that the debt-servicing ability or the equity valuation of an enterprise can be measured by totaling (a) and (b) while ignoring ( c) is headed for certain trouble."
+    },
+    "P01-017": {
+      "context_id": "chapter:cnbc-meeting-2004-afternoon-ch28",
+      "paragraph_ids": [
+        "cnbc-meeting-2004-afternoon-ch28-p017"
+      ],
+      "label": "28. Estimating intrinsic value · cnbc-meeting-2004-afternoon-ch28-p017",
+      "source_id": "cnbc-meeting-2004-afternoon",
+      "context_title": "28. Estimating intrinsic value",
+      "publisher_url": "https://buffett.cnbc.com/video/2004/05/01/afternoon-session---2004-berkshire-hathaway-annual-meeting.html",
+      "publisher_reading_url": null,
+      "date": "2004-05-01",
+      "date_kind": "event_date",
+      "event_date": "2004-05-01",
+      "signature_date": null,
+      "publication_date": null,
+      "report_year": null,
+      "date_basis": {
+        "catalog_date": "2004-05-01",
+        "catalog_year": 2004,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 1, 2004)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "6c555fb211e82a054d1092b8bf879931e54e664440f653fd070572911ec1bd4d",
+          "source_url": "https://buffett.cnbc.com/2004-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "speakers": [
+        null
+      ],
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-2004-afternoon-ch28-p017",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 17,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          }
+        }
+      ],
+      "excerpt": "But, you know, I would say that your assumptions about CAPEX, and related to depreciation, I would expect CAPEX to be, on average, a little more than depreciation unless we run into highly inflationary times."
+    },
+    "P05-011": {
+      "context_id": "letter-1986-0285-0297",
+      "paragraph_ids": [
+        "berkshire-letter-1986:u0295"
+      ],
+      "label": "Owner earnings: full concluding discussion and qualifications · berkshire-letter-1986:u0295",
+      "source_id": "berkshire-letter-1986",
+      "context_title": "Owner earnings: full concluding discussion and qualifications",
+      "publisher_url": "https://www.berkshirehathaway.com/letters/1986.html",
+      "publisher_reading_url": null,
+      "date": "1987-02-27",
+      "date_kind": "signature_date",
+      "event_date": null,
+      "signature_date": "1987-02-27",
+      "publication_date": null,
+      "report_year": 1986,
+      "date_basis": "Signature date recorded in the reviewed original-source dossier; report year is separate.",
+      "speakers": [
+        "Warren Buffett"
+      ],
+      "paragraphs": [
+        {
+          "id": "berkshire-letter-1986:u0295",
+          "unit_id": "berkshire-letter-1986:u0295",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "locator": {
+            "extracted_text_character_end": 89834,
+            "extracted_text_character_start": 89073,
+            "html_line_end": 1860,
+            "html_line_start": 1860,
+            "paragraph": 295,
+            "type": "html_text_block"
+          }
+        }
+      ],
+      "excerpt": "To sum up: in the case of both Scott Fetzer and our other businesses, we feel that (b) on an historical-cost basis - i.e., with both amortization of intangibles and other purchase-price adjustments excluded - is quite close in amount to ( c) . (The two items are not identical, of course. For example, at See's we annually make capitalized expenditures that exceed depreciation by $500,000 to $1 million, simply to hold our ground competitively.) Our conviction about this point is the reason we show our amortization and other purchase-price adjustment items separately in the table on page 8 and is also our reason for viewing the earnings of the individual businesses as reported there as much more closely approximating owner earnings than the GAAP figures."
+    },
+    "P04-019": {
+      "context_id": "chapter:cnbc-meeting-2007-morning-ch20",
+      "paragraph_ids": [
+        "cnbc-meeting-2007-morning-ch20-p019"
+      ],
+      "label": "20. Quantitative approach to intrinsic value and investments · cnbc-meeting-2007-morning-ch20-p019",
+      "source_id": "cnbc-meeting-2007-morning",
+      "context_title": "20. Quantitative approach to intrinsic value and investments",
+      "publisher_url": "https://buffett.cnbc.com/video/2007/05/05/morning-session---2007-berkshire-hathaway-annual-meeting.html",
+      "publisher_reading_url": null,
+      "date": "2007-05-05",
+      "date_kind": "event_date",
+      "event_date": "2007-05-05",
+      "signature_date": null,
+      "publication_date": null,
+      "report_year": null,
+      "date_basis": {
+        "catalog_date": "2007-05-05",
+        "catalog_year": 2007,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 5, 2007)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "94c5210e45bb470523df8169a57514d06867c261deaa26240fa657e00cb2b4cd",
+          "source_url": "https://buffett.cnbc.com/2007-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "speakers": [
+        null
+      ],
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-2007-morning-ch20-p019",
+          "unit_id": "cnbc-meeting-2007-morning-ch20",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 19,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          }
+        }
+      ],
+      "excerpt": "We are trying to figure out what those corporate farms that we're looking at are going to produce. And to do that we have to understand their competitive position. We have to understand the dynamics of the business."
+    },
+    "P04-029": {
+      "context_id": "chapter:cnbc-meeting-2007-morning-ch20",
+      "paragraph_ids": [
+        "cnbc-meeting-2007-morning-ch20-p029"
+      ],
+      "label": "20. Quantitative approach to intrinsic value and investments · cnbc-meeting-2007-morning-ch20-p029",
+      "source_id": "cnbc-meeting-2007-morning",
+      "context_title": "20. Quantitative approach to intrinsic value and investments",
+      "publisher_url": "https://buffett.cnbc.com/video/2007/05/05/morning-session---2007-berkshire-hathaway-annual-meeting.html",
+      "publisher_reading_url": null,
+      "date": "2007-05-05",
+      "date_kind": "event_date",
+      "event_date": "2007-05-05",
+      "signature_date": null,
+      "publication_date": null,
+      "report_year": null,
+      "date_basis": {
+        "catalog_date": "2007-05-05",
+        "catalog_year": 2007,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 5, 2007)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "94c5210e45bb470523df8169a57514d06867c261deaa26240fa657e00cb2b4cd",
+          "source_url": "https://buffett.cnbc.com/2007-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "speakers": [
+        null
+      ],
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-2007-morning-ch20-p029",
+          "unit_id": "cnbc-meeting-2007-morning-ch20",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 29,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          }
+        }
+      ],
+      "excerpt": "And that's all investing is. But you have to know when you know what you're doing, and you have to know when you're getting outside of what I call your circle of competency, you don't have the faintest idea."
+    },
+    "P02-023": {
+      "context_id": "chapter:cnbc-meeting-2004-morning-ch29",
+      "paragraph_ids": [
+        "cnbc-meeting-2004-morning-ch29-p023"
+      ],
+      "label": "29. Method for estimating a companyâs future growth and establishing a margin of safety · cnbc-meeting-2004-morning-ch29-p023",
+      "source_id": "cnbc-meeting-2004-morning",
+      "context_title": "29. Method for estimating a companyâs future growth and establishing a margin of safety",
+      "publisher_url": "https://buffett.cnbc.com/video/2004/05/01/morning-session---2004-berkshire-hathaway-annual-meeting.html",
+      "publisher_reading_url": null,
+      "date": "2004-05-01",
+      "date_kind": "event_date",
+      "event_date": "2004-05-01",
+      "signature_date": null,
+      "publication_date": null,
+      "report_year": null,
+      "date_basis": {
+        "catalog_date": "2004-05-01",
+        "catalog_year": 2004,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 1, 2004)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "6c555fb211e82a054d1092b8bf879931e54e664440f653fd070572911ec1bd4d",
+          "source_url": "https://buffett.cnbc.com/2004-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "speakers": [
+        null
+      ],
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-2004-morning-ch29-p023",
+          "unit_id": "cnbc-meeting-2004-morning-ch29",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 23,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          }
+        }
+      ],
+      "excerpt": "And you don't have to, that's the beauty about investments. You only have to look at the ones that you feel capable of evaluating and you skip all rest."
+    },
+    "P04-012": {
+      "context_id": "chapter:cnbc-meeting-2007-morning-ch20",
+      "paragraph_ids": [
+        "cnbc-meeting-2007-morning-ch20-p012"
+      ],
+      "label": "20. Quantitative approach to intrinsic value and investments · cnbc-meeting-2007-morning-ch20-p012",
+      "source_id": "cnbc-meeting-2007-morning",
+      "context_title": "20. Quantitative approach to intrinsic value and investments",
+      "publisher_url": "https://buffett.cnbc.com/video/2007/05/05/morning-session---2007-berkshire-hathaway-annual-meeting.html",
+      "publisher_reading_url": null,
+      "date": "2007-05-05",
+      "date_kind": "event_date",
+      "event_date": "2007-05-05",
+      "signature_date": null,
+      "publication_date": null,
+      "report_year": null,
+      "date_basis": {
+        "catalog_date": "2007-05-05",
+        "catalog_year": 2007,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 5, 2007)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "94c5210e45bb470523df8169a57514d06867c261deaa26240fa657e00cb2b4cd",
+          "source_url": "https://buffett.cnbc.com/2007-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "speakers": [
+        "Warren Buffett"
+      ],
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-2007-morning-ch20-p012",
+          "unit_id": "cnbc-meeting-2007-morning-ch20",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 12,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          }
+        }
+      ],
+      "excerpt": "WARREN BUFFETT: But if you're — let's just say that we all decided we're going to buy a — or think about — buying a farm."
+    },
+    "P04-013": {
+      "context_id": "chapter:cnbc-meeting-2007-morning-ch20",
+      "paragraph_ids": [
+        "cnbc-meeting-2007-morning-ch20-p013"
+      ],
+      "label": "20. Quantitative approach to intrinsic value and investments · cnbc-meeting-2007-morning-ch20-p013",
+      "source_id": "cnbc-meeting-2007-morning",
+      "context_title": "20. Quantitative approach to intrinsic value and investments",
+      "publisher_url": "https://buffett.cnbc.com/video/2007/05/05/morning-session---2007-berkshire-hathaway-annual-meeting.html",
+      "publisher_reading_url": null,
+      "date": "2007-05-05",
+      "date_kind": "event_date",
+      "event_date": "2007-05-05",
+      "signature_date": null,
+      "publication_date": null,
+      "report_year": null,
+      "date_basis": {
+        "catalog_date": "2007-05-05",
+        "catalog_year": 2007,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 5, 2007)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "94c5210e45bb470523df8169a57514d06867c261deaa26240fa657e00cb2b4cd",
+          "source_url": "https://buffett.cnbc.com/2007-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "speakers": [
+        null
+      ],
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-2007-morning-ch20-p013",
+          "unit_id": "cnbc-meeting-2007-morning-ch20",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 13,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          }
+        }
+      ],
+      "excerpt": "And we go up 30-miles north of here and we find out that a farm up there can produce 120 bushels of corn, and it can produce 45 bushels of soybean per acre, and we know what fertilizer costs, and we know what the property taxes cost, and we know what we'll have to pay the farmer to actually do the work involved, and we'll get some number that we can make per acre, using fairly conservative assumptions."
+    },
+    "P04-014": {
+      "context_id": "chapter:cnbc-meeting-2007-morning-ch20",
+      "paragraph_ids": [
+        "cnbc-meeting-2007-morning-ch20-p014"
+      ],
+      "label": "20. Quantitative approach to intrinsic value and investments · cnbc-meeting-2007-morning-ch20-p014",
+      "source_id": "cnbc-meeting-2007-morning",
+      "context_title": "20. Quantitative approach to intrinsic value and investments",
+      "publisher_url": "https://buffett.cnbc.com/video/2007/05/05/morning-session---2007-berkshire-hathaway-annual-meeting.html",
+      "publisher_reading_url": null,
+      "date": "2007-05-05",
+      "date_kind": "event_date",
+      "event_date": "2007-05-05",
+      "signature_date": null,
+      "publication_date": null,
+      "report_year": null,
+      "date_basis": {
+        "catalog_date": "2007-05-05",
+        "catalog_year": 2007,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 5, 2007)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "94c5210e45bb470523df8169a57514d06867c261deaa26240fa657e00cb2b4cd",
+          "source_url": "https://buffett.cnbc.com/2007-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "speakers": [
+        null
+      ],
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-2007-morning-ch20-p014",
+          "unit_id": "cnbc-meeting-2007-morning-ch20",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 14,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          }
+        }
+      ],
+      "excerpt": "And let's just assume that when you get through making those calculations that it turns out to be that you can make $70 an acre to the owner without working at it."
+    },
+    "P04-017": {
+      "context_id": "chapter:cnbc-meeting-2007-morning-ch20",
+      "paragraph_ids": [
+        "cnbc-meeting-2007-morning-ch20-p017"
+      ],
+      "label": "20. Quantitative approach to intrinsic value and investments · cnbc-meeting-2007-morning-ch20-p017",
+      "source_id": "cnbc-meeting-2007-morning",
+      "context_title": "20. Quantitative approach to intrinsic value and investments",
+      "publisher_url": "https://buffett.cnbc.com/video/2007/05/05/morning-session---2007-berkshire-hathaway-annual-meeting.html",
+      "publisher_reading_url": null,
+      "date": "2007-05-05",
+      "date_kind": "event_date",
+      "event_date": "2007-05-05",
+      "signature_date": null,
+      "publication_date": null,
+      "report_year": null,
+      "date_basis": {
+        "catalog_date": "2007-05-05",
+        "catalog_year": 2007,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 5, 2007)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "94c5210e45bb470523df8169a57514d06867c261deaa26240fa657e00cb2b4cd",
+          "source_url": "https://buffett.cnbc.com/2007-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "speakers": [
+        null
+      ],
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-2007-morning-ch20-p017",
+          "unit_id": "cnbc-meeting-2007-morning-ch20",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 17,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          }
+        }
+      ],
+      "excerpt": "And you might decide that for $70 an acre, you know, you would want a — if you decided you wanted a 7 percent return, you'd pay a thousand dollars an acre."
+    },
+    "P04-018": {
+      "context_id": "chapter:cnbc-meeting-2007-morning-ch20",
+      "paragraph_ids": [
+        "cnbc-meeting-2007-morning-ch20-p018"
+      ],
+      "label": "20. Quantitative approach to intrinsic value and investments · cnbc-meeting-2007-morning-ch20-p018",
+      "source_id": "cnbc-meeting-2007-morning",
+      "context_title": "20. Quantitative approach to intrinsic value and investments",
+      "publisher_url": "https://buffett.cnbc.com/video/2007/05/05/morning-session---2007-berkshire-hathaway-annual-meeting.html",
+      "publisher_reading_url": null,
+      "date": "2007-05-05",
+      "date_kind": "event_date",
+      "event_date": "2007-05-05",
+      "signature_date": null,
+      "publication_date": null,
+      "report_year": null,
+      "date_basis": {
+        "catalog_date": "2007-05-05",
+        "catalog_year": 2007,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 5, 2007)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "94c5210e45bb470523df8169a57514d06867c261deaa26240fa657e00cb2b4cd",
+          "source_url": "https://buffett.cnbc.com/2007-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "speakers": [
+        null
+      ],
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-2007-morning-ch20-p018",
+          "unit_id": "cnbc-meeting-2007-morning-ch20",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 18,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          }
+        }
+      ],
+      "excerpt": "You know, if farmland is selling for 900, you know you're going to have a buy signal. And if it's selling for 1200, you're going to look at something else. That's what we do in businesses."
+    },
+    "P03-004": {
+      "context_id": "section:berkshire-letter-1984:read008",
+      "paragraph_ids": [
+        "berkshire-letter-1984:u0102"
+      ],
+      "label": "Washington Public Power Supply System · berkshire-letter-1984:u0102",
+      "source_id": "berkshire-letter-1984",
+      "context_title": "Washington Public Power Supply System",
+      "publisher_url": "https://www.berkshirehathaway.com/letters/1984.html",
+      "publisher_reading_url": null,
+      "date": null,
+      "date_kind": "report_year_only",
+      "event_date": null,
+      "signature_date": null,
+      "publication_date": null,
+      "report_year": 1984,
+      "date_basis": {
+        "catalog_date": null,
+        "catalog_year": 1984,
+        "date_note": null,
+        "source_date_basis": "signature_date_not_yet_verified"
+      },
+      "speakers": [
+        null
+      ],
+      "paragraphs": [
+        {
+          "id": "berkshire-letter-1984:u0102",
+          "unit_id": "berkshire-letter-1984:u0102",
+          "speaker": null,
+          "speaker_basis": "Original unit metadata only; no speaker inferred from document title.",
+          "locator": {
+            "extracted_text_character_end": 54988,
+            "extracted_text_character_start": 54294,
+            "html_line_end": 1010,
+            "html_line_start": 1000,
+            "paragraph": 102,
+            "type": "html_text_block"
+          }
+        }
+      ],
+      "excerpt": "As you know, we buy marketable stocks for our insurance \ncompanies based upon the criteria we would apply in the purchase \nof an entire business.  This business-valuation approach is not \nwidespread among professional money managers and is scorned by \nmany academics.  Nevertheless, it has served its followers well \n(to which the academics seem to say, “Well, it may be all right \nin practice, but it will never work in theory.”) Simply put, we \nfeel that if we can buy small pieces of businesses with \nsatisfactory underlying economics at a fraction of the per-share \nvalue of the entire business, something good is likely to happen \nto us - particularly if we own a group of such securities."
+    },
+    "P02-016": {
+      "context_id": "chapter:cnbc-meeting-2004-morning-ch29",
+      "paragraph_ids": [
+        "cnbc-meeting-2004-morning-ch29-p016"
+      ],
+      "label": "29. Method for estimating a companyâs future growth and establishing a margin of safety · cnbc-meeting-2004-morning-ch29-p016",
+      "source_id": "cnbc-meeting-2004-morning",
+      "context_title": "29. Method for estimating a companyâs future growth and establishing a margin of safety",
+      "publisher_url": "https://buffett.cnbc.com/video/2004/05/01/morning-session---2004-berkshire-hathaway-annual-meeting.html",
+      "publisher_reading_url": null,
+      "date": "2004-05-01",
+      "date_kind": "event_date",
+      "event_date": "2004-05-01",
+      "signature_date": null,
+      "publication_date": null,
+      "report_year": null,
+      "date_basis": {
+        "catalog_date": "2004-05-01",
+        "catalog_year": 2004,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 1, 2004)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "6c555fb211e82a054d1092b8bf879931e54e664440f653fd070572911ec1bd4d",
+          "source_url": "https://buffett.cnbc.com/2004-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "speakers": [
+        null
+      ],
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-2004-morning-ch29-p016",
+          "unit_id": "cnbc-meeting-2004-morning-ch29",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 16,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          }
+        }
+      ],
+      "excerpt": "But I don't want to hit it at — I want to be conservative at all the levels and then I want to have that significant margin of safety at the end."
+    },
+    "P02-013": {
+      "context_id": "chapter:cnbc-meeting-2004-morning-ch29",
+      "paragraph_ids": [
+        "cnbc-meeting-2004-morning-ch29-p013"
+      ],
+      "label": "29. Method for estimating a companyâs future growth and establishing a margin of safety · cnbc-meeting-2004-morning-ch29-p013",
+      "source_id": "cnbc-meeting-2004-morning",
+      "context_title": "29. Method for estimating a companyâs future growth and establishing a margin of safety",
+      "publisher_url": "https://buffett.cnbc.com/video/2004/05/01/morning-session---2004-berkshire-hathaway-annual-meeting.html",
+      "publisher_reading_url": null,
+      "date": "2004-05-01",
+      "date_kind": "event_date",
+      "event_date": "2004-05-01",
+      "signature_date": null,
+      "publication_date": null,
+      "report_year": null,
+      "date_basis": {
+        "catalog_date": "2004-05-01",
+        "catalog_year": 2004,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 1, 2004)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "6c555fb211e82a054d1092b8bf879931e54e664440f653fd070572911ec1bd4d",
+          "source_url": "https://buffett.cnbc.com/2004-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "speakers": [
+        null
+      ],
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-2004-morning-ch29-p013",
+          "unit_id": "cnbc-meeting-2004-morning-ch29",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 13,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          }
+        }
+      ],
+      "excerpt": "Well, we would look at the history and we'd say, \"Well, there've been 26 in the last century.\" And we would probably assume a little higher number in the next century, that'd just be our nature. But we wouldn't assume 50. If we did, we wouldn't write any business."
+    },
+    "P02-014": {
+      "context_id": "chapter:cnbc-meeting-2004-morning-ch29",
+      "paragraph_ids": [
+        "cnbc-meeting-2004-morning-ch29-p014"
+      ],
+      "label": "29. Method for estimating a companyâs future growth and establishing a margin of safety · cnbc-meeting-2004-morning-ch29-p014",
+      "source_id": "cnbc-meeting-2004-morning",
+      "context_title": "29. Method for estimating a companyâs future growth and establishing a margin of safety",
+      "publisher_url": "https://buffett.cnbc.com/video/2004/05/01/morning-session---2004-berkshire-hathaway-annual-meeting.html",
+      "publisher_reading_url": null,
+      "date": "2004-05-01",
+      "date_kind": "event_date",
+      "event_date": "2004-05-01",
+      "signature_date": null,
+      "publication_date": null,
+      "report_year": null,
+      "date_basis": {
+        "catalog_date": "2004-05-01",
+        "catalog_year": 2004,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 1, 2004)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "6c555fb211e82a054d1092b8bf879931e54e664440f653fd070572911ec1bd4d",
+          "source_url": "https://buffett.cnbc.com/2004-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "speakers": [
+        null
+      ],
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-2004-morning-ch29-p014",
+          "unit_id": "cnbc-meeting-2004-morning-ch29",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 14,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          }
+        }
+      ],
+      "excerpt": "So we would — we might assume a little higher. I would, if I was pricing it myself, I'd probably say, \"Well, I'll assume there are going to be 30, or maybe 32, or something like that.\""
+    },
+    "P02-015": {
+      "context_id": "chapter:cnbc-meeting-2004-morning-ch29",
+      "paragraph_ids": [
+        "cnbc-meeting-2004-morning-ch29-p015"
+      ],
+      "label": "29. Method for estimating a companyâs future growth and establishing a margin of safety · cnbc-meeting-2004-morning-ch29-p015",
+      "source_id": "cnbc-meeting-2004-morning",
+      "context_title": "29. Method for estimating a companyâs future growth and establishing a margin of safety",
+      "publisher_url": "https://buffett.cnbc.com/video/2004/05/01/morning-session---2004-berkshire-hathaway-annual-meeting.html",
+      "publisher_reading_url": null,
+      "date": "2004-05-01",
+      "date_kind": "event_date",
+      "event_date": "2004-05-01",
+      "signature_date": null,
+      "publication_date": null,
+      "report_year": null,
+      "date_basis": {
+        "catalog_date": "2004-05-01",
+        "catalog_year": 2004,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 1, 2004)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "6c555fb211e82a054d1092b8bf879931e54e664440f653fd070572911ec1bd4d",
+          "source_url": "https://buffett.cnbc.com/2004-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "speakers": [
+        null
+      ],
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-2004-morning-ch29-p015",
+          "unit_id": "cnbc-meeting-2004-morning-ch29",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 15,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          }
+        }
+      ],
+      "excerpt": "Then when I get all through, I'll want to price the — I'll want to put a premium on it that now puts in a margin of safety. In other words, if I figured the proper rate for 32 is a million dollars, I would probably want to charge something more than a million dollars to build in that margin of safety."
+    }
+  },
+  "originalContexts": [
+    {
+      "boundary": "Whole publisher Q&A chapter, including questions and all labelled and unlabelled paragraphs. Other chapters may contain delayed follow-ups; they are not silently assumed included.",
+      "complete_within_boundary": true,
+      "context_id": "chapter:cnbc-meeting-2004-afternoon-ch28",
+      "date": "2004-05-01",
+      "date_basis": {
+        "catalog_date": "2004-05-01",
+        "catalog_year": 2004,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 1, 2004)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "6c555fb211e82a054d1092b8bf879931e54e664440f653fd070572911ec1bd4d",
+          "source_url": "https://buffett.cnbc.com/2004-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "date_kind": "event_date",
+      "event_date": "2004-05-01",
+      "kind": "complete_publisher_chapter",
+      "paragraphs": [
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p001",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 1,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: OK, microphone 1. (Laughs)",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p002",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 2,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Audience member",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "AUDIENCE MEMBER",
+          "text": "AUDIENCE MEMBER: Good afternoon, Mr. Buffett, Mr. Munger. My name is Richard Azar. I'm from Trinidad in the West Indies.",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p003",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 3,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "You guys have been very generous with your intellect over the years. It's been a huge help to me in my personal and financial life.",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p004",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 4,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "I wondered if it was appropriate for me to describe the methodology in which I'm trying to determine the range of Berkshire's intrinsic value, and if you can guide me on if my methodology is flawed, or is reasonably accurate.",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p005",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 5,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: If it doesn't take too long, we'll be glad to, although I think I know the answer already. (Laughs)",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p006",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 6,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Audience member",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "AUDIENCE MEMBER",
+          "text": "AUDIENCE MEMBER: OK. We ended 2003 with about 5.422 billion of operating earnings. I estimated our look-through earnings to be approximately 915 million. So in total, that was about 6.337 billion of estimated look-through earnings.",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p007",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 7,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "I knew that we spent a billion-two on CAPEX, and our net depreciation on tangible assets was 829 million. So, there was a difference there of 173 million. And we spent more on CAPEX over the appreciation, over the last few years.",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p008",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 8,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "But in extrapolating out 20 years, I thought I might be kidding myself to ascertaining the differences between CAPEX and depreciation. And I'm using look-through earnings as a rough proxy for distributable earnings.",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p009",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 9,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "And I've assumed that Berkshire can grow its look-through earnings at 15 percent per annum, from years one to five, and at 10 percent per annum, from years six to 20. And the business will stop growing after year 20, resulting in a 7 percent coupon from year 21 onwards.",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p010",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 10,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "I discounted the cumulative flows in years one to 20 by 7 percent, and I discounted the terminal value by 7 percent. I added the two together, to get what I thought was the intrinsic value of Berkshire's cash stream.",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p011",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 11,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "I knocked off 103 billion of liabilities and minority interests. I divided by 1,537,000 shares, to arrive at what I thought was a conservative calculation of the range of Berkshire's intrinsic value.",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p012",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 12,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "Am I off the mark, or is that the sort of methodology you might use yourself?",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p013",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 13,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: Well — (Laughter and applause) — well, you've done your homework. (Laughter)",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p014",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 14,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "The line of thinking is correct, it just depends on what variables you plug in. And we might have different ideas on variables, and neither one of us knows.",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p015",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 15,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "But the approach, in general, the approach of trying to figure out distributable cash over a period of time. The business today is worth, the present value at some number — you're using 7 percent, but the question of what number to use —",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p016",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 16,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "But it's worth the present value of all the cash it can distribute between now and Judgment Day. And if cash can be retained, and it's at a rate higher — it produces — at a rate higher than your discount rate, obviously, you'll get some benefit from that retention.",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p017",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 17,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "But, you know, I would say that your assumptions about CAPEX, and related to depreciation, I would expect CAPEX to be, on average, a little more than depreciation unless we run into highly inflationary times.",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p018",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 18,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "But of course, we have to keep buying businesses, and using the capital in the business that we retain. If we retain those earnings, we have to use that to buy more businesses. And then the question is, what kind of returns can we expect on those?",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p019",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 19,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "I don't quarrel with the approach you're using, but, you know, everybody has to do their own equation and plug in some numbers.",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p020",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 20,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "And I think we might settle for lower numbers on earnings gains than you postulated because we're very large, and it's — it gets harder all the time to deploy the kind of funds that keep flowing into Omaha.",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p021",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 21,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "Charlie?",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Charlie Munger",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p022",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 22,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Charlie Munger",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "CHARLIE MUNGER",
+          "text": "CHARLIE MUNGER: Yeah, and you shouldn't necessarily get overly excited about last year, as Warren said, that was a very unusual year when everything worked together pretty darn well.",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p023",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 23,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: Except interest rates on —",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Charlie Munger",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p024",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 24,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Charlie Munger",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "CHARLIE MUNGER",
+          "text": "CHARLIE MUNGER: Yeah, well, but a lot worked together very well.",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Charlie Munger",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p025",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 25,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "The interesting thing about Berkshire's present valuation is how much cash, and cash equivalents it has to do something.",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Charlie Munger",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p026",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 26,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "And that is a very interesting question. How well are we going to do with this massive amount of investable cash and cash equivalents?",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p027",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 27,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: Yeah, we should be out working now. I mean — (laughter) — that is the test.",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p028",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 28,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "I mean, we've got a bunch of good businesses. We've got a lot of money that we'd like to use to buy more good businesses. We may get lucky and deploy that quite rapidly. We may wait a long time.",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p029",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 29,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "Cash may pile up faster than we can use it, in which case we'll have to rethink the whole game.",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-afternoon-ch28-p030",
+          "locator": {
+            "chapter_number": 28,
+            "paragraph_index": 30,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "But our hope is — and so far we feel OK about what's happened in that — our hope is that we can deploy the money that flows in at — in businesses that come close to being as good as the ones that we've bought over the years.",
+          "unit_id": "cnbc-meeting-2004-afternoon-ch28"
+        }
+      ],
+      "publication_date": null,
+      "report_year": null,
+      "signature_date": null,
+      "source_id": "cnbc-meeting-2004-afternoon",
+      "source_raw_sha256": "deeca3d138e99fc849178849d602496b5eca1679b1fa0c92c708f932df915708",
+      "source_url": "https://buffett.cnbc.com/video/2004/05/01/afternoon-session---2004-berkshire-hathaway-annual-meeting.html",
+      "title": "28. Estimating intrinsic value",
+      "verification_scope": "Source extraction; complete semantic and audio review not established."
+    },
+    {
+      "boundary": "Whole publisher Q&A chapter, including questions and all labelled and unlabelled paragraphs. Other chapters may contain delayed follow-ups; they are not silently assumed included.",
+      "complete_within_boundary": true,
+      "context_id": "chapter:cnbc-meeting-2007-morning-ch20",
+      "date": "2007-05-05",
+      "date_basis": {
+        "catalog_date": "2007-05-05",
+        "catalog_year": 2007,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 5, 2007)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "94c5210e45bb470523df8169a57514d06867c261deaa26240fa657e00cb2b4cd",
+          "source_url": "https://buffett.cnbc.com/2007-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "date_kind": "event_date",
+      "event_date": "2007-05-05",
+      "kind": "complete_publisher_chapter",
+      "paragraphs": [
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2007-morning-ch20-p001",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 1,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: Number 2.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-2007-morning-ch20-p002",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 2,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Audience member",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "AUDIENCE MEMBER",
+          "text": "AUDIENCE MEMBER: Hello. Burkhardt Whittick (PH) from Munich in Germany.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-2007-morning-ch20-p003",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 3,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "I would like to get some more transparency on how you make investment decisions, particularly how you determine intrinsic value.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-2007-morning-ch20-p004",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 4,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "You mentioned that the theoretically correct method is discounted cash flow, but at the same time you point out the inherent difficulties of the methodology.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-2007-morning-ch20-p005",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 5,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "From other books, I see that you use multiples on operating earnings, or (inaudible) multiples. Your [former] daughter [in law] Mary, in one of her books, describes another methodology where you apply compounding economics to the value of the equity.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-2007-morning-ch20-p006",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 6,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "Could you give us a bit more transparency which quantitative approach you use and how many years out you try to quantify the results of the investments you're interested in?",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2007-morning-ch20-p007",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 7,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: I understand the question, but I'm going to pretend I don't and let Charlie answer first. (Laughs)",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2007-morning-ch20-p008",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 8,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "I really do.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Charlie Munger",
+          "id": "cnbc-meeting-2007-morning-ch20-p009",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 9,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Charlie Munger",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "CHARLIE MUNGER",
+          "text": "CHARLIE MUNGER: Yeah. When you're trying to determine something like intrinsic value and margin of safety and so on, there's no one easy method that could be simply mechanically applied by, say, a computer and make anybody who could punch the buttons rich.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Charlie Munger",
+          "id": "cnbc-meeting-2007-morning-ch20-p010",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 10,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "By definition, this is going to be a game which you play with multiple techniques and multiple models, and a lot of experience is very helpful.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Charlie Munger",
+          "id": "cnbc-meeting-2007-morning-ch20-p011",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 11,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "I don't think you can become a great investor very rapidly any more than you could become a great bone tumor pathologist very rapidly. It takes some experience and that's why it's helpful to get a very early start.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2007-morning-ch20-p012",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 12,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: But if you're — let's just say that we all decided we're going to buy a — or think about — buying a farm.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2007-morning-ch20-p013",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 13,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "And we go up 30-miles north of here and we find out that a farm up there can produce 120 bushels of corn, and it can produce 45 bushels of soybean per acre, and we know what fertilizer costs, and we know what the property taxes cost, and we know what we'll have to pay the farmer to actually do the work involved, and we'll get some number that we can make per acre, using fairly conservative assumptions.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2007-morning-ch20-p014",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 14,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "And let's just assume that when you get through making those calculations that it turns out to be that you can make $70 an acre to the owner without working at it.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2007-morning-ch20-p015",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 15,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "Then the question is how much do you pay for the $70? Do you assume that agriculture will get a little bit better over the years so that your yields will be a little higher?",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2007-morning-ch20-p016",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 16,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "Do you assume that prices will work a little higher over time? They haven't done much of that, although recently, it's been good with corn and soybeans. But over the years agriculture prices have not done too much. So you would be conservative in your assumptions, then.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2007-morning-ch20-p017",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 17,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "And you might decide that for $70 an acre, you know, you would want a — if you decided you wanted a 7 percent return, you'd pay a thousand dollars an acre.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2007-morning-ch20-p018",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 18,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "You know, if farmland is selling for 900, you know you're going to have a buy signal. And if it's selling for 1200, you're going to look at something else. That's what we do in businesses.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2007-morning-ch20-p019",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 19,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "We are trying to figure out what those corporate farms that we're looking at are going to produce. And to do that we have to understand their competitive position. We have to understand the dynamics of the business.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2007-morning-ch20-p020",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 20,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "We have to be able to look out in the future. And like I've said earlier, some businesses you can't look out very far at.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2007-morning-ch20-p021",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 21,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "But the mathematics of investment were set out by Aesop in 600BC. And he said, \"A bird in the hand is worth two in the bush.\"",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2007-morning-ch20-p022",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 22,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "Now our question is, when do we get the two? How long do we wait? How sure are we that there are two in the bush? Could there be more, you know? What's the right discount rate?",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2007-morning-ch20-p023",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 23,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "And we measure one against the other that way. I mean, we are looking at a whole bunch of businesses, how many birds are they going to give us, when are they going to give them to us, and we try to decide which ones — basically, which bushes — we want to buy out in the future.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2007-morning-ch20-p024",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 24,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "It's all about evaluating future — the future ability — to distribute cash, or to reinvest cash at high rates if it isn't distributed.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2007-morning-ch20-p025",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 25,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "Berkshire has never distributed any cash, but it's grown in its cash producing abilities, and we retain it because we think we can create more than a dollar present value by retaining it. But it's the ability to distribute cash that gives Berkshire its value.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2007-morning-ch20-p026",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 26,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "And we try to increase that ability to distribute cash year by year by year and then we try to keep it and invest it in a way so that a dollar bill is worth more than a dollar.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2007-morning-ch20-p027",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 27,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "You may have an insight into very few businesses. I mean, if we left here and walked by a McDonald's stand, you know, and you decided, would you pay a million dollars for that McDonald's stand, or a million-three, or 900,000, you'd think about how likely it was there would be more competition, whether McDonald's could change the franchise arrangement on you, whether people are going to keep eating hamburgers, you know, all kinds of things.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2007-morning-ch20-p028",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 28,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "And you actually would say to yourself this McDonald's stand will make X — X plus 5 percent — maybe in a couple years because over time prices will increase a little.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2007-morning-ch20-p029",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 29,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "And that's all investing is. But you have to know when you know what you're doing, and you have to know when you're getting outside of what I call your circle of competency, you don't have the faintest idea.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2007-morning-ch20-p030",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 30,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "Charlie.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Charlie Munger",
+          "id": "cnbc-meeting-2007-morning-ch20-p031",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 31,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Charlie Munger",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "CHARLIE MUNGER",
+          "text": "CHARLIE MUNGER: Yeah. The other thing, you've got to recognize that we've never had any system for being able to make correct judgments on the values of all businesses.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Charlie Munger",
+          "id": "cnbc-meeting-2007-morning-ch20-p032",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 32,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "We throw almost all decisions into the too hard pile, and we just sift for a few decisions that we can make that are easy. And that's a comparative process.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Charlie Munger",
+          "id": "cnbc-meeting-2007-morning-ch20-p033",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 33,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "And if you're looking for an ability to correctly value all investments at all times, we can't help you.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2007-morning-ch20-p034",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 34,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: No. We know how to step over one-foot bars. We don't know how to jump over seven-foot bars.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2007-morning-ch20-p035",
+          "locator": {
+            "chapter_number": 20,
+            "paragraph_index": 35,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "But we do know how to recognize, occasionally, what is a one-foot bar. And we know enough to stay away from the seven-foot bars, too.",
+          "unit_id": "cnbc-meeting-2007-morning-ch20"
+        }
+      ],
+      "publication_date": null,
+      "report_year": null,
+      "signature_date": null,
+      "source_id": "cnbc-meeting-2007-morning",
+      "source_raw_sha256": "dd06e6f0ba150350dc58b74eb314e1ea57ca865d491beaf7d7b391b128c6b081",
+      "source_url": "https://buffett.cnbc.com/video/2007/05/05/morning-session---2007-berkshire-hathaway-annual-meeting.html",
+      "title": "20. Quantitative approach to intrinsic value and investments",
+      "verification_scope": "Source extraction; complete semantic and audio review not established."
+    },
+    {
+      "boundary": "Whole publisher Q&A chapter, including questions and all labelled and unlabelled paragraphs. Other chapters may contain delayed follow-ups; they are not silently assumed included.",
+      "complete_within_boundary": true,
+      "context_id": "chapter:cnbc-meeting-2004-morning-ch29",
+      "date": "2004-05-01",
+      "date_basis": {
+        "catalog_date": "2004-05-01",
+        "catalog_year": 2004,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 1, 2004)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "6c555fb211e82a054d1092b8bf879931e54e664440f653fd070572911ec1bd4d",
+          "source_url": "https://buffett.cnbc.com/2004-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "date_kind": "event_date",
+      "event_date": "2004-05-01",
+      "kind": "complete_publisher_chapter",
+      "paragraphs": [
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-morning-ch29-p001",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 1,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: Number 10.",
+          "unit_id": "cnbc-meeting-2004-morning-ch29"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-2004-morning-ch29-p002",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 2,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Audience member",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "AUDIENCE MEMBER",
+          "text": "AUDIENCE MEMBER: Good morning. I'm Marc Rabinov from Melbourne, Australia.",
+          "unit_id": "cnbc-meeting-2004-morning-ch29"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-2004-morning-ch29-p003",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 3,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "Mr. Buffett and Mr. Munger, I'd like to ask you, when you assess a business and derive its intrinsic value, how do you estimate the future growth of the business, and how do you decide what margin of safety to use? Thank you.",
+          "unit_id": "cnbc-meeting-2004-morning-ch29"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-morning-ch29-p004",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 4,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: It was the future growth and what, Charlie?",
+          "unit_id": "cnbc-meeting-2004-morning-ch29"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Charlie Munger",
+          "id": "cnbc-meeting-2004-morning-ch29-p005",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 5,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Charlie Munger",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "CHARLIE MUNGER",
+          "text": "CHARLIE MUNGER: Well — I have difficulty understanding that question fully. He's talking about how do we combine our estimates of future growth with our passion for having a margin of safety. Surely, you can handle that. (Laughter)",
+          "unit_id": "cnbc-meeting-2004-morning-ch29"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-morning-ch29-p006",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 6,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: Well, I can certainly handle it as well as you can. (Laughter)",
+          "unit_id": "cnbc-meeting-2004-morning-ch29"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-morning-ch29-p007",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 7,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "Every time he laterals them off to me, you know, he calls those audibles. (Laughter)",
+          "unit_id": "cnbc-meeting-2004-morning-ch29"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-morning-ch29-p008",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 8,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "You calculate — I think you take all of the variables and calculate them reasonably conservatively. But you don't try and put too much windage in at every level.",
+          "unit_id": "cnbc-meeting-2004-morning-ch29"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-morning-ch29-p009",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 9,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "And then when you get all through, you apply the margin of safety. So I would say, don't focus too much on taking it on each variable in terms of the discount rate and the growth rate and so on. But try to be as realistic as you can on those numbers, but with any errors being on the conservative side. And then when you get all through, you apply the margin of safety.",
+          "unit_id": "cnbc-meeting-2004-morning-ch29"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-morning-ch29-p010",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 10,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "Ben Graham had a very simple formula he used for just the most obvious situations, which was to take working capital — net working capital — and try and buy it at a third off working capital. And overall, that worked for him. But that method sort of ran out of steam when the sub-working capital stocks disappeared.",
+          "unit_id": "cnbc-meeting-2004-morning-ch29"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-morning-ch29-p011",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 11,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "But it's the same thing we do in insurance. I mean, if we're trying to figure out what we should charge for, we'll just say, the chances of a 6.0 earthquake in California, well, we know that in the last century, I think that there have been 26 or so 6.0 or greater quakes in California.",
+          "unit_id": "cnbc-meeting-2004-morning-ch29"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-morning-ch29-p012",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 12,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "And let's forget about whether they occur in remote areas, let's just say we were writing a policy that paid off on a 6.0 or greater quake in California, regardless of whether it occurred in a desert and did no damage or anything.",
+          "unit_id": "cnbc-meeting-2004-morning-ch29"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-morning-ch29-p013",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 13,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "Well, we would look at the history and we'd say, \"Well, there've been 26 in the last century.\" And we would probably assume a little higher number in the next century, that'd just be our nature. But we wouldn't assume 50. If we did, we wouldn't write any business.",
+          "unit_id": "cnbc-meeting-2004-morning-ch29"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-morning-ch29-p014",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 14,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "So we would — we might assume a little higher. I would, if I was pricing it myself, I'd probably say, \"Well, I'll assume there are going to be 30, or maybe 32, or something like that.\"",
+          "unit_id": "cnbc-meeting-2004-morning-ch29"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-morning-ch29-p015",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 15,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "Then when I get all through, I'll want to price the — I'll want to put a premium on it that now puts in a margin of safety. In other words, if I figured the proper rate for 32 is a million dollars, I would probably want to charge something more than a million dollars to build in that margin of safety.",
+          "unit_id": "cnbc-meeting-2004-morning-ch29"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-morning-ch29-p016",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 16,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "But I don't want to hit it at — I want to be conservative at all the levels and then I want to have that significant margin of safety at the end.",
+          "unit_id": "cnbc-meeting-2004-morning-ch29"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-morning-ch29-p017",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 17,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "And I guess that, as I understand the question, that'd be my answer. And Charlie, do you want to add to that?",
+          "unit_id": "cnbc-meeting-2004-morning-ch29"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Charlie Munger",
+          "id": "cnbc-meeting-2004-morning-ch29-p018",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 18,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Charlie Munger",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "CHARLIE MUNGER",
+          "text": "CHARLIE MUNGER: Yeah, that book, “Deep Simplicity,” that I recommended to you says that you can predict out of those 26 earthquakes how the size will be likely to be allocated.",
+          "unit_id": "cnbc-meeting-2004-morning-ch29"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Charlie Munger",
+          "id": "cnbc-meeting-2004-morning-ch29-p019",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 19,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "In other words, there's a standard power law that will tell you the likelihood of earthquakes of varying sizes. And of course the big earthquakes are way less likely than the small ones.",
+          "unit_id": "cnbc-meeting-2004-morning-ch29"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Charlie Munger",
+          "id": "cnbc-meeting-2004-morning-ch29-p020",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 20,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "So you count the math and you know the applicable power law and you guess as to how much damage is going to — it's not that difficult.",
+          "unit_id": "cnbc-meeting-2004-morning-ch29"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-morning-ch29-p021",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 21,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: It becomes more difficult if somebody said they really want protect against a 9.0 or something like that. You know, is it one in 300 years? Is it one in a thousand years? You know, when you get really off the data points.",
+          "unit_id": "cnbc-meeting-2004-morning-ch29"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-morning-ch29-p022",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 22,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "But that is not what you're looking at in investments. You don't want to look at the things that are that — you don't want to come up with the companies where you make the assumptions that get that extreme.",
+          "unit_id": "cnbc-meeting-2004-morning-ch29"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2004-morning-ch29-p023",
+          "locator": {
+            "chapter_number": 29,
+            "paragraph_index": 23,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "And you don't have to, that's the beauty about investments. You only have to look at the ones that you feel capable of evaluating and you skip all rest.",
+          "unit_id": "cnbc-meeting-2004-morning-ch29"
+        }
+      ],
+      "publication_date": null,
+      "report_year": null,
+      "signature_date": null,
+      "source_id": "cnbc-meeting-2004-morning",
+      "source_raw_sha256": "9046d8db284afbe0d2fd6a27315408c864ea17b08eb52378deea911b0fc59a2d",
+      "source_url": "https://buffett.cnbc.com/video/2004/05/01/morning-session---2004-berkshire-hathaway-annual-meeting.html",
+      "title": "29. Method for estimating a companyâs future growth and establishing a margin of safety",
+      "verification_scope": "Source extraction; complete semantic and audio review not established."
+    },
+    {
+      "boundary": "Continuous original appendix units 285–297, from the ownership questions after the printed separator through the final paragraph of the appendix. Includes the entire owner-earnings definition, uncertainty, working-capital/LIFO qualification, contrary capital-spending examples and final accounting limitations. The earlier O/N tables and purchase-accounting explanation are outside this segment; the separate required original companion units 209–210 identify O/N as the same Scott Fetzer business. Full appendix remains available as letter-1986-0154-0297. This segment and its companion are not a continuous combined excerpt.",
+      "canonical_units_sha256": "1b039fb9161079f40cf91db048a67fe6a874d1c35b1f61fc698e0116a60e1feb",
+      "context_id": "letter-1986-0285-0297",
+      "date": "1987-02-27",
+      "date_basis": "Signature date recorded in the reviewed original-source dossier; report year is separate.",
+      "date_kind": "signature_date",
+      "decoded_encoding": "cp1252",
+      "encoding_roundtrip_verified": true,
+      "event_date": null,
+      "originals_changed": false,
+      "paragraphs": [
+        {
+          "canonical_text_sha256": "9671d835e8bb436498de816fed0c0487ec653c3d09832e96cdcc54e4e6710470",
+          "id": "berkshire-letter-1986:u0285",
+          "locator": {
+            "extracted_text_character_end": 84012,
+            "extracted_text_character_start": 83544,
+            "html_line_end": 1847,
+            "html_line_start": 1847,
+            "paragraph": 285,
+            "type": "html_text_block"
+          },
+          "reading_text": "What does all this mean for owners? Did the shareholders of Berkshire buy a business that earned $40.2 million in 1986 or did they buy one earning $28.6 million? Were those $11.6 million of new charges a real economic cost to us? Should investors pay more for the stock of Company O than of Company N? And, if a business is worth some given multiple of earnings, was Scott Fetzer worth considerably more the day before we bought it than it was worth the following day?",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "text": "What does all this mean for owners? Did the shareholders of Berkshire buy a business that earned $40.2 million in 1986 or did they buy one earning $28.6 million? Were those $11.6 million of new charges a real economic cost to us? Should investors pay more for the stock of Company O than of Company N? And, if a business is worth some given multiple of earnings, was Scott Fetzer worth considerably more the day before we bought it than it was worth the following day?",
+          "unit_id": "berkshire-letter-1986:u0285",
+          "verification": {
+            "locator_lines_contain_normalized_text": true,
+            "normalized_text_present_in_original_html": true
+          }
+        },
+        {
+          "canonical_text_sha256": "12f5de664fb43b38a71bad9fb5636833a76641a60fc07af5b2e09744ba6ab834",
+          "id": "berkshire-letter-1986:u0286",
+          "locator": {
+            "extracted_text_character_end": 84771,
+            "extracted_text_character_start": 84018,
+            "html_line_end": 1848,
+            "html_line_start": 1848,
+            "paragraph": 286,
+            "type": "html_text_block"
+          },
+          "reading_text": "If we think through these questions, we can gain some insights about what may be called \"owner earnings.\" These represent (a) reported earnings plus (b) depreciation, depletion, amortization, and certain other non-cash charges such as Company N's items (1) and (4) less ( c) the average annual amount of capitalized expenditures for plant and equipment, etc. that the business requires to fully maintain its long-term competitive position and its unit volume. (If the business requires additional working capital to maintain its competitive position and unit volume, the increment also should be included in ( c) . However, businesses following the LIFO inventory method usually do not require additional working capital if unit volume does not change.)",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "text": "If we think through these questions, we can gain some insights about what may be called \"owner earnings.\" These represent (a) reported earnings plus (b) depreciation, depletion, amortization, and certain other non-cash charges such as Company N's items (1) and (4) less ( c) the average annual amount of capitalized expenditures for plant and equipment, etc. that the business requires to fully maintain its long-term competitive position and its unit volume. (If the business requires additional working capital to maintain its competitive position and unit volume, the increment also should be included in ( c) . However, businesses following the LIFO inventory method usually do not require additional working capital if unit volume does not change.)",
+          "unit_id": "berkshire-letter-1986:u0286",
+          "verification": {
+            "locator_lines_contain_normalized_text": true,
+            "normalized_text_present_in_original_html": true
+          }
+        },
+        {
+          "canonical_text_sha256": "48c54cb3e8bfc13fa0109c784ef9a6bf0961b3d67ba3ccadf87f13166e583f49",
+          "id": "berkshire-letter-1986:u0287",
+          "locator": {
+            "extracted_text_character_end": 85261,
+            "extracted_text_character_start": 84794,
+            "html_line_end": 1852,
+            "html_line_start": 1852,
+            "paragraph": 287,
+            "type": "html_text_block"
+          },
+          "reading_text": "Our owner-earnings equation does not yield the deceptively precise figures provided by GAAP, since( c) must be a guess - and one sometimes very difficult to make. Despite this problem, we consider the owner earnings figure, not the GAAP figure, to be the relevant item for valuation purposes - both for investors in buying stocks and for managers in buying entire businesses. We agree with Keynes's observation: \"I would rather be vaguely right than precisely wrong.\"",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "text": "Our owner-earnings equation does not yield the deceptively precise figures provided by GAAP, since( c) must be a guess - and one sometimes very difficult to make. Despite this problem, we consider the owner earnings figure, not the GAAP figure, to be the relevant item for valuation purposes - both for investors in buying stocks and for managers in buying entire businesses. We agree with Keynes's observation: \"I would rather be vaguely right than precisely wrong.\"",
+          "unit_id": "berkshire-letter-1986:u0287",
+          "verification": {
+            "locator_lines_contain_normalized_text": true,
+            "normalized_text_present_in_original_html": true
+          }
+        },
+        {
+          "canonical_text_sha256": "578e9003d8f2a03372a51a8986e7035c0d5a6327a5c99c49fe19874f465409b8",
+          "id": "berkshire-letter-1986:u0288",
+          "locator": {
+            "extracted_text_character_end": 85614,
+            "extracted_text_character_start": 85266,
+            "html_line_end": 1853,
+            "html_line_start": 1853,
+            "paragraph": 288,
+            "type": "html_text_block"
+          },
+          "reading_text": "The approach we have outlined produces \"owner earnings\" for Company O and Company N that are identical, which means valuations are also identical, just as common sense would tell you should be the case. This result is reached because the sum of (a) and (b) is the same in both columns O and N, and because( c) is necessarily the same in both cases.",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "text": "The approach we have outlined produces \"owner earnings\" for Company O and Company N that are identical, which means valuations are also identical, just as common sense would tell you should be the case. This result is reached because the sum of (a) and (b) is the same in both columns O and N, and because( c) is necessarily the same in both cases.",
+          "unit_id": "berkshire-letter-1986:u0288",
+          "verification": {
+            "locator_lines_contain_normalized_text": true,
+            "normalized_text_present_in_original_html": true
+          }
+        },
+        {
+          "canonical_text_sha256": "2e8f34e721738c58f42a7fd71dd6708878ffba7685e6875961e25979665853dc",
+          "id": "berkshire-letter-1986:u0289",
+          "locator": {
+            "extracted_text_character_end": 86167,
+            "extracted_text_character_start": 85619,
+            "html_line_end": 1854,
+            "html_line_start": 1854,
+            "paragraph": 289,
+            "type": "html_text_block"
+          },
+          "reading_text": "And what do Charlie and I, as owners and managers, believe is the correct figure for the owner earnings of Scott Fetzer? Under current circumstances, we believe ( c) is very close to the \"old\" company's (b) number of $8.3 million and much below the \"new\" company's (b) number of $19.9 million. Therefore, we believe that owner earnings are far better depicted by the reported earnings in the O column than by those in the N column. In other words, we feel owner earnings of Scott Fetzer are considerably larger than the GAAP figures that we report.",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "text": "And what do Charlie and I, as owners and managers, believe is the correct figure for the owner earnings of Scott Fetzer? Under current circumstances, we believe ( c) is very close to the \"old\" company's (b) number of $8.3 million and much below the \"new\" company's (b) number of $19.9 million. Therefore, we believe that owner earnings are far better depicted by the reported earnings in the O column than by those in the N column. In other words, we feel owner earnings of Scott Fetzer are considerably larger than the GAAP figures that we report.",
+          "unit_id": "berkshire-letter-1986:u0289",
+          "verification": {
+            "locator_lines_contain_normalized_text": true,
+            "normalized_text_present_in_original_html": true
+          }
+        },
+        {
+          "canonical_text_sha256": "07177c63662b8a93272b9392214e8abdb4c268a3e932a6e6d9ef1b13f46c317e",
+          "id": "berkshire-letter-1986:u0290",
+          "locator": {
+            "extracted_text_character_end": 86848,
+            "extracted_text_character_start": 86172,
+            "html_line_end": 1855,
+            "html_line_start": 1855,
+            "paragraph": 290,
+            "type": "html_text_block"
+          },
+          "reading_text": "That is obviously a happy state of affairs. But calculations of this sort usually do not provide such pleasant news. Most managers probably will acknowledge that they need to spend something more than (b) on their businesses over the longer term just to hold their ground in terms of both unit volume and competitive position. When this imperative exists - that is, when ( c) exceeds (b) - GAAP earnings overstate owner earnings. Frequently this overstatement is substantial. The oil industry has in recent years provided a conspicuous example of this phenomenon. Had most major oil companies spent only (b) each year, they would have guaranteed their shrinkage in real terms.",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "text": "That is obviously a happy state of affairs. But calculations of this sort usually do not provide such pleasant news. Most managers probably will acknowledge that they need to spend something more than (b) on their businesses over the longer term just to hold their ground in terms of both unit volume and competitive position. When this imperative exists - that is, when ( c) exceeds (b) - GAAP earnings overstate owner earnings. Frequently this overstatement is substantial. The oil industry has in recent years provided a conspicuous example of this phenomenon. Had most major oil companies spent only (b) each year, they would have guaranteed their shrinkage in real terms.",
+          "unit_id": "berkshire-letter-1986:u0290",
+          "verification": {
+            "locator_lines_contain_normalized_text": true,
+            "normalized_text_present_in_original_html": true
+          }
+        },
+        {
+          "canonical_text_sha256": "0fe1c4b51368eae59611c4f82cc48b4d809d5e452b08c2f2ea1865f9cce37906",
+          "id": "berkshire-letter-1986:u0291",
+          "locator": {
+            "extracted_text_character_end": 87586,
+            "extracted_text_character_start": 86853,
+            "html_line_end": 1856,
+            "html_line_start": 1856,
+            "paragraph": 291,
+            "type": "html_text_block"
+          },
+          "reading_text": "All of this points up the absurdity of the \"cash flow\" numbers that are often set forth in Wall Street reports. These numbers routinely include (a) plus (b) - but do not subtract ( c) . Most sales brochures of investment bankers also feature deceptive presentations of this kind. These imply that the business being offered is the commercial counterpart of the Pyramids - forever state-of-the-art, never needing to be replaced, improved or refurbished. Indeed, if all U.S. corporations were to be offered simultaneously for sale through our leading investment bankers - and if the sales brochures describing them were to be believed - governmental projections of national plant and equipment spending would have to be slashed by 90%.",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "text": "All of this points up the absurdity of the \"cash flow\" numbers that are often set forth in Wall Street reports. These numbers routinely include (a) plus (b) - but do not subtract ( c) . Most sales brochures of investment bankers also feature deceptive presentations of this kind. These imply that the business being offered is the commercial counterpart of the Pyramids - forever state-of-the-art, never needing to be replaced, improved or refurbished. Indeed, if all U.S. corporations were to be offered simultaneously for sale through our leading investment bankers - and if the sales brochures describing them were to be believed - governmental projections of national plant and equipment spending would have to be slashed by 90%.",
+          "unit_id": "berkshire-letter-1986:u0291",
+          "verification": {
+            "locator_lines_contain_normalized_text": true,
+            "normalized_text_present_in_original_html": true
+          }
+        },
+        {
+          "canonical_text_sha256": "e52725e995b645af3c3602d37bba1491b4c16846e7f49aff5b40431b138ee1bb",
+          "id": "berkshire-letter-1986:u0292",
+          "locator": {
+            "extracted_text_character_end": 88231,
+            "extracted_text_character_start": 87591,
+            "html_line_end": 1857,
+            "html_line_start": 1857,
+            "paragraph": 292,
+            "type": "html_text_block"
+          },
+          "reading_text": "\"Cash Flow\", true, may serve as a shorthand of some utility in descriptions of certain real estate businesses or other enterprises that make huge initial outlays and only tiny outlays thereafter. A company whose only holding is a bridge or an extremely long-lived gas field would be an example. But \"cash flow\" is meaningless in such businesses as manufacturing, retailing, extractive companies, and utilities because, for them, ( c) is always significant. To be sure, businesses of this kind may in a given year be able to defer capital spending. But over a five- or ten-year period, they must make the investment - or the business decays.",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "text": "\"Cash Flow\", true, may serve as a shorthand of some utility in descriptions of certain real estate businesses or other enterprises that make huge initial outlays and only tiny outlays thereafter. A company whose only holding is a bridge or an extremely long-lived gas field would be an example. But \"cash flow\" is meaningless in such businesses as manufacturing, retailing, extractive companies, and utilities because, for them, ( c) is always significant. To be sure, businesses of this kind may in a given year be able to defer capital spending. But over a five- or ten-year period, they must make the investment - or the business decays.",
+          "unit_id": "berkshire-letter-1986:u0292",
+          "verification": {
+            "locator_lines_contain_normalized_text": true,
+            "normalized_text_present_in_original_html": true
+          }
+        },
+        {
+          "canonical_text_sha256": "8ddb7684cda71e6e22092e5f78287a870fb8e8c24275a88fac3350c069a42ad1",
+          "id": "berkshire-letter-1986:u0293",
+          "locator": {
+            "extracted_text_character_end": 89057,
+            "extracted_text_character_start": 88237,
+            "html_line_end": 1858,
+            "html_line_start": 1858,
+            "paragraph": 293,
+            "type": "html_text_block"
+          },
+          "reading_text": "Why, then, are \"cash flow\" numbers so popular today? In answer, we confess our cynicism: we believe these numbers are frequently used by marketers of businesses and securities in attempts to justify the unjustifiable (and thereby to sell what should be the unsalable). When (a) - that is, GAAP earnings - looks by itself inadequate to service debt of a junk bond or justify a foolish stock price, how convenient it becomes for salesmen to focus on (a) + (b). But you shouldn't add (b) without subtracting ( c) : though dentists correctly claim that if you ignore your teeth they'll go away, the same is not true for ( c) . The company or investor believing that the debt-servicing ability or the equity valuation of an enterprise can be measured by totaling (a) and (b) while ignoring ( c) is headed for certain trouble.",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "text": "Why, then, are \"cash flow\" numbers so popular today? In answer, we confess our cynicism: we believe these numbers are frequently used by marketers of businesses and securities in attempts to justify the unjustifiable (and thereby to sell what should be the unsalable). When (a) - that is, GAAP earnings - looks by itself inadequate to service debt of a junk bond or justify a foolish stock price, how convenient it becomes for salesmen to focus on (a) + (b). But you shouldn't add (b) without subtracting ( c) : though dentists correctly claim that if you ignore your teeth they'll go away, the same is not true for ( c) . The company or investor believing that the debt-servicing ability or the equity valuation of an enterprise can be measured by totaling (a) and (b) while ignoring ( c) is headed for certain trouble.",
+          "unit_id": "berkshire-letter-1986:u0293",
+          "verification": {
+            "locator_lines_contain_normalized_text": true,
+            "normalized_text_present_in_original_html": true
+          }
+        },
+        {
+          "canonical_text_sha256": "109510644bb4c21f8eb3bdf0be4db1175a5311a1f6ce66b3f05a8bacae47a8b4",
+          "id": "berkshire-letter-1986:u0294",
+          "locator": {
+            "extracted_text_character_end": 89067,
+            "extracted_text_character_start": 89062,
+            "html_line_end": 1859,
+            "html_line_start": 1859,
+            "paragraph": 294,
+            "type": "html_text_block"
+          },
+          "reading_text": "* * *",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "text": "* * *",
+          "unit_id": "berkshire-letter-1986:u0294",
+          "verification": {
+            "locator_lines_contain_normalized_text": true,
+            "normalized_text_present_in_original_html": true
+          }
+        },
+        {
+          "canonical_text_sha256": "2aa2358ccd0152180da0cfeb1488913f2dc79853f75270a2f4b2d8a67677ed8e",
+          "id": "berkshire-letter-1986:u0295",
+          "locator": {
+            "extracted_text_character_end": 89834,
+            "extracted_text_character_start": 89073,
+            "html_line_end": 1860,
+            "html_line_start": 1860,
+            "paragraph": 295,
+            "type": "html_text_block"
+          },
+          "reading_text": "To sum up: in the case of both Scott Fetzer and our other businesses, we feel that (b) on an historical-cost basis - i.e., with both amortization of intangibles and other purchase-price adjustments excluded - is quite close in amount to ( c) . (The two items are not identical, of course. For example, at See's we annually make capitalized expenditures that exceed depreciation by $500,000 to $1 million, simply to hold our ground competitively.) Our conviction about this point is the reason we show our amortization and other purchase-price adjustment items separately in the table on page 8 and is also our reason for viewing the earnings of the individual businesses as reported there as much more closely approximating owner earnings than the GAAP figures.",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "text": "To sum up: in the case of both Scott Fetzer and our other businesses, we feel that (b) on an historical-cost basis - i.e., with both amortization of intangibles and other purchase-price adjustments excluded - is quite close in amount to ( c) . (The two items are not identical, of course. For example, at See's we annually make capitalized expenditures that exceed depreciation by $500,000 to $1 million, simply to hold our ground competitively.) Our conviction about this point is the reason we show our amortization and other purchase-price adjustment items separately in the table on page 8 and is also our reason for viewing the earnings of the individual businesses as reported there as much more closely approximating owner earnings than the GAAP figures.",
+          "unit_id": "berkshire-letter-1986:u0295",
+          "verification": {
+            "locator_lines_contain_normalized_text": true,
+            "normalized_text_present_in_original_html": true
+          }
+        },
+        {
+          "canonical_text_sha256": "f22665538b711bcb9ef390f8594cc5eabc9e0242f99d237be8ef1d0638242cc6",
+          "id": "berkshire-letter-1986:u0296",
+          "locator": {
+            "extracted_text_character_end": 90107,
+            "extracted_text_character_start": 89840,
+            "html_line_end": 1861,
+            "html_line_start": 1861,
+            "paragraph": 296,
+            "type": "html_text_block"
+          },
+          "reading_text": "Questioning GAAP figures may seem impious to some. After all, what are we paying the accountants for if it is not to deliver us the \"truth\" about our business. But the accountants' job is to record, not to evaluate. The evaluation job falls to investors and managers.",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "text": "Questioning GAAP figures may seem impious to some. After all, what are we paying the accountants for if it is not to deliver us the \"truth\" about our business. But the accountants' job is to record, not to evaluate. The evaluation job falls to investors and managers.",
+          "unit_id": "berkshire-letter-1986:u0296",
+          "verification": {
+            "locator_lines_contain_normalized_text": true,
+            "normalized_text_present_in_original_html": true
+          }
+        },
+        {
+          "canonical_text_sha256": "5e1c54827ecb2e62bd866c082915296e2310575dd15858980df593ef6e9e04c5",
+          "id": "berkshire-letter-1986:u0297",
+          "locator": {
+            "extracted_text_character_end": 90554,
+            "extracted_text_character_start": 90113,
+            "html_line_end": 1862,
+            "html_line_start": 1862,
+            "paragraph": 297,
+            "type": "html_text_block"
+          },
+          "reading_text": "Accounting numbers, of course, are the language of business and as such are of enormous help to anyone evaluating the worth of a business and tracking its progress. Charlie and I would be lost without these numbers: they invariably are the starting point for us in evaluating our own businesses and those of others. Managers and owners need to remember, however, that accounting is but an aid to business thinking, never a substitute for it.",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "text": "Accounting numbers, of course, are the language of business and as such are of enormous help to anyone evaluating the worth of a business and tracking its progress. Charlie and I would be lost without these numbers: they invariably are the starting point for us in evaluating our own businesses and those of others. Managers and owners need to remember, however, that accounting is but an aid to business thinking, never a substitute for it.",
+          "unit_id": "berkshire-letter-1986:u0297",
+          "verification": {
+            "locator_lines_contain_normalized_text": true,
+            "normalized_text_present_in_original_html": true
+          }
+        }
+      ],
+      "parent_context_id": "letter-1986-0154-0297",
+      "publication_date": null,
+      "raw_sha256": "7a1c77d00cd18b0ce312eae72c95bf45c8da7d0169451f4ed67924dbff2562e8",
+      "report_year": 1986,
+      "required_companion_context_ids": [
+        "letter-1986-0209-0210"
+      ],
+      "review_status": "Paragraph text inherited unchanged from source-verified context. Compact selection boundaries submitted separately for independent review.",
+      "signature_date": "1987-02-27",
+      "source_id": "berkshire-letter-1986",
+      "source_url": "https://www.berkshirehathaway.com/letters/1986.html",
+      "title": "Owner earnings: full concluding discussion and qualifications",
+      "title_kind": "Editorial locator label; paragraph text is unchanged original.",
+      "verification_scope": "Key statements and qualifications read directly in the archived original HTML and compared with canonical units. Whitespace-only reading layer. No current accounting, tax, market or company condition is established."
+    },
+    {
+      "boundary": "Whole logical section identified by the existing source-linked HTML reading structure. Text comes from canonical units, not editorial summaries.",
+      "complete_within_boundary": true,
+      "context_id": "section:berkshire-letter-1984:read008",
+      "date": null,
+      "date_basis": {
+        "catalog_date": null,
+        "catalog_year": 1984,
+        "date_note": null,
+        "source_date_basis": "signature_date_not_yet_verified"
+      },
+      "date_kind": "report_year_only",
+      "event_date": null,
+      "kind": "complete_html_letter_section",
+      "paragraphs": [
+        {
+          "id": "berkshire-letter-1984:u0099",
+          "locator": {
+            "extracted_text_character_end": 53176,
+            "extracted_text_character_start": 53139,
+            "html_line_end": 978,
+            "html_line_start": 978,
+            "paragraph": 99,
+            "type": "html_text_block"
+          },
+          "speaker": null,
+          "speaker_basis": "Original unit metadata only; no speaker inferred from document title.",
+          "text": "Washington Public Power Supply System",
+          "unit_id": "berkshire-letter-1984:u0099"
+        },
+        {
+          "id": "berkshire-letter-1984:u0100",
+          "locator": {
+            "extracted_text_character_end": 54042,
+            "extracted_text_character_start": 53183,
+            "html_line_end": 993,
+            "html_line_start": 980,
+            "paragraph": 100,
+            "type": "html_text_block"
+          },
+          "speaker": null,
+          "speaker_basis": "Original unit metadata only; no speaker inferred from document title.",
+          "text": "From October, 1983 through June, 1984 Berkshire’s insurance \nsubsidiaries continuously purchased large quantities of bonds of \nProjects 1, 2, and 3 of Washington Public Power Supply System \n(“WPPSS”).  This is the same entity that, on July 1, 1983, \ndefaulted on $2.2 billion of bonds issued to finance partial \nconstruction of the now-abandoned Projects 4 and 5. While there \nare material differences in the obligors, promises, and \nproperties underlying the two categories of bonds, the problems \nof Projects 4 and 5 have cast a major cloud over Projects 1, 2, \nand 3, and might possibly cause serious problems for the latter \nissues.  In addition, there have been a multitude of problems \nrelated directly to Projects 1, 2, and 3 that could weaken or \ndestroy an otherwise strong credit position arising from \nguarantees by Bonneville Power Administration.",
+          "unit_id": "berkshire-letter-1984:u0100"
+        },
+        {
+          "id": "berkshire-letter-1984:u0101",
+          "locator": {
+            "extracted_text_character_end": 54287,
+            "extracted_text_character_start": 54049,
+            "html_line_end": 998,
+            "html_line_start": 995,
+            "paragraph": 101,
+            "type": "html_text_block"
+          },
+          "speaker": null,
+          "speaker_basis": "Original unit metadata only; no speaker inferred from document title.",
+          "text": "Despite these important negatives, Charlie and I judged the \nrisks at the time we purchased the bonds and at the prices \nBerkshire paid (much lower than present prices) to be \nconsiderably more than compensated for by prospects of profit.",
+          "unit_id": "berkshire-letter-1984:u0101"
+        },
+        {
+          "id": "berkshire-letter-1984:u0102",
+          "locator": {
+            "extracted_text_character_end": 54988,
+            "extracted_text_character_start": 54294,
+            "html_line_end": 1010,
+            "html_line_start": 1000,
+            "paragraph": 102,
+            "type": "html_text_block"
+          },
+          "speaker": null,
+          "speaker_basis": "Original unit metadata only; no speaker inferred from document title.",
+          "text": "As you know, we buy marketable stocks for our insurance \ncompanies based upon the criteria we would apply in the purchase \nof an entire business.  This business-valuation approach is not \nwidespread among professional money managers and is scorned by \nmany academics.  Nevertheless, it has served its followers well \n(to which the academics seem to say, “Well, it may be all right \nin practice, but it will never work in theory.”) Simply put, we \nfeel that if we can buy small pieces of businesses with \nsatisfactory underlying economics at a fraction of the per-share \nvalue of the entire business, something good is likely to happen \nto us - particularly if we own a group of such securities.",
+          "unit_id": "berkshire-letter-1984:u0102"
+        },
+        {
+          "id": "berkshire-letter-1984:u0103",
+          "locator": {
+            "extracted_text_character_end": 56065,
+            "extracted_text_character_start": 54995,
+            "html_line_end": 1028,
+            "html_line_start": 1012,
+            "paragraph": 103,
+            "type": "html_text_block"
+          },
+          "speaker": null,
+          "speaker_basis": "Original unit metadata only; no speaker inferred from document title.",
+          "text": "We extend this business-valuation approach even to bond \npurchases such as WPPSS.  We compare the $139 million cost of our \nyearend investment in WPPSS to a similar $139 million investment \nin an operating business.  In the case of WPPSS, the “business” \ncontractually earns $22.7 million after tax (via the interest \npaid on the bonds), and those earnings are available to us \ncurrently in cash.  We are unable to buy operating businesses \nwith economics close to these.  Only a relatively few businesses \nearn the 16.3% after tax on unleveraged capital that our WPPSS \ninvestment does and those businesses, when available for \npurchase, sell at large premiums to that capital.  In the average \nnegotiated business transaction, unleveraged corporate earnings \nof $22.7 million after-tax (equivalent to about $45 million pre-\ntax) might command a price of $250 - $300 million (or sometimes \nfar more).  For a business we understand well and strongly like, \nwe will gladly pay that much.  But it is double the price we paid \nto realize the same earnings from WPPSS bonds.",
+          "unit_id": "berkshire-letter-1984:u0103"
+        },
+        {
+          "id": "berkshire-letter-1984:u0104",
+          "locator": {
+            "extracted_text_character_end": 56494,
+            "extracted_text_character_start": 56072,
+            "html_line_end": 1036,
+            "html_line_start": 1030,
+            "paragraph": 104,
+            "type": "html_text_block"
+          },
+          "speaker": null,
+          "speaker_basis": "Original unit metadata only; no speaker inferred from document title.",
+          "text": "However, in the case of WPPSS, there is what we view to be a \nvery slight risk that the “business” could be worth nothing \nwithin a year or two.  There also is the risk that interest \npayments might be interrupted for a considerable period of time.  \nFurthermore, the most that the “business” could be worth is about \nthe $205 million face value of the bonds that we own, an amount \nonly 48% higher than the price we paid.",
+          "unit_id": "berkshire-letter-1984:u0104"
+        },
+        {
+          "id": "berkshire-letter-1984:u0105",
+          "locator": {
+            "extracted_text_character_end": 56939,
+            "extracted_text_character_start": 56501,
+            "html_line_end": 1044,
+            "html_line_start": 1038,
+            "paragraph": 105,
+            "type": "html_text_block"
+          },
+          "speaker": null,
+          "speaker_basis": "Original unit metadata only; no speaker inferred from document title.",
+          "text": "This ceiling on upside potential is an important minus.  It \nshould be realized, however, that the great majority of operating \nbusinesses have a limited upside potential also unless more \ncapital is continuously invested in them.  That is so because \nmost businesses are unable to significantly improve their average \nreturns on equity - even under inflationary conditions, though \nthese were once thought to automatically raise returns.",
+          "unit_id": "berkshire-letter-1984:u0105"
+        },
+        {
+          "id": "berkshire-letter-1984:u0106",
+          "locator": {
+            "extracted_text_character_end": 57636,
+            "extracted_text_character_start": 56946,
+            "html_line_end": 1056,
+            "html_line_start": 1046,
+            "paragraph": 106,
+            "type": "html_text_block"
+          },
+          "speaker": null,
+          "speaker_basis": "Original unit metadata only; no speaker inferred from document title.",
+          "text": "(Let’s push our bond-as-a-business example one notch \nfurther: if you elect to “retain” the annual earnings of a 12% \nbond by using the proceeds from coupons to buy more bonds, \nearnings of that bond “business” will grow at a rate comparable \nto that of most operating businesses that similarly reinvest all \nearnings.  In the first instance, a 30-year, zero-coupon, 12% \nbond purchased today for $10 million will be worth $300 million \nin 2015.  In the second, a $10 million business that regularly \nearns 12% on equity and retains all earnings to grow, will also \nend up with $300 million of capital in 2015.  Both the business \nand the bond will earn over $32 million in the final year.)",
+          "unit_id": "berkshire-letter-1984:u0106"
+        },
+        {
+          "id": "berkshire-letter-1984:u0107",
+          "locator": {
+            "extracted_text_character_end": 58289,
+            "extracted_text_character_start": 57643,
+            "html_line_end": 1068,
+            "html_line_start": 1058,
+            "paragraph": 107,
+            "type": "html_text_block"
+          },
+          "speaker": null,
+          "speaker_basis": "Original unit metadata only; no speaker inferred from document title.",
+          "text": "Our approach to bond investment - treating it as an unusual \nsort of “business” with special advantages and disadvantages - \nmay strike you as a bit quirky.  However, we believe that many \nstaggering errors by investors could have been avoided if they \nhad viewed bond investment with a businessman’s perspective.  For \nexample, in 1946, 20-year AAA tax-exempt bonds traded at slightly \nbelow a 1% yield.  In effect, the buyer of those bonds at that \ntime bought a “business” that earned about 1% on “book value” \n(and that, moreover, could never earn a dime more than 1% on \nbook), and paid 100 cents on the dollar for that abominable \nbusiness.",
+          "unit_id": "berkshire-letter-1984:u0107"
+        },
+        {
+          "id": "berkshire-letter-1984:u0108",
+          "locator": {
+            "extracted_text_character_end": 59419,
+            "extracted_text_character_start": 58296,
+            "html_line_end": 1087,
+            "html_line_start": 1070,
+            "paragraph": 108,
+            "type": "html_text_block"
+          },
+          "speaker": null,
+          "speaker_basis": "Original unit metadata only; no speaker inferred from document title.",
+          "text": "If an investor had been business-minded enough to think in \nthose terms - and that was the precise reality of the bargain \nstruck - he would have laughed at the proposition and walked \naway.  For, at the same time, businesses with excellent future \nprospects could have been bought at, or close to, book value \nwhile earning 10%, 12%, or 15% after tax on book.  Probably no \nbusiness in America changed hands in 1946 at book value that the \nbuyer believed lacked the ability to earn more than 1% on book.  \nBut investors with bond-buying habits eagerly made economic \ncommitments throughout the year on just that basis.  Similar, \nalthough less extreme, conditions prevailed for the next two \ndecades as bond investors happily signed up for twenty or thirty \nyears on terms outrageously inadequate by business standards. \n(In what I think is by far the best book on investing ever \nwritten - “The Intelligent Investor”, by Ben Graham - the last \nsection of the last chapter begins with, “Investment is most \nintelligent when it is most businesslike.” This section is called \n“A Final Word”, and it is appropriately titled.)",
+          "unit_id": "berkshire-letter-1984:u0108"
+        },
+        {
+          "id": "berkshire-letter-1984:u0109",
+          "locator": {
+            "extracted_text_character_end": 59996,
+            "extracted_text_character_start": 59426,
+            "html_line_end": 1097,
+            "html_line_start": 1089,
+            "paragraph": 109,
+            "type": "html_text_block"
+          },
+          "speaker": null,
+          "speaker_basis": "Original unit metadata only; no speaker inferred from document title.",
+          "text": "We will emphasize again that there is unquestionably some \nrisk in the WPPSS commitment.  It is also the sort of risk that \nis difficult to evaluate.  Were Charlie and I to deal with 50 \nsimilar evaluations over a lifetime, we would expect our judgment \nto prove reasonably satisfactory.  But we do not get the chance \nto make 50 or even 5 such decisions in a single year.  Even \nthough our long-term results may turn out fine, in any given year \nwe run a risk that we will look extraordinarily foolish. (That’s \nwhy all of these sentences say “Charlie and I”, or “we”.)",
+          "unit_id": "berkshire-letter-1984:u0109"
+        },
+        {
+          "id": "berkshire-letter-1984:u0110",
+          "locator": {
+            "extracted_text_character_end": 60452,
+            "extracted_text_character_start": 60003,
+            "html_line_end": 1106,
+            "html_line_start": 1099,
+            "paragraph": 110,
+            "type": "html_text_block"
+          },
+          "speaker": null,
+          "speaker_basis": "Original unit metadata only; no speaker inferred from document title.",
+          "text": "Most managers have very little incentive to make the \nintelligent-but-with-some-chance-of-looking-like-an-idiot \ndecision.  Their personal gain/loss ratio is all too obvious: if \nan unconventional decision works out well, they get a pat on the \nback and, if it works out poorly, they get a pink slip. (Failing \nconventionally is the route to go; as a group, lemmings may have \na rotten image, but no individual lemming has ever received bad \npress.)",
+          "unit_id": "berkshire-letter-1984:u0110"
+        },
+        {
+          "id": "berkshire-letter-1984:u0111",
+          "locator": {
+            "extracted_text_character_end": 60790,
+            "extracted_text_character_start": 60459,
+            "html_line_end": 1113,
+            "html_line_start": 1108,
+            "paragraph": 111,
+            "type": "html_text_block"
+          },
+          "speaker": null,
+          "speaker_basis": "Original unit metadata only; no speaker inferred from document title.",
+          "text": "Our equation is different.  With 47% of Berkshire’s stock, \nCharlie and I don’t worry about being fired, and we receive our \nrewards as owners, not managers.  Thus we behave with Berkshire’s \nmoney as we would with our own.  That frequently leads us to \nunconventional behavior both in investments and general business \nmanagement.",
+          "unit_id": "berkshire-letter-1984:u0111"
+        },
+        {
+          "id": "berkshire-letter-1984:u0112",
+          "locator": {
+            "extracted_text_character_end": 61385,
+            "extracted_text_character_start": 60797,
+            "html_line_end": 1124,
+            "html_line_start": 1115,
+            "paragraph": 112,
+            "type": "html_text_block"
+          },
+          "speaker": null,
+          "speaker_basis": "Original unit metadata only; no speaker inferred from document title.",
+          "text": "We remain unconventional in the degree to which we \nconcentrate the investments of our insurance companies, including \nthose in WPPSS bonds.  This concentration makes sense only \nbecause our insurance business is conducted from a position of \nexceptional financial strength.  For almost all other insurers, a \ncomparable degree of concentration (or anything close to it) \nwould be totally inappropriate.  Their capital positions are not \nstrong enough to withstand a big error, no matter how attractive \nan investment opportunity might appear when analyzed on the basis \nof probabilities.",
+          "unit_id": "berkshire-letter-1984:u0112"
+        },
+        {
+          "id": "berkshire-letter-1984:u0113",
+          "locator": {
+            "extracted_text_character_end": 61937,
+            "extracted_text_character_start": 61392,
+            "html_line_end": 1134,
+            "html_line_start": 1126,
+            "paragraph": 113,
+            "type": "html_text_block"
+          },
+          "speaker": null,
+          "speaker_basis": "Original unit metadata only; no speaker inferred from document title.",
+          "text": "With our financial strength we can own large blocks of a few \nsecurities that we have thought hard about and bought at \nattractive prices. (Billy Rose described the problem of over-\ndiversification: “If you have a harem of forty women, you never \nget to know any of them very well.”) Over time our policy of \nconcentration should produce superior results, though these will \nbe tempered by our large size.  When this policy produces a \nreally bad year, as it must, at least you will know that our \nmoney was committed on the same basis as yours.",
+          "unit_id": "berkshire-letter-1984:u0113"
+        },
+        {
+          "id": "berkshire-letter-1984:u0114",
+          "locator": {
+            "extracted_text_character_end": 63100,
+            "extracted_text_character_start": 61944,
+            "html_line_end": 1154,
+            "html_line_start": 1136,
+            "paragraph": 114,
+            "type": "html_text_block"
+          },
+          "speaker": null,
+          "speaker_basis": "Original unit metadata only; no speaker inferred from document title.",
+          "text": "We made the major part of our WPPSS investment at different \nprices and under somewhat different factual circumstances than \nexist at present.  If we decide to change our position, we will \nnot inform shareholders until long after the change has been \ncompleted. (We may be buying or selling as you read this.) The \nbuying and selling of securities is a competitive business, and \neven a modest amount of added competition on either side can cost \nus a great deal of money.  Our WPPSS purchases illustrate this \nprinciple.  From October, 1983 through June, 1984, we attempted \nto buy almost all the bonds that we could of Projects 1, 2, and \n3. Yet we purchased less than 3% of the bonds outstanding.  Had \nwe faced even a few additional well-heeled investors, stimulated \nto buy because they knew we were, we could have ended up with a \nmaterially smaller amount of bonds, purchased at a materially \nhigher price. (A couple of coat-tail riders easily could have \ncost us $5 million.) For this reason, we will not comment about \nour activities in securities - neither to the press, nor \nshareholders, nor to anyone else - unless legally required to do \nso.",
+          "unit_id": "berkshire-letter-1984:u0114"
+        },
+        {
+          "id": "berkshire-letter-1984:u0115",
+          "locator": {
+            "extracted_text_character_end": 63594,
+            "extracted_text_character_start": 63107,
+            "html_line_end": 1163,
+            "html_line_start": 1156,
+            "paragraph": 115,
+            "type": "html_text_block"
+          },
+          "speaker": null,
+          "speaker_basis": "Original unit metadata only; no speaker inferred from document title.",
+          "text": "One final observation regarding our WPPSS purchases: we \ndislike the purchase of most long-term bonds under most \ncircumstances and have bought very few in recent years.  That’s \nbecause bonds are as sound as a dollar - and we view the long-\nterm outlook for dollars as dismal.  We believe substantial \ninflation lies ahead, although we have no idea what the average \nrate will turn out to be.  Furthermore, we think there is a \nsmall, but not insignificant, chance of runaway inflation.",
+          "unit_id": "berkshire-letter-1984:u0115"
+        },
+        {
+          "id": "berkshire-letter-1984:u0116",
+          "locator": {
+            "extracted_text_character_end": 64162,
+            "extracted_text_character_start": 63601,
+            "html_line_end": 1173,
+            "html_line_start": 1165,
+            "paragraph": 116,
+            "type": "html_text_block"
+          },
+          "speaker": null,
+          "speaker_basis": "Original unit metadata only; no speaker inferred from document title.",
+          "text": "Such a possibility may seem absurd, considering the rate to \nwhich inflation has dropped.  But we believe that present fiscal \npolicy - featuring a huge deficit - is both extremely dangerous \nand difficult to reverse. (So far, most politicians in both \nparties have followed Charlie Brown’s advice: “No problem is so \nbig that it can’t be run away from.”) Without a reversal, high \nrates of inflation may be delayed (perhaps for a long time), but \nwill not be avoided.  If high rates materialize, they bring with \nthem the potential for a runaway upward spiral.",
+          "unit_id": "berkshire-letter-1984:u0116"
+        },
+        {
+          "id": "berkshire-letter-1984:u0117",
+          "locator": {
+            "extracted_text_character_end": 64827,
+            "extracted_text_character_start": 64169,
+            "html_line_end": 1185,
+            "html_line_start": 1175,
+            "paragraph": 117,
+            "type": "html_text_block"
+          },
+          "speaker": null,
+          "speaker_basis": "Original unit metadata only; no speaker inferred from document title.",
+          "text": "While there is not much to choose between bonds and stocks \n(as a class) when annual inflation is in the 5%-10% range, \nrunaway inflation is a different story.  In that circumstance, a \ndiversified stock portfolio would almost surely suffer an \nenormous loss in real value.  But bonds already outstanding would \nsuffer far more.  Thus, we think an all-bond portfolio carries a \nsmall but unacceptable “wipe out” risk, and we require any \npurchase of long-term bonds to clear a special hurdle.  Only when \nbond purchases appear decidedly superior to other business \nopportunities will we engage in them.  Those occasions are likely \nto be few and far between.",
+          "unit_id": "berkshire-letter-1984:u0117"
+        }
+      ],
+      "publication_date": null,
+      "report_year": 1984,
+      "signature_date": null,
+      "source_id": "berkshire-letter-1984",
+      "source_raw_sha256": "c1eea368a005ea4c26c5c32c47da48255ecf21bd15ec7d8af174e750d2e73ad8",
+      "source_url": "https://www.berkshirehathaway.com/letters/1984.html",
+      "title": "Washington Public Power Supply System",
+      "verification_scope": "Source extraction; complete semantic and audio review not established."
+    }
+  ],
+  "scope": "Exact cited context IDs and original paragraphs from repository archive. Not all selected unused contexts."
+}

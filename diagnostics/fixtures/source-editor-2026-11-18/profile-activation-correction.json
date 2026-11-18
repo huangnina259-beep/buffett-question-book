@@ -1,0 +1,7 @@
+{
+  "misleadingArtifactName": "deepseek-http-valuation.json",
+  "verifiedActualProfiles": "MiniMax planner + MiniMax writer + DeepSeek editor. The dev.vars edit was not hot-reloaded. Allfirst4 actualHTTP jobs used this profile.",
+  "observedFrom": "http-private-diagnostics.json profiles",
+  "correction": "Restarted owned Worker after all requests ended. Next attempt must verify actual storedprofile before attributing results.",
+  "noArtifactsOverwritten": true
+}

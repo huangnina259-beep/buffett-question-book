@@ -11,6 +11,8 @@ const steps=[
   ['TypeScript',[resolve(app,'node_modules/typescript/bin/tsc'),'--noEmit','--incremental','false']],
   ['Backend state, budgets and reviewer gate',[resolve(here,'offline-backend-checks.mjs')]],
   ['Parser and quotation rules',[resolve(here,'flat-writer-32-checks.mjs')]],
+  ['Quoted terms followed by dashes',[resolve(here,'check-quote-dash-boundary.mjs')]],
+  ['Source editor evidence boundary',[resolve(here,'check-source-editor.mjs')]],
   ['Bounded transport',[resolve(here,'stream-check.mjs')]],
   ['Retrieval routing and snapshot integrity',[resolve(here,'check-retrieval.mjs')]],
   ['Saved-response parser replay',[resolve(here,'replay-saved-outputs.mjs')]],

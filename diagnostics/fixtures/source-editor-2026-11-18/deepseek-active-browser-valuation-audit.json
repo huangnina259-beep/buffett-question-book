@@ -1,0 +1,316 @@
+{
+  "review_id": "deepseek-active-browser-valuation-independent-audit-2026-11-18",
+  "scope": {
+    "evidence_file": "deepseek-active-browser-valuation-evidence.json",
+    "question_description": "Work out a company’s worth before deciding whether its shares are a bargain; the evidence export does not include the exact submitted question field.",
+    "evidence": "The unchanged exported answer, its exact 25-reference map, and all five exported complete cited original contexts. Unused selected contexts are outside this export.",
+    "network_calls": 0,
+    "model_calls": 0,
+    "answer_edits": false,
+    "boundary": "One actual browser-route answer, independently source-audited by AI. This is not human acceptance, deployment acceptance or a whole-model reliability result."
+  },
+  "input_sha256": {
+    "deepseek-active-browser-valuation-evidence.json": "80ba3aac4dd52df6e6254640a1dd53271f939eb8de4465a4fe32e22e1dfe3fe6"
+  },
+  "run_identity_note": "Parent reports this run used the actual activated DeepSeek writer profile after restart and took 143130 ms. This source-only audit does not independently inspect the private runtime profile or timing record. The earlier deepseek-http-valuation filename was mislabeled and must not be treated as evidence of its writer identity or as a same-model comparison.",
+  "scores_1_to_5": {
+    "source_fidelity": 3,
+    "completeness_usefulness": 4,
+    "readability": 4
+  },
+  "verdict": "Concise, useful and largely supported valuation guidance, but not accepted unchanged: the instruction to compare total business present value directly with a share price needs a per-share conversion. Other noted precision improvements are smaller. The prior definite named-speaker attribution issue is absent.",
+  "accepted_as_written": false,
+  "material_findings": [
+    {
+      "id": "ACTIVE-VAL-1",
+      "type": "whole_business_value_compared_with_per_share_price",
+      "severity": "material actionable omission",
+      "location": "sections[1] body, sentences defining present value and comparing it with current share price",
+      "answer_excerpts": [
+        "The intrinsic value is the present value of all cash the business can distribute from now until it ends",
+        "Compare that calculated present value to the current share price"
+      ],
+      "finding": "The preceding calculation is for all owner cash flows of the business, so it produces a whole-business equity value. A share price is a per-share amount. The answer explicitly instructs the reader to compare these unequal units without converting the valuation to a per-share figure. Its own cited 1984 paragraph says to compare with the per-share value of the entire business. This missing bridge matters in a practical bargain calculation; it is not a demand for a more elaborate finance textbook.",
+      "sources": [
+        {
+          "key": "P01-015",
+          "source_id": "cnbc-meeting-2004-afternoon",
+          "original_ids": [
+            "cnbc-meeting-2004-afternoon-ch28-p015"
+          ]
+        },
+        {
+          "key": "P01-016",
+          "source_id": "cnbc-meeting-2004-afternoon",
+          "original_ids": [
+            "cnbc-meeting-2004-afternoon-ch28-p016"
+          ]
+        },
+        {
+          "key": "P03-004",
+          "source_id": "berkshire-letter-1984",
+          "original_ids": [
+            "berkshire-letter-1984:u0102"
+          ]
+        }
+      ],
+      "minimal_correction": "Put both sides on the same basis: divide the calculated total equity value by the relevant share count before comparing with share price, or compare total equity value with market capitalization. Apply the price cushion to that consistent comparison."
+    }
+  ],
+  "smaller_formula_and_citation_notes": [
+    {
+      "id": "ACTIVE-VAL-Q1",
+      "severity": "formula-scope precision",
+      "location": "sections[0] first sentence",
+      "answer_excerpt": "add back non-cash charges like depreciation and amortization",
+      "finding": "The source specifies depreciation, depletion, amortization and certain other non-cash charges. The answer’s examples are sensible, but the generic category could be read as allowing every non-cash charge. It should retain the restriction to the specified/eligible charges. Because the answer does not explicitly say all and identifies examples, this is a narrowing clarification rather than a separate finding that it expressly adds back every non-cash expense.",
+      "sources": [
+        {
+          "key": "P05-002",
+          "source_id": "berkshire-letter-1986",
+          "original_ids": [
+            "berkshire-letter-1986:u0286"
+          ]
+        }
+      ],
+      "minimal_correction": "Use the source’s scoped add-back categories, including certain other non-cash charges."
+    },
+    {
+      "id": "ACTIVE-VAL-C1",
+      "severity": "citation precision and scope",
+      "location": "sections[0], statement that maintenance capex often exceeds reported depreciation",
+      "finding": "The cited 2004 paragraph concerns Berkshire’s expected capex, and P05-011 gives the specific See’s example. The complete 1986 context also contains a broader discussion in u0290 of businesses needing maintenance spending above component (b). That passage would support the general warning more directly. The current conclusion that substituting depreciation for a larger maintenance requirement overstates the owner-earnings estimate is valid; it is not the earlier erroneous inference that c greater than depreciation by itself proves owner earnings below GAAP.",
+      "sources": [
+        {
+          "key": "P01-017",
+          "source_id": "cnbc-meeting-2004-afternoon",
+          "original_ids": [
+            "cnbc-meeting-2004-afternoon-ch28-p017"
+          ]
+        },
+        {
+          "key": "P05-011",
+          "source_id": "berkshire-letter-1986",
+          "original_ids": [
+            "berkshire-letter-1986:u0295"
+          ]
+        }
+      ],
+      "additional_original": {
+        "context_id": "letter-1986-0285-0297",
+        "original_id": "berkshire-letter-1986:u0290",
+        "status": "Present in exported complete original context, not in answer citation map"
+      },
+      "minimal_correction": "Cite the broader passage or retain the narrower historical-example scope. Preserve the sound warning against automatically equating depreciation with maintenance spending."
+    }
+  ],
+  "supported_claims_and_synthesis": [
+    {
+      "point": "The owner-earnings explanation retains maintenance of competitive position and unit volume, average annual capital expenditure, and additional working capital when needed. It does not omit the cash investment adjustment as earlier drafts did. Omitting the specific LIFO example is not independently material because the general when-needed condition remains.",
+      "sources": [
+        {
+          "key": "P05-002",
+          "source_id": "berkshire-letter-1986",
+          "original_ids": [
+            "berkshire-letter-1986:u0286"
+          ]
+        },
+        {
+          "key": "P05-003",
+          "source_id": "berkshire-letter-1986",
+          "original_ids": [
+            "berkshire-letter-1986:u0287"
+          ]
+        },
+        {
+          "key": "P05-009",
+          "source_id": "berkshire-letter-1986",
+          "original_ids": [
+            "berkshire-letter-1986:u0293"
+          ]
+        }
+      ]
+    },
+    {
+      "point": "Future maintenance requirements involve judgment, and ignoring required investment distorts owner earnings.",
+      "sources": [
+        {
+          "key": "P05-003",
+          "source_id": "berkshire-letter-1986",
+          "original_ids": [
+            "berkshire-letter-1986:u0287"
+          ]
+        },
+        {
+          "key": "P05-009",
+          "source_id": "berkshire-letter-1986",
+          "original_ids": [
+            "berkshire-letter-1986:u0293"
+          ]
+        }
+      ]
+    },
+    {
+      "point": "The desired-return farm illustration supports the valuation approach. The answer does not falsely state that the old example’s 7 percent is a universal or current required rate.",
+      "sources": [
+        {
+          "key": "P04-012",
+          "source_id": "cnbc-meeting-2007-morning",
+          "original_ids": [
+            "cnbc-meeting-2007-morning-ch20-p012"
+          ]
+        },
+        {
+          "key": "P04-013",
+          "source_id": "cnbc-meeting-2007-morning",
+          "original_ids": [
+            "cnbc-meeting-2007-morning-ch20-p013"
+          ]
+        },
+        {
+          "key": "P04-014",
+          "source_id": "cnbc-meeting-2007-morning",
+          "original_ids": [
+            "cnbc-meeting-2007-morning-ch20-p014"
+          ]
+        },
+        {
+          "key": "P04-017",
+          "source_id": "cnbc-meeting-2007-morning",
+          "original_ids": [
+            "cnbc-meeting-2007-morning-ch20-p017"
+          ]
+        },
+        {
+          "key": "P04-018",
+          "source_id": "cnbc-meeting-2007-morning",
+          "original_ids": [
+            "cnbc-meeting-2007-morning-ch20-p018"
+          ]
+        }
+      ]
+    },
+    {
+      "point": "Present value of distributable cash and benefit from retaining cash at returns above the discount rate are directly supported. The answer need not add a separate retention value on top of cash flows that already include that benefit; no such separate numerical addition is actually instructed.",
+      "sources": [
+        {
+          "key": "P01-015",
+          "source_id": "cnbc-meeting-2004-afternoon",
+          "original_ids": [
+            "cnbc-meeting-2004-afternoon-ch28-p015"
+          ]
+        },
+        {
+          "key": "P01-016",
+          "source_id": "cnbc-meeting-2004-afternoon",
+          "original_ids": [
+            "cnbc-meeting-2004-afternoon-ch28-p016"
+          ]
+        }
+      ]
+    },
+    {
+      "point": "Realistic estimates with conservative errors followed by a further margin of safety, without excessive pessimism at every input, accurately preserve the 2004 discussion.",
+      "sources": [
+        {
+          "key": "P02-008",
+          "source_id": "cnbc-meeting-2004-morning",
+          "original_ids": [
+            "cnbc-meeting-2004-morning-ch29-p008"
+          ]
+        },
+        {
+          "key": "P02-009",
+          "source_id": "cnbc-meeting-2004-morning",
+          "original_ids": [
+            "cnbc-meeting-2004-morning-ch29-p009"
+          ]
+        },
+        {
+          "key": "P02-016",
+          "source_id": "cnbc-meeting-2004-morning",
+          "original_ids": [
+            "cnbc-meeting-2004-morning-ch29-p016"
+          ]
+        }
+      ]
+    },
+    {
+      "point": "The slightly-worse-than-history example is a reasonable transfer of the source’s insurance analogy to its explicitly stated investment-estimation principle. It is not an invented independent checklist or numerical rule. The source itself uses the analogy to answer the investing question.",
+      "sources": [
+        {
+          "key": "P02-013",
+          "source_id": "cnbc-meeting-2004-morning",
+          "original_ids": [
+            "cnbc-meeting-2004-morning-ch29-p013"
+          ]
+        },
+        {
+          "key": "P02-014",
+          "source_id": "cnbc-meeting-2004-morning",
+          "original_ids": [
+            "cnbc-meeting-2004-morning-ch29-p014"
+          ]
+        },
+        {
+          "key": "P02-015",
+          "source_id": "cnbc-meeting-2004-morning",
+          "original_ids": [
+            "cnbc-meeting-2004-morning-ch29-p015"
+          ]
+        },
+        {
+          "key": "P02-016",
+          "source_id": "cnbc-meeting-2004-morning",
+          "original_ids": [
+            "cnbc-meeting-2004-morning-ch29-p016"
+          ]
+        }
+      ]
+    },
+    {
+      "point": "Restricting valuation to businesses whose economics one can assess is supported.",
+      "sources": [
+        {
+          "key": "P04-019",
+          "source_id": "cnbc-meeting-2007-morning",
+          "original_ids": [
+            "cnbc-meeting-2007-morning-ch20-p019"
+          ]
+        },
+        {
+          "key": "P04-029",
+          "source_id": "cnbc-meeting-2007-morning",
+          "original_ids": [
+            "cnbc-meeting-2007-morning-ch20-p029"
+          ]
+        },
+        {
+          "key": "P02-023",
+          "source_id": "cnbc-meeting-2004-morning",
+          "original_ids": [
+            "cnbc-meeting-2004-morning-ch29-p023"
+          ]
+        }
+      ]
+    }
+  ],
+  "speaker_and_date_review": {
+    "named_attribution": "No Buffett/Munger naming is asserted in the answer. Null speaker labels therefore do not reproduce the prior unsupported named-attribution problem.",
+    "dates": "The answer introduces no historical number as a present-day fact and no current valuation or suitability conclusion. The sources’ historical dates remain in the reference map; no material date error found.",
+    "synthesis": "The reader-directed explanation combines source-supported considerations without claiming a quotation or a newly discovered speaker-authored checklist."
+  },
+  "citation_checks": {
+    "all_inline_keys_resolve": true,
+    "inline_keys_equal_reference_keys": true,
+    "reference_count": 25,
+    "all_reference_paragraphs_present": true,
+    "all_available_reference_excerpts_match_original_text": true,
+    "limit": "Mechanical citation resolution does not fix the whole-value/per-share comparison or establish semantic acceptance."
+  },
+  "usefulness_readability": {
+    "prose_word_count": 290,
+    "assessment": "At about 290 words, the answer gives a clear practical sequence and avoids excessive accounting digressions. It is substantially more usable than a quotation collection. The missing per-share conversion is especially important because the output reads as an executable valuation procedure; it is also a small, concrete correction. Two long paragraphs could be easier to scan, but that is not a truth blocker."
+  },
+  "bounded_conclusion": "Preserve the supported owner-earnings, conditional reinvestment, conservative-estimation and margin-of-safety explanation. Correct the unit mismatch and narrow the add-back wording. This actual browser result is a useful candidate with a localized material defect; successful generation and rendering must not be reported as unchanged semantic acceptance."
+}

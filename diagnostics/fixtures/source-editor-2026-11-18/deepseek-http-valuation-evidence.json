@@ -1,0 +1,2882 @@
+{
+  "question": "How would I work out what a company is worth before deciding whether its shares are a bargain?",
+  "answer": {
+    "title": "Valuing a company: discounted owner earnings and the government bond rate",
+    "lead": "According to the sources, working out what a company is worth means estimating the cash the business will deliver to owners over time and discounting those future cash flows at the long-term government bond rate; the resulting intrinsic value is the ceiling on what you should pay. The entire exercise rests on answering three questions about those cash flows and on sticking to businesses you can understand well enough to make a reasonable estimate. [[P04-001]][[P04-002]][[P04-003]][[P04-005]][[P05-002]][[P05-003]]",
+    "sections": [
+      [
+        "The valuation framework",
+        "The valuation method described in the 2000 letter applies to all assets purchased for financial gain and is unchanged from the version first laid out by Aesop. An investor must answer only three questions: how certain are you that the future cash exists, when will it emerge and how much will there be, and what is the risk-free interest rate (the yield on long-term U.S. bonds). Answering them tells you the maximum value of the business and the maximum price you should pay. Growth rates, P/E ratios, dividend yields, and price-to-book multiples are not themselves value, only clues to the timing and size of cash flows, and growth can destroy value if the early cash it demands exceeds the discounted cash the assets will later generate. [[P04-001]][[P04-002]][[P04-003]][[P04-004]]\n\nThe future cash to be discounted is not GAAP earnings but owner earnings. The 1986 letter defines owner earnings as reported earnings plus depreciation, depletion, amortization, and certain other non-cash charges, minus the average annual amount of capitalized expenditures for plant, equipment, and (where needed) working capital that the business requires to fully maintain its long-term competitive position and its unit volume. That figure is the relevant item for valuation, and Keynes's observation is quoted: it is better to be vaguely right than precisely wrong. [[P05-002]][[P05-003]]"
+      ],
+      [
+        "Choosing the discount rate",
+        "Buffett says he thinks in terms of the long-term government rate as the discount rate, and may use a slightly higher rate in times of what seem like very low rates. He does not put a risk factor into the discount rate because the value of cash delivered by a water company is not different from the value of cash derived from a high-tech company; the uncertainty should affect your willingness to estimate, not the rate. Adding an arbitrary risk premium is described as mathematical gibberish. [[P01-007]][[P01-008]][[P01-009]][[P01-015]]\n\nBecause the estimate of future cash flows is so difficult, the sources recommend sticking with businesses you think you can understand reasonably well and not trying to value the whole panoply with different risk rates. For most companies the range of possible values is so wide that no useful conclusion can be reached; only occasionally do even very conservative estimates reveal that the price is startlingly low relative to value, and only then does the work turn into an actual buy decision. [[P01-012]][[P01-013]][[P04-005]][[P04-006]]"
+      ],
+      [
+        "The difficult art of estimation",
+        "Using precise numbers is foolish; the sources say to work with a range of possibilities. If the attractiveness of a purchase depends on decimals or tenths of a percent, the discussion suggests dropping the analysis and looking for opportunities that are obvious enough not to need a calculator. The discipline is to wait for a significant discount to your estimate of intrinsic value. [[P03-016]][[P03-017]][[P03-018]][[P04-005]][[P01-016]]\n\nEven within well-understood businesses, the owner-earnings figure usually requires judgment. For Scott Fetzer and Berkshire's other holdings, the 1986 letter concludes that amortization of intangibles and other purchase-accounting adjustments should be set aside because the underlying capital expenditure requirement is closer to the historical-cost depreciation number, so the reported earnings shown in the segment table approximate owner earnings better than the consolidated GAAP figures. Some businesses also create owner-relevant value beyond reported earnings: GEICO's growth of float adds to intrinsic value beyond the year's reported earnings, as long as the same kind of policyholders continue. [[P05-011]][[P02-019]][[P02-020]]"
+      ]
+    ],
+    "reference_keys": [
+      "P04-001",
+      "P04-002",
+      "P04-003",
+      "P04-005",
+      "P05-002",
+      "P05-003",
+      "P04-004",
+      "P01-007",
+      "P01-008",
+      "P01-009",
+      "P01-015",
+      "P01-012",
+      "P01-013",
+      "P04-006",
+      "P03-016",
+      "P03-017",
+      "P03-018",
+      "P01-016",
+      "P05-011",
+      "P02-019",
+      "P02-020"
+    ]
+  },
+  "references": {
+    "P04-001": {
+      "context_id": "letter-2000-pdf-p12-p3-through-p13-p9",
+      "context_title": "Cash-flow uncertainty, useful ranges, and errors despite confidence",
+      "date": "2001-02-28",
+      "date_basis": null,
+      "date_kind": "signature_date",
+      "event_date": null,
+      "label": "Cash-flow uncertainty, useful ranges, and errors despite confidence · p12-3",
+      "paragraph_ids": [
+        "p12-3"
+      ],
+      "publication_date": null,
+      "publisher_reading_url": "https://www.berkshirehathaway.com/2000ar/2000letter.html",
+      "publisher_url": "https://www.berkshirehathaway.com/letters/2000pdf.pdf",
+      "report_year": 2000,
+      "signature_date": "2001-02-28",
+      "source_id": "berkshire-letter-2000",
+      "speakers": [
+        "Warren Buffett"
+      ],
+      "excerpt": "Leaving aside tax factors, the formula we use for evaluating stocks and businesses is identical. Indeed, the formula for valuing all assets that are purchased for financial gain has been unchanged since it was first laid out by a very smart man in about 600 B.C. (though he wasn’t smart enough to know it was 600 B.C.).",
+      "paragraphs": [
+        {
+          "id": "p12-3",
+          "unit_id": "berkshire-letter-2000:p12-3",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder letter; Aesop is explicitly introduced as a quoted proverb.",
+          "locator": {
+            "paragraph_on_page": 3,
+            "physical_pdf_page": 12,
+            "printed_page": 13,
+            "type": "pdf_paragraph_reading_layer"
+          }
+        }
+      ]
+    },
+    "P04-002": {
+      "context_id": "letter-2000-pdf-p12-p3-through-p13-p9",
+      "context_title": "Cash-flow uncertainty, useful ranges, and errors despite confidence",
+      "date": "2001-02-28",
+      "date_basis": null,
+      "date_kind": "signature_date",
+      "event_date": null,
+      "label": "Cash-flow uncertainty, useful ranges, and errors despite confidence · p12-4",
+      "paragraph_ids": [
+        "p12-4"
+      ],
+      "publication_date": null,
+      "publisher_reading_url": "https://www.berkshirehathaway.com/2000ar/2000letter.html",
+      "publisher_url": "https://www.berkshirehathaway.com/letters/2000pdf.pdf",
+      "report_year": 2000,
+      "signature_date": "2001-02-28",
+      "source_id": "berkshire-letter-2000",
+      "speakers": [
+        "Warren Buffett"
+      ],
+      "excerpt": "The oracle was Aesop and his enduring, though somewhat incomplete, investment insight was “a bird in the hand is worth two in the bush.” To flesh out this principle, you must answer only three questions. How certain are you that there are indeed birds in the bush? When will they emerge and how many will there be? What is the risk-free interest rate (which we consider to be the yield on long-term U.S. bonds)? If you can answer these three questions, you will know the maximum value of the bush — and the maximum number of the birds you now possess that should be offered for it. And, of course, don’t literally think birds. Think dollars.",
+      "paragraphs": [
+        {
+          "id": "p12-4",
+          "unit_id": "berkshire-letter-2000:p12-4",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder letter; Aesop is explicitly introduced as a quoted proverb.",
+          "locator": {
+            "paragraph_on_page": 4,
+            "physical_pdf_page": 12,
+            "printed_page": 13,
+            "type": "pdf_paragraph_reading_layer"
+          }
+        }
+      ]
+    },
+    "P04-003": {
+      "context_id": "letter-2000-pdf-p12-p3-through-p13-p9",
+      "context_title": "Cash-flow uncertainty, useful ranges, and errors despite confidence",
+      "date": "2001-02-28",
+      "date_basis": null,
+      "date_kind": "signature_date",
+      "event_date": null,
+      "label": "Cash-flow uncertainty, useful ranges, and errors despite confidence · p12-5",
+      "paragraph_ids": [
+        "p12-5"
+      ],
+      "publication_date": null,
+      "publisher_reading_url": "https://www.berkshirehathaway.com/2000ar/2000letter.html",
+      "publisher_url": "https://www.berkshirehathaway.com/letters/2000pdf.pdf",
+      "report_year": 2000,
+      "signature_date": "2001-02-28",
+      "source_id": "berkshire-letter-2000",
+      "speakers": [
+        "Warren Buffett"
+      ],
+      "excerpt": "Aesop’s investment axiom, thus expanded and converted into dollars, is immutable. It applies to outlays for farms, oil royalties, bonds, stocks, lottery tickets, and manufacturing plants. And neither the advent of the steam engine, the harnessing of electricity nor the creation of the automobile changed the formula one iota — nor will the Internet. Just insert the correct numbers, and you can rank the attractiveness of all possible uses of capital throughout the universe.",
+      "paragraphs": [
+        {
+          "id": "p12-5",
+          "unit_id": "berkshire-letter-2000:p12-5",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder letter; Aesop is explicitly introduced as a quoted proverb.",
+          "locator": {
+            "paragraph_on_page": 5,
+            "physical_pdf_page": 12,
+            "printed_page": 13,
+            "type": "pdf_paragraph_reading_layer"
+          }
+        }
+      ]
+    },
+    "P04-005": {
+      "context_id": "letter-2000-pdf-p12-p3-through-p13-p9",
+      "context_title": "Cash-flow uncertainty, useful ranges, and errors despite confidence",
+      "date": "2001-02-28",
+      "date_basis": null,
+      "date_kind": "signature_date",
+      "event_date": null,
+      "label": "Cash-flow uncertainty, useful ranges, and errors despite confidence · p12-7",
+      "paragraph_ids": [
+        "p12-7"
+      ],
+      "publication_date": null,
+      "publisher_reading_url": "https://www.berkshirehathaway.com/2000ar/2000letter.html",
+      "publisher_url": "https://www.berkshirehathaway.com/letters/2000pdf.pdf",
+      "report_year": 2000,
+      "signature_date": "2001-02-28",
+      "source_id": "berkshire-letter-2000",
+      "speakers": [
+        "Warren Buffett"
+      ],
+      "excerpt": "Alas, though Aesop’s proposition and the third variable — that is, interest rates — are simple, plugging in numbers for the other two variables is a difficult task. Using precise numbers is, in fact, foolish; working with a range of possibilities is the better approach.",
+      "paragraphs": [
+        {
+          "id": "p12-7",
+          "unit_id": "berkshire-letter-2000:p12-7",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder letter; Aesop is explicitly introduced as a quoted proverb.",
+          "locator": {
+            "paragraph_on_page": 7,
+            "physical_pdf_page": 12,
+            "printed_page": 13,
+            "type": "pdf_paragraph_reading_layer"
+          }
+        }
+      ]
+    },
+    "P05-002": {
+      "context_id": "letter-1986-0285-0297",
+      "context_title": "Owner earnings: full concluding discussion and qualifications",
+      "date": "1987-02-27",
+      "date_basis": "Signature date recorded in the reviewed original-source dossier; report year is separate.",
+      "date_kind": "signature_date",
+      "event_date": null,
+      "label": "Owner earnings: full concluding discussion and qualifications · berkshire-letter-1986:u0286",
+      "paragraph_ids": [
+        "berkshire-letter-1986:u0286"
+      ],
+      "publication_date": null,
+      "publisher_reading_url": null,
+      "publisher_url": "https://www.berkshirehathaway.com/letters/1986.html",
+      "report_year": 1986,
+      "signature_date": "1987-02-27",
+      "source_id": "berkshire-letter-1986",
+      "speakers": [
+        "Warren Buffett"
+      ],
+      "excerpt": "If we think through these questions, we can gain some insights about what may be called \"owner earnings.\" These represent (a) reported earnings plus (b) depreciation, depletion, amortization, and certain other non-cash charges such as Company N's items (1) and (4) less ( c) the average annual amount of capitalized expenditures for plant and equipment, etc. that the business requires to fully maintain its long-term competitive position and its unit volume. (If the business requires additional working capital to maintain its competitive position and unit volume, the increment also should be included in ( c) . However, businesses following the LIFO inventory method usually do not require additional working capital if unit volume does not change.)",
+      "paragraphs": [
+        {
+          "id": "berkshire-letter-1986:u0286",
+          "unit_id": "berkshire-letter-1986:u0286",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "locator": {
+            "extracted_text_character_end": 84771,
+            "extracted_text_character_start": 84018,
+            "html_line_end": 1848,
+            "html_line_start": 1848,
+            "paragraph": 286,
+            "type": "html_text_block"
+          }
+        }
+      ]
+    },
+    "P05-003": {
+      "context_id": "letter-1986-0285-0297",
+      "context_title": "Owner earnings: full concluding discussion and qualifications",
+      "date": "1987-02-27",
+      "date_basis": "Signature date recorded in the reviewed original-source dossier; report year is separate.",
+      "date_kind": "signature_date",
+      "event_date": null,
+      "label": "Owner earnings: full concluding discussion and qualifications · berkshire-letter-1986:u0287",
+      "paragraph_ids": [
+        "berkshire-letter-1986:u0287"
+      ],
+      "publication_date": null,
+      "publisher_reading_url": null,
+      "publisher_url": "https://www.berkshirehathaway.com/letters/1986.html",
+      "report_year": 1986,
+      "signature_date": "1987-02-27",
+      "source_id": "berkshire-letter-1986",
+      "speakers": [
+        "Warren Buffett"
+      ],
+      "excerpt": "Our owner-earnings equation does not yield the deceptively precise figures provided by GAAP, since( c) must be a guess - and one sometimes very difficult to make. Despite this problem, we consider the owner earnings figure, not the GAAP figure, to be the relevant item for valuation purposes - both for investors in buying stocks and for managers in buying entire businesses. We agree with Keynes's observation: \"I would rather be vaguely right than precisely wrong.\"",
+      "paragraphs": [
+        {
+          "id": "berkshire-letter-1986:u0287",
+          "unit_id": "berkshire-letter-1986:u0287",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "locator": {
+            "extracted_text_character_end": 85261,
+            "extracted_text_character_start": 84794,
+            "html_line_end": 1852,
+            "html_line_start": 1852,
+            "paragraph": 287,
+            "type": "html_text_block"
+          }
+        }
+      ]
+    },
+    "P04-004": {
+      "context_id": "letter-2000-pdf-p12-p3-through-p13-p9",
+      "context_title": "Cash-flow uncertainty, useful ranges, and errors despite confidence",
+      "date": "2001-02-28",
+      "date_basis": null,
+      "date_kind": "signature_date",
+      "event_date": null,
+      "label": "Cash-flow uncertainty, useful ranges, and errors despite confidence · p12-6",
+      "paragraph_ids": [
+        "p12-6"
+      ],
+      "publication_date": null,
+      "publisher_reading_url": "https://www.berkshirehathaway.com/2000ar/2000letter.html",
+      "publisher_url": "https://www.berkshirehathaway.com/letters/2000pdf.pdf",
+      "report_year": 2000,
+      "signature_date": "2001-02-28",
+      "source_id": "berkshire-letter-2000",
+      "speakers": [
+        "Warren Buffett"
+      ],
+      "excerpt": "Common yardsticks such as dividend yield, the ratio of price to earnings or to book value, and even growth rates have nothing to do with valuation except to the extent they provide clues to the amount and timing of cash flows into and from the business. Indeed, growth can destroy value if it requires cash inputs in the early years of a project or enterprise that exceed the discounted value of the cash that those assets will generate in later years. Market commentators and investment managers who glibly refer to “growth” and “value” styles as contrasting approaches to investment are displaying their ignorance, not their sophistication. Growth is simply a component — usually a plus, sometimes a minus — in the value equation.",
+      "paragraphs": [
+        {
+          "id": "p12-6",
+          "unit_id": "berkshire-letter-2000:p12-6",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder letter; Aesop is explicitly introduced as a quoted proverb.",
+          "locator": {
+            "paragraph_on_page": 6,
+            "physical_pdf_page": 12,
+            "printed_page": 13,
+            "type": "pdf_paragraph_reading_layer"
+          }
+        }
+      ]
+    },
+    "P01-007": {
+      "context_id": "chapter:cnbc-meeting-1996-morning-ch39",
+      "context_title": "39. Discount rate for estimating intrinsic value",
+      "date": "1996-05-06",
+      "date_basis": {
+        "catalog_date": "1996-05-06",
+        "catalog_year": 1996,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 6, 1996)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "216f01dad83c0fde6fc925cdd5ec6e0fead0f73ab6f2e9a291c055f4a167aac5",
+          "source_url": "https://buffett.cnbc.com/1996-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "date_kind": "event_date",
+      "event_date": "1996-05-06",
+      "label": "39. Discount rate for estimating intrinsic value · cnbc-meeting-1996-morning-ch39-p007",
+      "paragraph_ids": [
+        "cnbc-meeting-1996-morning-ch39-p007"
+      ],
+      "publication_date": null,
+      "publisher_reading_url": null,
+      "publisher_url": "https://buffett.cnbc.com/video/1996/05/06/morning-session---1996-berkshire-hathaway-annual-meeting.html",
+      "report_year": null,
+      "signature_date": null,
+      "source_id": "cnbc-meeting-1996-morning",
+      "speakers": [
+        null
+      ],
+      "excerpt": "We basically think in terms of the long-term government rate.",
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-1996-morning-ch39-p007",
+          "unit_id": "cnbc-meeting-1996-morning-ch39",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 39,
+            "paragraph_index": 7
+          }
+        }
+      ]
+    },
+    "P01-008": {
+      "context_id": "chapter:cnbc-meeting-1996-morning-ch39",
+      "context_title": "39. Discount rate for estimating intrinsic value",
+      "date": "1996-05-06",
+      "date_basis": {
+        "catalog_date": "1996-05-06",
+        "catalog_year": 1996,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 6, 1996)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "216f01dad83c0fde6fc925cdd5ec6e0fead0f73ab6f2e9a291c055f4a167aac5",
+          "source_url": "https://buffett.cnbc.com/1996-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "date_kind": "event_date",
+      "event_date": "1996-05-06",
+      "label": "39. Discount rate for estimating intrinsic value · cnbc-meeting-1996-morning-ch39-p008",
+      "paragraph_ids": [
+        "cnbc-meeting-1996-morning-ch39-p008"
+      ],
+      "publication_date": null,
+      "publisher_reading_url": null,
+      "publisher_url": "https://buffett.cnbc.com/video/1996/05/06/morning-session---1996-berkshire-hathaway-annual-meeting.html",
+      "report_year": null,
+      "signature_date": null,
+      "source_id": "cnbc-meeting-1996-morning",
+      "speakers": [
+        null
+      ],
+      "excerpt": "And there may be times, when in a very — because we don't think we're any good at predicting interest rates, but probably in times of very — what would seem like very low rates — we might use a little higher rate.",
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-1996-morning-ch39-p008",
+          "unit_id": "cnbc-meeting-1996-morning-ch39",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 39,
+            "paragraph_index": 8
+          }
+        }
+      ]
+    },
+    "P01-009": {
+      "context_id": "chapter:cnbc-meeting-1996-morning-ch39",
+      "context_title": "39. Discount rate for estimating intrinsic value",
+      "date": "1996-05-06",
+      "date_basis": {
+        "catalog_date": "1996-05-06",
+        "catalog_year": 1996,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 6, 1996)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "216f01dad83c0fde6fc925cdd5ec6e0fead0f73ab6f2e9a291c055f4a167aac5",
+          "source_url": "https://buffett.cnbc.com/1996-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "date_kind": "event_date",
+      "event_date": "1996-05-06",
+      "label": "39. Discount rate for estimating intrinsic value · cnbc-meeting-1996-morning-ch39-p009",
+      "paragraph_ids": [
+        "cnbc-meeting-1996-morning-ch39-p009"
+      ],
+      "publication_date": null,
+      "publisher_reading_url": null,
+      "publisher_url": "https://buffett.cnbc.com/video/1996/05/06/morning-session---1996-berkshire-hathaway-annual-meeting.html",
+      "report_year": null,
+      "signature_date": null,
+      "source_id": "cnbc-meeting-1996-morning",
+      "speakers": [
+        null
+      ],
+      "excerpt": "But we don't put the risk factor in, per se, because essentially, the purity of the idea is that you're discounting future cash. And it doesn't make any difference whether cash comes from a risky business or a safe business — so-called safe business.",
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-1996-morning-ch39-p009",
+          "unit_id": "cnbc-meeting-1996-morning-ch39",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 39,
+            "paragraph_index": 9
+          }
+        }
+      ]
+    },
+    "P01-015": {
+      "context_id": "chapter:cnbc-meeting-1996-morning-ch39",
+      "context_title": "39. Discount rate for estimating intrinsic value",
+      "date": "1996-05-06",
+      "date_basis": {
+        "catalog_date": "1996-05-06",
+        "catalog_year": 1996,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 6, 1996)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "216f01dad83c0fde6fc925cdd5ec6e0fead0f73ab6f2e9a291c055f4a167aac5",
+          "source_url": "https://buffett.cnbc.com/1996-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "date_kind": "event_date",
+      "event_date": "1996-05-06",
+      "label": "39. Discount rate for estimating intrinsic value · cnbc-meeting-1996-morning-ch39-p015",
+      "paragraph_ids": [
+        "cnbc-meeting-1996-morning-ch39-p015"
+      ],
+      "publication_date": null,
+      "publisher_reading_url": null,
+      "publisher_url": "https://buffett.cnbc.com/video/1996/05/06/morning-session---1996-berkshire-hathaway-annual-meeting.html",
+      "report_year": null,
+      "signature_date": null,
+      "source_id": "cnbc-meeting-1996-morning",
+      "speakers": [
+        null
+      ],
+      "excerpt": "If you say I'm going to stick an extra 6 percent in on the interest rate to allow for the fact — I tend to think that's kind of nonsense. I mean, it may look mathematical. But it's mathematical gibberish in my view.",
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-1996-morning-ch39-p015",
+          "unit_id": "cnbc-meeting-1996-morning-ch39",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 39,
+            "paragraph_index": 15
+          }
+        }
+      ]
+    },
+    "P01-012": {
+      "context_id": "chapter:cnbc-meeting-1996-morning-ch39",
+      "context_title": "39. Discount rate for estimating intrinsic value",
+      "date": "1996-05-06",
+      "date_basis": {
+        "catalog_date": "1996-05-06",
+        "catalog_year": 1996,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 6, 1996)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "216f01dad83c0fde6fc925cdd5ec6e0fead0f73ab6f2e9a291c055f4a167aac5",
+          "source_url": "https://buffett.cnbc.com/1996-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "date_kind": "event_date",
+      "event_date": "1996-05-06",
+      "label": "39. Discount rate for estimating intrinsic value · cnbc-meeting-1996-morning-ch39-p012",
+      "paragraph_ids": [
+        "cnbc-meeting-1996-morning-ch39-p012"
+      ],
+      "publication_date": null,
+      "publisher_reading_url": null,
+      "publisher_url": "https://buffett.cnbc.com/video/1996/05/06/morning-session---1996-berkshire-hathaway-annual-meeting.html",
+      "report_year": null,
+      "signature_date": null,
+      "source_id": "cnbc-meeting-1996-morning",
+      "speakers": [
+        null
+      ],
+      "excerpt": "But we believe in using a government bond-type interest rate. We believe in trying to stick with businesses where we think we can see the future reasonably well — you never see it perfectly, obviously — but where we think we have a reasonable handle on it.",
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-1996-morning-ch39-p012",
+          "unit_id": "cnbc-meeting-1996-morning-ch39",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 39,
+            "paragraph_index": 12
+          }
+        }
+      ]
+    },
+    "P01-013": {
+      "context_id": "chapter:cnbc-meeting-1996-morning-ch39",
+      "context_title": "39. Discount rate for estimating intrinsic value",
+      "date": "1996-05-06",
+      "date_basis": {
+        "catalog_date": "1996-05-06",
+        "catalog_year": 1996,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 6, 1996)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "216f01dad83c0fde6fc925cdd5ec6e0fead0f73ab6f2e9a291c055f4a167aac5",
+          "source_url": "https://buffett.cnbc.com/1996-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "date_kind": "event_date",
+      "event_date": "1996-05-06",
+      "label": "39. Discount rate for estimating intrinsic value · cnbc-meeting-1996-morning-ch39-p013",
+      "paragraph_ids": [
+        "cnbc-meeting-1996-morning-ch39-p013"
+      ],
+      "publication_date": null,
+      "publisher_reading_url": null,
+      "publisher_url": "https://buffett.cnbc.com/video/1996/05/06/morning-session---1996-berkshire-hathaway-annual-meeting.html",
+      "report_year": null,
+      "signature_date": null,
+      "source_id": "cnbc-meeting-1996-morning",
+      "speakers": [
+        null
+      ],
+      "excerpt": "And we would differentiate to some extent. We don't want to go below a certain threshold of understanding. So, we want to stick with businesses we think we understand quite well, and not try to have the whole panoply with all different kinds of risk rates, because, frankly, we think that'd just be playing games with numbers.",
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-1996-morning-ch39-p013",
+          "unit_id": "cnbc-meeting-1996-morning-ch39",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 39,
+            "paragraph_index": 13
+          }
+        }
+      ]
+    },
+    "P04-006": {
+      "context_id": "letter-2000-pdf-p12-p3-through-p13-p9",
+      "context_title": "Cash-flow uncertainty, useful ranges, and errors despite confidence",
+      "date": "2001-02-28",
+      "date_basis": null,
+      "date_kind": "signature_date",
+      "event_date": null,
+      "label": "Cash-flow uncertainty, useful ranges, and errors despite confidence · p12-8",
+      "paragraph_ids": [
+        "p12-8"
+      ],
+      "publication_date": null,
+      "publisher_reading_url": "https://www.berkshirehathaway.com/2000ar/2000letter.html",
+      "publisher_url": "https://www.berkshirehathaway.com/letters/2000pdf.pdf",
+      "report_year": 2000,
+      "signature_date": "2001-02-28",
+      "source_id": "berkshire-letter-2000",
+      "speakers": [
+        "Warren Buffett"
+      ],
+      "excerpt": "Usually, the range must be so wide that no useful conclusion can be reached. Occasionally, though, even very conservative estimates about the future emergence of birds reveal that the price quoted is startlingly low in relation to value. (Let’s call this phenomenon the IBT — Inefficient Bush Theory.) To be sure, an investor needs some general understanding of business economics as well as the ability to think independently to reach a well-founded positive conclusion. But the investor does not need brilliance nor blinding insights.",
+      "paragraphs": [
+        {
+          "id": "p12-8",
+          "unit_id": "berkshire-letter-2000:p12-8",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder letter; Aesop is explicitly introduced as a quoted proverb.",
+          "locator": {
+            "paragraph_on_page": 8,
+            "physical_pdf_page": 12,
+            "printed_page": 13,
+            "type": "pdf_paragraph_reading_layer"
+          }
+        }
+      ]
+    },
+    "P03-016": {
+      "context_id": "chapter:cnbc-meeting-2009-morning-ch09",
+      "context_title": "9. Higher mathematics can be dangerous for investing",
+      "date": "2009-05-02",
+      "date_basis": {
+        "catalog_date": "2009-05-02",
+        "catalog_year": 2009,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 2, 2009)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "f47d6d340a580122e40a471a6d80b0594923bf3de44633aab870c488ebfe59e2",
+          "source_url": "https://buffett.cnbc.com/2009-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "date_kind": "event_date",
+      "event_date": "2009-05-02",
+      "label": "9. Higher mathematics can be dangerous for investing · cnbc-meeting-2009-morning-ch09-p016",
+      "paragraph_ids": [
+        "cnbc-meeting-2009-morning-ch09-p016"
+      ],
+      "publication_date": null,
+      "publisher_reading_url": null,
+      "publisher_url": "https://buffett.cnbc.com/video/2009/05/02/morning-session---2009--berkshire-hathaway-annual-meeting.html",
+      "report_year": null,
+      "signature_date": null,
+      "source_id": "cnbc-meeting-2009-morning",
+      "speakers": [
+        null
+      ],
+      "excerpt": "You mentioned that I don't use a computer or a calculator. If you need to use a computer or a calculator to make the calculation, you shouldn't buy it.",
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-2009-morning-ch09-p016",
+          "unit_id": "cnbc-meeting-2009-morning-ch09",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 16
+          }
+        }
+      ]
+    },
+    "P03-017": {
+      "context_id": "chapter:cnbc-meeting-2009-morning-ch09",
+      "context_title": "9. Higher mathematics can be dangerous for investing",
+      "date": "2009-05-02",
+      "date_basis": {
+        "catalog_date": "2009-05-02",
+        "catalog_year": 2009,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 2, 2009)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "f47d6d340a580122e40a471a6d80b0594923bf3de44633aab870c488ebfe59e2",
+          "source_url": "https://buffett.cnbc.com/2009-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "date_kind": "event_date",
+      "event_date": "2009-05-02",
+      "label": "9. Higher mathematics can be dangerous for investing · cnbc-meeting-2009-morning-ch09-p017",
+      "paragraph_ids": [
+        "cnbc-meeting-2009-morning-ch09-p017"
+      ],
+      "publication_date": null,
+      "publisher_reading_url": null,
+      "publisher_url": "https://buffett.cnbc.com/video/2009/05/02/morning-session---2009--berkshire-hathaway-annual-meeting.html",
+      "report_year": null,
+      "signature_date": null,
+      "source_id": "cnbc-meeting-2009-morning",
+      "speakers": [
+        null
+      ],
+      "excerpt": "I mean, it should be so obvious that you don't have to carry it out to tenths of a percent or hundredths of the percent. It should scream at you.",
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-2009-morning-ch09-p017",
+          "unit_id": "cnbc-meeting-2009-morning-ch09",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 17
+          }
+        }
+      ]
+    },
+    "P03-018": {
+      "context_id": "chapter:cnbc-meeting-2009-morning-ch09",
+      "context_title": "9. Higher mathematics can be dangerous for investing",
+      "date": "2009-05-02",
+      "date_basis": {
+        "catalog_date": "2009-05-02",
+        "catalog_year": 2009,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 2, 2009)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "f47d6d340a580122e40a471a6d80b0594923bf3de44633aab870c488ebfe59e2",
+          "source_url": "https://buffett.cnbc.com/2009-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "date_kind": "event_date",
+      "event_date": "2009-05-02",
+      "label": "9. Higher mathematics can be dangerous for investing · cnbc-meeting-2009-morning-ch09-p018",
+      "paragraph_ids": [
+        "cnbc-meeting-2009-morning-ch09-p018"
+      ],
+      "publication_date": null,
+      "publisher_reading_url": null,
+      "publisher_url": "https://buffett.cnbc.com/video/2009/05/02/morning-session---2009--berkshire-hathaway-annual-meeting.html",
+      "report_year": null,
+      "signature_date": null,
+      "source_id": "cnbc-meeting-2009-morning",
+      "speakers": [
+        null
+      ],
+      "excerpt": "So if you really need a calculator to figure out that it's — the discount rate is 9.6 percent instead of 9.8 percent — forget about the whole exercise. Just go onto something that shouts at you. And essentially, we look at every business that way.",
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-2009-morning-ch09-p018",
+          "unit_id": "cnbc-meeting-2009-morning-ch09",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 18
+          }
+        }
+      ]
+    },
+    "P01-016": {
+      "context_id": "chapter:cnbc-meeting-1996-morning-ch39",
+      "context_title": "39. Discount rate for estimating intrinsic value",
+      "date": "1996-05-06",
+      "date_basis": {
+        "catalog_date": "1996-05-06",
+        "catalog_year": 1996,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 6, 1996)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "216f01dad83c0fde6fc925cdd5ec6e0fead0f73ab6f2e9a291c055f4a167aac5",
+          "source_url": "https://buffett.cnbc.com/1996-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "date_kind": "event_date",
+      "event_date": "1996-05-06",
+      "label": "39. Discount rate for estimating intrinsic value · cnbc-meeting-1996-morning-ch39-p016",
+      "paragraph_ids": [
+        "cnbc-meeting-1996-morning-ch39-p016"
+      ],
+      "publication_date": null,
+      "publisher_reading_url": null,
+      "publisher_url": "https://buffett.cnbc.com/video/1996/05/06/morning-session---1996-berkshire-hathaway-annual-meeting.html",
+      "report_year": null,
+      "signature_date": null,
+      "source_id": "cnbc-meeting-1996-morning",
+      "speakers": [
+        null
+      ],
+      "excerpt": "You better just stick with businesses that you can understand, use the government bond rate. And when you can buy them — something you understand well — at a significant discount, then, you should start getting excited.",
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-1996-morning-ch39-p016",
+          "unit_id": "cnbc-meeting-1996-morning-ch39",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 39,
+            "paragraph_index": 16
+          }
+        }
+      ]
+    },
+    "P05-011": {
+      "context_id": "letter-1986-0285-0297",
+      "context_title": "Owner earnings: full concluding discussion and qualifications",
+      "date": "1987-02-27",
+      "date_basis": "Signature date recorded in the reviewed original-source dossier; report year is separate.",
+      "date_kind": "signature_date",
+      "event_date": null,
+      "label": "Owner earnings: full concluding discussion and qualifications · berkshire-letter-1986:u0295",
+      "paragraph_ids": [
+        "berkshire-letter-1986:u0295"
+      ],
+      "publication_date": null,
+      "publisher_reading_url": null,
+      "publisher_url": "https://www.berkshirehathaway.com/letters/1986.html",
+      "report_year": 1986,
+      "signature_date": "1987-02-27",
+      "source_id": "berkshire-letter-1986",
+      "speakers": [
+        "Warren Buffett"
+      ],
+      "excerpt": "To sum up: in the case of both Scott Fetzer and our other businesses, we feel that (b) on an historical-cost basis - i.e., with both amortization of intangibles and other purchase-price adjustments excluded - is quite close in amount to ( c) . (The two items are not identical, of course. For example, at See's we annually make capitalized expenditures that exceed depreciation by $500,000 to $1 million, simply to hold our ground competitively.) Our conviction about this point is the reason we show our amortization and other purchase-price adjustment items separately in the table on page 8 and is also our reason for viewing the earnings of the individual businesses as reported there as much more closely approximating owner earnings than the GAAP figures.",
+      "paragraphs": [
+        {
+          "id": "berkshire-letter-1986:u0295",
+          "unit_id": "berkshire-letter-1986:u0295",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "locator": {
+            "extracted_text_character_end": 89834,
+            "extracted_text_character_start": 89073,
+            "html_line_end": 1860,
+            "html_line_start": 1860,
+            "paragraph": 295,
+            "type": "html_text_block"
+          }
+        }
+      ]
+    },
+    "P02-019": {
+      "context_id": "chapter:cnbc-meeting-1997-morning-ch14",
+      "context_title": "14. Compulsory reinvestment and \"owner earnings\"",
+      "date": "1997-05-05",
+      "date_basis": {
+        "catalog_date": "1997-05-05",
+        "catalog_year": 1997,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 5, 1997)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "ae7ba97697ce548f88d54daef8533124d5ce0933e7d15c29977751efe9f47b65",
+          "source_url": "https://buffett.cnbc.com/1997-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "date_kind": "event_date",
+      "event_date": "1997-05-05",
+      "label": "14. Compulsory reinvestment and \"owner earnings\" · cnbc-meeting-1997-morning-ch14-p019",
+      "paragraph_ids": [
+        "cnbc-meeting-1997-morning-ch14-p019"
+      ],
+      "publication_date": null,
+      "publisher_reading_url": null,
+      "publisher_url": "https://buffett.cnbc.com/video/1997/05/05/morning-session---1997-berkshire-hathaway-annual-meeting.html",
+      "report_year": null,
+      "signature_date": null,
+      "source_id": "cnbc-meeting-1997-morning",
+      "speakers": [
+        "Warren Buffett"
+      ],
+      "excerpt": "WARREN BUFFETT: Yeah. I would say that in the case of GEICO, for example, the earnings — the gain in intrinsic value — will be substantially greater than represented by the annual earnings.",
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-1997-morning-ch14-p019",
+          "unit_id": "cnbc-meeting-1997-morning-ch14",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 19
+          }
+        }
+      ]
+    },
+    "P02-020": {
+      "context_id": "chapter:cnbc-meeting-1997-morning-ch14",
+      "context_title": "14. Compulsory reinvestment and \"owner earnings\"",
+      "date": "1997-05-05",
+      "date_basis": {
+        "catalog_date": "1997-05-05",
+        "catalog_year": 1997,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 5, 1997)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "ae7ba97697ce548f88d54daef8533124d5ce0933e7d15c29977751efe9f47b65",
+          "source_url": "https://buffett.cnbc.com/1997-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "date_kind": "event_date",
+      "event_date": "1997-05-05",
+      "label": "14. Compulsory reinvestment and \"owner earnings\" · cnbc-meeting-1997-morning-ch14-p020",
+      "paragraph_ids": [
+        "cnbc-meeting-1997-morning-ch14-p020"
+      ],
+      "publication_date": null,
+      "publisher_reading_url": null,
+      "publisher_url": "https://buffett.cnbc.com/video/1997/05/05/morning-session---1997-berkshire-hathaway-annual-meeting.html",
+      "report_year": null,
+      "signature_date": null,
+      "source_id": "cnbc-meeting-1997-morning",
+      "speakers": [
+        null
+      ],
+      "excerpt": "Whether you want to call that extra amount owner earnings or not is another question. But as we build float from that business, as long as it's represented by the same kind of policyholders that we've had in the past, there is an added element to the gain in intrinsic value that goes well beyond the reported earnings for the year.",
+      "paragraphs": [
+        {
+          "id": "cnbc-meeting-1997-morning-ch14-p020",
+          "unit_id": "cnbc-meeting-1997-morning-ch14",
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 20
+          }
+        }
+      ]
+    }
+  },
+  "originalContexts": [
+    {
+      "boundary": "Complete consecutive paragraphs from Leaving aside tax factors on physical PDF page12, paragraph3, through the final paragraph on physical page13. These are printed pages13–14. The preceding two tax paragraphs and full letter remain in the linked original. No intervening paragraph is omitted.",
+      "context_id": "letter-2000-pdf-p12-p3-through-p13-p9",
+      "date": "2001-02-28",
+      "date_basis": null,
+      "date_kind": "signature_date",
+      "decoded_encoding": null,
+      "encoding_note": "Binary PDF; no source-wide text encoding is assigned.",
+      "event_date": null,
+      "normalization": "Line wrapping normalized; end-of-line hyphenation joined without dropping hyphens. PDF extractor glyph ¾ replaced by em dash after visual comparison with rendered original. Paragraph boundaries visually verified.",
+      "originals_changed": false,
+      "paragraphs": [
+        {
+          "extracted_text": "Leaving aside tax factors, the formula we use for evaluating stocks and businesses is identical. Indeed, the\nformula for valuing all assets that are purchased for financial gain has been unchanged since it was first laid out by\na very smart man in about 600 B.C. (though he wasn’t smart enough to know it was 600 B.C.).",
+          "extracted_text_sha256": "b1c9bdda60460ad5850474052821518f9ef4774045d71ad0ddc8cc41607cb65c",
+          "id": "p12-3",
+          "locator": {
+            "paragraph_on_page": 3,
+            "physical_pdf_page": 12,
+            "printed_page": 13,
+            "type": "pdf_paragraph_reading_layer"
+          },
+          "paragraph_on_page": 3,
+          "physical_pdf_page": 12,
+          "printed_page": 13,
+          "reading_text": "Leaving aside tax factors, the formula we use for evaluating stocks and businesses is identical. Indeed, the formula for valuing all assets that are purchased for financial gain has been unchanged since it was first laid out by a very smart man in about 600 B.C. (though he wasn’t smart enough to know it was 600 B.C.).",
+          "reading_text_sha256": "0de65ca942d8a9f1cbe659ad39c131567f8ec82a7338d7b5240654e25f1c3880",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder letter; Aesop is explicitly introduced as a quoted proverb.",
+          "text": "Leaving aside tax factors, the formula we use for evaluating stocks and businesses is identical. Indeed, the\nformula for valuing all assets that are purchased for financial gain has been unchanged since it was first laid out by\na very smart man in about 600 B.C. (though he wasn’t smart enough to know it was 600 B.C.).",
+          "unit_id": "berkshire-letter-2000:p12-3",
+          "verification": {
+            "original_page_image_visually_inspected_this_pass": true,
+            "word_sequence_matches_original_pdf_after_recorded_whitespace_dash_normalization": true
+          }
+        },
+        {
+          "extracted_text": "The oracle was Aesop and his enduring, though somewhat incomplete, investment insight was “a bird in\nthe hand is worth two in the bush.” To flesh out this principle, you must answer only three questions. How certain\nare you that there are indeed birds in the bush? When will they emerge and how many will there be? What is the\nrisk-free interest rate (which we consider to be the yield on long-term U.S. bonds)? If you can answer these three\nquestions, you will know the maximum value of the bush ¾ and the maximum number of the birds you now\npossess that should be offered for it. And, of course, don’t literally think birds. Think dollars.",
+          "extracted_text_sha256": "e8163fb8829431b200c27a3b9c98487396915d67ed0ab81a5176366511657776",
+          "id": "p12-4",
+          "locator": {
+            "paragraph_on_page": 4,
+            "physical_pdf_page": 12,
+            "printed_page": 13,
+            "type": "pdf_paragraph_reading_layer"
+          },
+          "paragraph_on_page": 4,
+          "physical_pdf_page": 12,
+          "printed_page": 13,
+          "reading_text": "The oracle was Aesop and his enduring, though somewhat incomplete, investment insight was “a bird in the hand is worth two in the bush.” To flesh out this principle, you must answer only three questions. How certain are you that there are indeed birds in the bush? When will they emerge and how many will there be? What is the risk-free interest rate (which we consider to be the yield on long-term U.S. bonds)? If you can answer these three questions, you will know the maximum value of the bush — and the maximum number of the birds you now possess that should be offered for it. And, of course, don’t literally think birds. Think dollars.",
+          "reading_text_sha256": "a8423ae94bd22afaaf391a8ebd612d04272d2e8cec90aa880ddaba194f7a0b74",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder letter; Aesop is explicitly introduced as a quoted proverb.",
+          "text": "The oracle was Aesop and his enduring, though somewhat incomplete, investment insight was “a bird in\nthe hand is worth two in the bush.” To flesh out this principle, you must answer only three questions. How certain\nare you that there are indeed birds in the bush? When will they emerge and how many will there be? What is the\nrisk-free interest rate (which we consider to be the yield on long-term U.S. bonds)? If you can answer these three\nquestions, you will know the maximum value of the bush ¾ and the maximum number of the birds you now\npossess that should be offered for it. And, of course, don’t literally think birds. Think dollars.",
+          "unit_id": "berkshire-letter-2000:p12-4",
+          "verification": {
+            "original_page_image_visually_inspected_this_pass": true,
+            "word_sequence_matches_original_pdf_after_recorded_whitespace_dash_normalization": true
+          }
+        },
+        {
+          "extracted_text": "Aesop’s investment axiom, thus expanded and converted into dollars, is immutable. It applies to outlays\nfor farms, oil royalties, bonds, stocks, lottery tickets, and manufacturing plants. And neither the advent of the steam\nengine, the harnessing of electricity nor the creation of the automobile changed the formula one iota — nor will the\nInternet. Just insert the correct numbers, and you can rank the attractiveness of all possible uses of capital\nthroughout the universe.",
+          "extracted_text_sha256": "818319c25bba3aa794fe5d2f87954d14ab8c7e4761930757088ea74224bf1e42",
+          "id": "p12-5",
+          "locator": {
+            "paragraph_on_page": 5,
+            "physical_pdf_page": 12,
+            "printed_page": 13,
+            "type": "pdf_paragraph_reading_layer"
+          },
+          "paragraph_on_page": 5,
+          "physical_pdf_page": 12,
+          "printed_page": 13,
+          "reading_text": "Aesop’s investment axiom, thus expanded and converted into dollars, is immutable. It applies to outlays for farms, oil royalties, bonds, stocks, lottery tickets, and manufacturing plants. And neither the advent of the steam engine, the harnessing of electricity nor the creation of the automobile changed the formula one iota — nor will the Internet. Just insert the correct numbers, and you can rank the attractiveness of all possible uses of capital throughout the universe.",
+          "reading_text_sha256": "fc532c93d81c14b098cc04e2b71eb20289789dd9d9182488f7400cdf5365b490",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder letter; Aesop is explicitly introduced as a quoted proverb.",
+          "text": "Aesop’s investment axiom, thus expanded and converted into dollars, is immutable. It applies to outlays\nfor farms, oil royalties, bonds, stocks, lottery tickets, and manufacturing plants. And neither the advent of the steam\nengine, the harnessing of electricity nor the creation of the automobile changed the formula one iota — nor will the\nInternet. Just insert the correct numbers, and you can rank the attractiveness of all possible uses of capital\nthroughout the universe.",
+          "unit_id": "berkshire-letter-2000:p12-5",
+          "verification": {
+            "original_page_image_visually_inspected_this_pass": true,
+            "word_sequence_matches_original_pdf_after_recorded_whitespace_dash_normalization": true
+          }
+        },
+        {
+          "extracted_text": "Common yardsticks such as dividend yield, the ratio of price to earnings or to book value, and even growth\nrates have nothing to do with valuation except to the extent they provide clues to the amount and timing of cash\nflows into and from the business. Indeed, growth can destroy value if it requires cash inputs in the early years of a\nproject or enterprise that exceed the discounted value of the cash that those assets will generate in later years.\nMarket commentators and investment managers who glibly refer to “growth” and “value” styles as contrasting\napproaches to investment are displaying their ignorance, not their sophistication. Growth is simply a component ¾\nusually a plus, sometimes a minus ¾ in the value equation.",
+          "extracted_text_sha256": "fbd10dca7b3d0f8af9c527ba14a5063a887fd5b68ffc0b6818741d201ea20a40",
+          "id": "p12-6",
+          "locator": {
+            "paragraph_on_page": 6,
+            "physical_pdf_page": 12,
+            "printed_page": 13,
+            "type": "pdf_paragraph_reading_layer"
+          },
+          "paragraph_on_page": 6,
+          "physical_pdf_page": 12,
+          "printed_page": 13,
+          "reading_text": "Common yardsticks such as dividend yield, the ratio of price to earnings or to book value, and even growth rates have nothing to do with valuation except to the extent they provide clues to the amount and timing of cash flows into and from the business. Indeed, growth can destroy value if it requires cash inputs in the early years of a project or enterprise that exceed the discounted value of the cash that those assets will generate in later years. Market commentators and investment managers who glibly refer to “growth” and “value” styles as contrasting approaches to investment are displaying their ignorance, not their sophistication. Growth is simply a component — usually a plus, sometimes a minus — in the value equation.",
+          "reading_text_sha256": "2a99df955077809ccc4bcb125062c1289c8e7c4ea48afbf68ca41d5e4af9995a",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder letter; Aesop is explicitly introduced as a quoted proverb.",
+          "text": "Common yardsticks such as dividend yield, the ratio of price to earnings or to book value, and even growth\nrates have nothing to do with valuation except to the extent they provide clues to the amount and timing of cash\nflows into and from the business. Indeed, growth can destroy value if it requires cash inputs in the early years of a\nproject or enterprise that exceed the discounted value of the cash that those assets will generate in later years.\nMarket commentators and investment managers who glibly refer to “growth” and “value” styles as contrasting\napproaches to investment are displaying their ignorance, not their sophistication. Growth is simply a component ¾\nusually a plus, sometimes a minus ¾ in the value equation.",
+          "unit_id": "berkshire-letter-2000:p12-6",
+          "verification": {
+            "original_page_image_visually_inspected_this_pass": true,
+            "word_sequence_matches_original_pdf_after_recorded_whitespace_dash_normalization": true
+          }
+        },
+        {
+          "extracted_text": "Alas, though Aesop’s proposition and the third variable ¾ that is, interest rates ¾ are simple, plugging in\nnumbers for the other two variables is a difficult task. Using precise numbers is, in fact, foolish; working with a\nrange of possibilities is the better approach.",
+          "extracted_text_sha256": "c2cf0f1208542154b58230f16caf5aa9159f79f4a707c4a184f449efc5503986",
+          "id": "p12-7",
+          "locator": {
+            "paragraph_on_page": 7,
+            "physical_pdf_page": 12,
+            "printed_page": 13,
+            "type": "pdf_paragraph_reading_layer"
+          },
+          "paragraph_on_page": 7,
+          "physical_pdf_page": 12,
+          "printed_page": 13,
+          "reading_text": "Alas, though Aesop’s proposition and the third variable — that is, interest rates — are simple, plugging in numbers for the other two variables is a difficult task. Using precise numbers is, in fact, foolish; working with a range of possibilities is the better approach.",
+          "reading_text_sha256": "71dfe7f45db5a01e25c86a387b42f8de843b989420f17f6929d1ad9535eabf0d",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder letter; Aesop is explicitly introduced as a quoted proverb.",
+          "text": "Alas, though Aesop’s proposition and the third variable ¾ that is, interest rates ¾ are simple, plugging in\nnumbers for the other two variables is a difficult task. Using precise numbers is, in fact, foolish; working with a\nrange of possibilities is the better approach.",
+          "unit_id": "berkshire-letter-2000:p12-7",
+          "verification": {
+            "original_page_image_visually_inspected_this_pass": true,
+            "word_sequence_matches_original_pdf_after_recorded_whitespace_dash_normalization": true
+          }
+        },
+        {
+          "extracted_text": "Usually, the range must be so wide that no useful conclusion can be reached. Occasionally, though, even\nvery conservative estimates about the future emergence of birds reveal that the price quoted is startlingly low in\nrelation to value. (Let’s call this phenomenon the IBT ¾ Inefficient Bush Theory.) To be sure, an investor needs\nsome general understanding of business economics as well as the ability to think independently to reach a well-\nfounded positive conclusion. But the investor does not need brilliance nor blinding insights.",
+          "extracted_text_sha256": "4cb9589b31d7af3391cbc4ed6a7151e5fb01424e3b5c221f1befe8c3b7980dee",
+          "id": "p12-8",
+          "locator": {
+            "paragraph_on_page": 8,
+            "physical_pdf_page": 12,
+            "printed_page": 13,
+            "type": "pdf_paragraph_reading_layer"
+          },
+          "paragraph_on_page": 8,
+          "physical_pdf_page": 12,
+          "printed_page": 13,
+          "reading_text": "Usually, the range must be so wide that no useful conclusion can be reached. Occasionally, though, even very conservative estimates about the future emergence of birds reveal that the price quoted is startlingly low in relation to value. (Let’s call this phenomenon the IBT — Inefficient Bush Theory.) To be sure, an investor needs some general understanding of business economics as well as the ability to think independently to reach a well-founded positive conclusion. But the investor does not need brilliance nor blinding insights.",
+          "reading_text_sha256": "22d611ab2f0e0781551390b505f2a793cdabebc08358057c84bb2697a30c16c5",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder letter; Aesop is explicitly introduced as a quoted proverb.",
+          "text": "Usually, the range must be so wide that no useful conclusion can be reached. Occasionally, though, even\nvery conservative estimates about the future emergence of birds reveal that the price quoted is startlingly low in\nrelation to value. (Let’s call this phenomenon the IBT ¾ Inefficient Bush Theory.) To be sure, an investor needs\nsome general understanding of business economics as well as the ability to think independently to reach a well-\nfounded positive conclusion. But the investor does not need brilliance nor blinding insights.",
+          "unit_id": "berkshire-letter-2000:p12-8",
+          "verification": {
+            "original_page_image_visually_inspected_this_pass": true,
+            "word_sequence_matches_original_pdf_after_recorded_whitespace_dash_normalization": true
+          }
+        },
+        {
+          "extracted_text": "At the other extreme, there are many times when the most brilliant of investors can’t muster a conviction\nabout the birds to emerge, not even when a very broad range of estimates is employed. This kind of uncertainty\nfrequently occurs when new businesses and rapidly changing industries are under examination. In cases of this sort,\nany capital commitment must be labeled speculative.",
+          "extracted_text_sha256": "a484c81cc9c41ce0ea954d27606fcf587f12034c900500f6939a0da07fd6c74e",
+          "id": "p12-9",
+          "locator": {
+            "paragraph_on_page": 9,
+            "physical_pdf_page": 12,
+            "printed_page": 13,
+            "type": "pdf_paragraph_reading_layer"
+          },
+          "paragraph_on_page": 9,
+          "physical_pdf_page": 12,
+          "printed_page": 13,
+          "reading_text": "At the other extreme, there are many times when the most brilliant of investors can’t muster a conviction about the birds to emerge, not even when a very broad range of estimates is employed. This kind of uncertainty frequently occurs when new businesses and rapidly changing industries are under examination. In cases of this sort, any capital commitment must be labeled speculative.",
+          "reading_text_sha256": "979e8b4082e269d3818ba4c79c07d5969a7dd90a291c6601f6fe1b135dd90c08",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder letter; Aesop is explicitly introduced as a quoted proverb.",
+          "text": "At the other extreme, there are many times when the most brilliant of investors can’t muster a conviction\nabout the birds to emerge, not even when a very broad range of estimates is employed. This kind of uncertainty\nfrequently occurs when new businesses and rapidly changing industries are under examination. In cases of this sort,\nany capital commitment must be labeled speculative.",
+          "unit_id": "berkshire-letter-2000:p12-9",
+          "verification": {
+            "original_page_image_visually_inspected_this_pass": true,
+            "word_sequence_matches_original_pdf_after_recorded_whitespace_dash_normalization": true
+          }
+        },
+        {
+          "extracted_text": "Now, speculation — in which the focus is not on what an asset will produce but rather on what the next\nfellow will pay for it — is neither illegal, immoral nor un-American. But it is not a game in which Charlie and I\nwish to play. We bring nothing to the party, so why should we expect to take anything home?",
+          "extracted_text_sha256": "16fd1d9172ea4311b617607da0b1ca2d859489b82d5eba1ff8168f53f0e696ad",
+          "id": "p13-1",
+          "locator": {
+            "paragraph_on_page": 1,
+            "physical_pdf_page": 13,
+            "printed_page": 14,
+            "type": "pdf_paragraph_reading_layer"
+          },
+          "paragraph_on_page": 1,
+          "physical_pdf_page": 13,
+          "printed_page": 14,
+          "reading_text": "Now, speculation — in which the focus is not on what an asset will produce but rather on what the next fellow will pay for it — is neither illegal, immoral nor un-American. But it is not a game in which Charlie and I wish to play. We bring nothing to the party, so why should we expect to take anything home?",
+          "reading_text_sha256": "d057c55f42738a8f2d3db793d668333bcf3673f33583d7986875115c3214e46b",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder letter; Aesop is explicitly introduced as a quoted proverb.",
+          "text": "Now, speculation — in which the focus is not on what an asset will produce but rather on what the next\nfellow will pay for it — is neither illegal, immoral nor un-American. But it is not a game in which Charlie and I\nwish to play. We bring nothing to the party, so why should we expect to take anything home?",
+          "unit_id": "berkshire-letter-2000:p13-1",
+          "verification": {
+            "original_page_image_visually_inspected_this_pass": true,
+            "word_sequence_matches_original_pdf_after_recorded_whitespace_dash_normalization": true
+          }
+        },
+        {
+          "extracted_text": "The line separating investment and speculation, which is never bright and clear, becomes blurred still\nfurther when most market participants have recently enjoyed triumphs. Nothing sedates rationality like large doses\nof effortless money. After a heady experience of that kind, normally sensible people drift into behavior akin to that\nof Cinderella at the ball. They know that overstaying the festivities ¾ that is, continuing to speculate in companies\nthat have gigantic valuations relative to the cash they are likely to generate in the future ¾ will eventually bring on\npumpkins and mice. But they nevertheless hate to miss a single minute of what is one helluva party. Therefore, the\ngiddy participants all plan to leave just seconds before midnight. There’s a problem, though: They are dancing in\na room in which the clocks have no hands.",
+          "extracted_text_sha256": "8f26b4b3534dbf9825313f00301e6bb5fa18a20fda88ce9b11d9f8448f25c946",
+          "id": "p13-2",
+          "locator": {
+            "paragraph_on_page": 2,
+            "physical_pdf_page": 13,
+            "printed_page": 14,
+            "type": "pdf_paragraph_reading_layer"
+          },
+          "paragraph_on_page": 2,
+          "physical_pdf_page": 13,
+          "printed_page": 14,
+          "reading_text": "The line separating investment and speculation, which is never bright and clear, becomes blurred still further when most market participants have recently enjoyed triumphs. Nothing sedates rationality like large doses of effortless money. After a heady experience of that kind, normally sensible people drift into behavior akin to that of Cinderella at the ball. They know that overstaying the festivities — that is, continuing to speculate in companies that have gigantic valuations relative to the cash they are likely to generate in the future — will eventually bring on pumpkins and mice. But they nevertheless hate to miss a single minute of what is one helluva party. Therefore, the giddy participants all plan to leave just seconds before midnight. There’s a problem, though: They are dancing in a room in which the clocks have no hands.",
+          "reading_text_sha256": "3bc1e9a6fd65092238221aacbf514b08a8fe64efad19bb6d42d1f94d96c6a906",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder letter; Aesop is explicitly introduced as a quoted proverb.",
+          "text": "The line separating investment and speculation, which is never bright and clear, becomes blurred still\nfurther when most market participants have recently enjoyed triumphs. Nothing sedates rationality like large doses\nof effortless money. After a heady experience of that kind, normally sensible people drift into behavior akin to that\nof Cinderella at the ball. They know that overstaying the festivities ¾ that is, continuing to speculate in companies\nthat have gigantic valuations relative to the cash they are likely to generate in the future ¾ will eventually bring on\npumpkins and mice. But they nevertheless hate to miss a single minute of what is one helluva party. Therefore, the\ngiddy participants all plan to leave just seconds before midnight. There’s a problem, though: They are dancing in\na room in which the clocks have no hands.",
+          "unit_id": "berkshire-letter-2000:p13-2",
+          "verification": {
+            "original_page_image_visually_inspected_this_pass": true,
+            "word_sequence_matches_original_pdf_after_recorded_whitespace_dash_normalization": true
+          }
+        },
+        {
+          "extracted_text": "Last year, we commented on the exuberance ¾ and, yes, it was irrational ¾ that prevailed, noting that\ninvestor expectations had grown to be several multiples of probable returns. One piece of evidence came from a\nPaine Webber-Gallup survey of investors conducted in December 1999, in which the participants were asked their\nopinion about the annual returns investors could expect to realize over the decade ahead. Their answers averaged\n19%. That, for sure, was an irrational expectation: For American business as a whole, there couldn’t possibly be\nenough birds in the 2009 bush to deliver such a return.",
+          "extracted_text_sha256": "3188a8a7a92b9ca305506131f9ed0a18671ef74e90581346a993d0479506f53a",
+          "id": "p13-3",
+          "locator": {
+            "paragraph_on_page": 3,
+            "physical_pdf_page": 13,
+            "printed_page": 14,
+            "type": "pdf_paragraph_reading_layer"
+          },
+          "paragraph_on_page": 3,
+          "physical_pdf_page": 13,
+          "printed_page": 14,
+          "reading_text": "Last year, we commented on the exuberance — and, yes, it was irrational — that prevailed, noting that investor expectations had grown to be several multiples of probable returns. One piece of evidence came from a Paine Webber-Gallup survey of investors conducted in December 1999, in which the participants were asked their opinion about the annual returns investors could expect to realize over the decade ahead. Their answers averaged 19%. That, for sure, was an irrational expectation: For American business as a whole, there couldn’t possibly be enough birds in the 2009 bush to deliver such a return.",
+          "reading_text_sha256": "649368fa8bba07cc79c2d879c4ceb3b961bb78f6c1825297cb3b9f8b52b281b4",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder letter; Aesop is explicitly introduced as a quoted proverb.",
+          "text": "Last year, we commented on the exuberance ¾ and, yes, it was irrational ¾ that prevailed, noting that\ninvestor expectations had grown to be several multiples of probable returns. One piece of evidence came from a\nPaine Webber-Gallup survey of investors conducted in December 1999, in which the participants were asked their\nopinion about the annual returns investors could expect to realize over the decade ahead. Their answers averaged\n19%. That, for sure, was an irrational expectation: For American business as a whole, there couldn’t possibly be\nenough birds in the 2009 bush to deliver such a return.",
+          "unit_id": "berkshire-letter-2000:p13-3",
+          "verification": {
+            "original_page_image_visually_inspected_this_pass": true,
+            "word_sequence_matches_original_pdf_after_recorded_whitespace_dash_normalization": true
+          }
+        },
+        {
+          "extracted_text": "Far more irrational still were the huge valuations that market participants were then putting on businesses\nalmost certain to end up being of modest or no value. Yet investors, mesmerized by soaring stock prices and\nignoring all else, piled into these enterprises. It was as if some virus, racing wildly among investment professionals\nas well as amateurs, induced hallucinations in which the values of stocks in certain sectors became decoupled from\nthe values of the businesses that underlay them.",
+          "extracted_text_sha256": "e999ac3eb405ea006efb340c7d6fbe37e281880671c49ed7b97f8fe0bf933777",
+          "id": "p13-4",
+          "locator": {
+            "paragraph_on_page": 4,
+            "physical_pdf_page": 13,
+            "printed_page": 14,
+            "type": "pdf_paragraph_reading_layer"
+          },
+          "paragraph_on_page": 4,
+          "physical_pdf_page": 13,
+          "printed_page": 14,
+          "reading_text": "Far more irrational still were the huge valuations that market participants were then putting on businesses almost certain to end up being of modest or no value. Yet investors, mesmerized by soaring stock prices and ignoring all else, piled into these enterprises. It was as if some virus, racing wildly among investment professionals as well as amateurs, induced hallucinations in which the values of stocks in certain sectors became decoupled from the values of the businesses that underlay them.",
+          "reading_text_sha256": "9e8d476fbd5128b078492ed11f423f94ce7a06c1d55affbee63746a765b17d9b",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder letter; Aesop is explicitly introduced as a quoted proverb.",
+          "text": "Far more irrational still were the huge valuations that market participants were then putting on businesses\nalmost certain to end up being of modest or no value. Yet investors, mesmerized by soaring stock prices and\nignoring all else, piled into these enterprises. It was as if some virus, racing wildly among investment professionals\nas well as amateurs, induced hallucinations in which the values of stocks in certain sectors became decoupled from\nthe values of the businesses that underlay them.",
+          "unit_id": "berkshire-letter-2000:p13-4",
+          "verification": {
+            "original_page_image_visually_inspected_this_pass": true,
+            "word_sequence_matches_original_pdf_after_recorded_whitespace_dash_normalization": true
+          }
+        },
+        {
+          "extracted_text": "This surreal scene was accompanied by much loose talk about “value creation.” We readily acknowledge\nthat there has been a huge amount of true value created in the past decade by new or young businesses, and that\nthere is much more to come. But value is destroyed, not created, by any business that loses money over its lifetime,\nno matter how high its interim valuation may get.",
+          "extracted_text_sha256": "0766e0d84edb618b8ae8759f619691c23ed4edeed8e25ce394e1b51f6330d5b3",
+          "id": "p13-5",
+          "locator": {
+            "paragraph_on_page": 5,
+            "physical_pdf_page": 13,
+            "printed_page": 14,
+            "type": "pdf_paragraph_reading_layer"
+          },
+          "paragraph_on_page": 5,
+          "physical_pdf_page": 13,
+          "printed_page": 14,
+          "reading_text": "This surreal scene was accompanied by much loose talk about “value creation.” We readily acknowledge that there has been a huge amount of true value created in the past decade by new or young businesses, and that there is much more to come. But value is destroyed, not created, by any business that loses money over its lifetime, no matter how high its interim valuation may get.",
+          "reading_text_sha256": "68cf5ed01ca076b4fd5a4dfaff223280117ba2b77f90cec99a1f8bfcc162ad06",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder letter; Aesop is explicitly introduced as a quoted proverb.",
+          "text": "This surreal scene was accompanied by much loose talk about “value creation.” We readily acknowledge\nthat there has been a huge amount of true value created in the past decade by new or young businesses, and that\nthere is much more to come. But value is destroyed, not created, by any business that loses money over its lifetime,\nno matter how high its interim valuation may get.",
+          "unit_id": "berkshire-letter-2000:p13-5",
+          "verification": {
+            "original_page_image_visually_inspected_this_pass": true,
+            "word_sequence_matches_original_pdf_after_recorded_whitespace_dash_normalization": true
+          }
+        },
+        {
+          "extracted_text": "What actually occurs in these cases is wealth transfer, often on a massive scale. By shamelessly\nmerchandising birdless bushes, promoters have in recent years moved billions of dollars from the pockets of the\npublic to their own purses (and to those of their friends and associates). The fact is that a bubble market has allowed\nthe creation of bubble companies, entities designed more with an eye to making money off investors rather than for\nthem. Too often, an IPO, not profits, was the primary goal of a company’s promoters. At bottom, the “business\nmodel” for these companies has been the old-fashioned chain letter, for which many fee-hungry investment bankers\nacted as eager postmen.",
+          "extracted_text_sha256": "799251baeb1149baaaf2486b9183b56af35653f0e1f5e104430d8684f89c1683",
+          "id": "p13-6",
+          "locator": {
+            "paragraph_on_page": 6,
+            "physical_pdf_page": 13,
+            "printed_page": 14,
+            "type": "pdf_paragraph_reading_layer"
+          },
+          "paragraph_on_page": 6,
+          "physical_pdf_page": 13,
+          "printed_page": 14,
+          "reading_text": "What actually occurs in these cases is wealth transfer, often on a massive scale. By shamelessly merchandising birdless bushes, promoters have in recent years moved billions of dollars from the pockets of the public to their own purses (and to those of their friends and associates). The fact is that a bubble market has allowed the creation of bubble companies, entities designed more with an eye to making money off investors rather than for them. Too often, an IPO, not profits, was the primary goal of a company’s promoters. At bottom, the “business model” for these companies has been the old-fashioned chain letter, for which many fee-hungry investment bankers acted as eager postmen.",
+          "reading_text_sha256": "9805c8e063d67bd1c97e65c0a4ff419771268b2945f2f4905c4186ea7b397c27",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder letter; Aesop is explicitly introduced as a quoted proverb.",
+          "text": "What actually occurs in these cases is wealth transfer, often on a massive scale. By shamelessly\nmerchandising birdless bushes, promoters have in recent years moved billions of dollars from the pockets of the\npublic to their own purses (and to those of their friends and associates). The fact is that a bubble market has allowed\nthe creation of bubble companies, entities designed more with an eye to making money off investors rather than for\nthem. Too often, an IPO, not profits, was the primary goal of a company’s promoters. At bottom, the “business\nmodel” for these companies has been the old-fashioned chain letter, for which many fee-hungry investment bankers\nacted as eager postmen.",
+          "unit_id": "berkshire-letter-2000:p13-6",
+          "verification": {
+            "original_page_image_visually_inspected_this_pass": true,
+            "word_sequence_matches_original_pdf_after_recorded_whitespace_dash_normalization": true
+          }
+        },
+        {
+          "extracted_text": "But a pin lies in wait for every bubble. And when the two eventually meet, a new wave of investors learns\nsome very old lessons: First, many in Wall Street ¾ a community in which quality control is not prized ¾ will sell\ninvestors anything they will buy. Second, speculation is most dangerous when it looks easiest.",
+          "extracted_text_sha256": "16ed46d89b601919f359e7e4e953a2f68afcba36cbbe32b6d57e9f2d91e8b414",
+          "id": "p13-7",
+          "locator": {
+            "paragraph_on_page": 7,
+            "physical_pdf_page": 13,
+            "printed_page": 14,
+            "type": "pdf_paragraph_reading_layer"
+          },
+          "paragraph_on_page": 7,
+          "physical_pdf_page": 13,
+          "printed_page": 14,
+          "reading_text": "But a pin lies in wait for every bubble. And when the two eventually meet, a new wave of investors learns some very old lessons: First, many in Wall Street — a community in which quality control is not prized — will sell investors anything they will buy. Second, speculation is most dangerous when it looks easiest.",
+          "reading_text_sha256": "40a1935d124b47b0d692347ad6fd191c7aec860f1c524b7137cd0420f5e02b4f",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder letter; Aesop is explicitly introduced as a quoted proverb.",
+          "text": "But a pin lies in wait for every bubble. And when the two eventually meet, a new wave of investors learns\nsome very old lessons: First, many in Wall Street ¾ a community in which quality control is not prized ¾ will sell\ninvestors anything they will buy. Second, speculation is most dangerous when it looks easiest.",
+          "unit_id": "berkshire-letter-2000:p13-7",
+          "verification": {
+            "original_page_image_visually_inspected_this_pass": true,
+            "word_sequence_matches_original_pdf_after_recorded_whitespace_dash_normalization": true
+          }
+        },
+        {
+          "extracted_text": "At Berkshire, we make no attempt to pick the few winners that will emerge from an ocean of unproven\nenterprises. We’re not smart enough to do that, and we know it. Instead, we try to apply Aesop’s 2,600-year-old\nequation to opportunities in which we have reasonable confidence as to how many birds are in the bush and when\nthey will emerge (a formulation that my grandsons would probably update to “A girl in a convertible is worth five\nin the phonebook.”). Obviously, we can never precisely predict the timing of cash flows in and out of a business or\ntheir exact amount. We try, therefore, to keep our estimates conservative and to focus on industries where business\nsurprises are unlikely to wreak havoc on owners. Even so, we make many mistakes: I’m the fellow, remember,\nwho thought he understood the future economics of trading stamps, textiles, shoes and second-tier department\nstores.",
+          "extracted_text_sha256": "e652af7affa533a870ba9fe292bdb7e0ea7890a03b19c313dfa01be715fcfb12",
+          "id": "p13-8",
+          "locator": {
+            "paragraph_on_page": 8,
+            "physical_pdf_page": 13,
+            "printed_page": 14,
+            "type": "pdf_paragraph_reading_layer"
+          },
+          "paragraph_on_page": 8,
+          "physical_pdf_page": 13,
+          "printed_page": 14,
+          "reading_text": "At Berkshire, we make no attempt to pick the few winners that will emerge from an ocean of unproven enterprises. We’re not smart enough to do that, and we know it. Instead, we try to apply Aesop’s 2,600-year-old equation to opportunities in which we have reasonable confidence as to how many birds are in the bush and when they will emerge (a formulation that my grandsons would probably update to “A girl in a convertible is worth five in the phonebook.”). Obviously, we can never precisely predict the timing of cash flows in and out of a business or their exact amount. We try, therefore, to keep our estimates conservative and to focus on industries where business surprises are unlikely to wreak havoc on owners. Even so, we make many mistakes: I’m the fellow, remember, who thought he understood the future economics of trading stamps, textiles, shoes and second-tier department stores.",
+          "reading_text_sha256": "12801d1bb7c3c18100c768c9c4fa60529dbed0de26760864c004a115b3189f38",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder letter; Aesop is explicitly introduced as a quoted proverb.",
+          "text": "At Berkshire, we make no attempt to pick the few winners that will emerge from an ocean of unproven\nenterprises. We’re not smart enough to do that, and we know it. Instead, we try to apply Aesop’s 2,600-year-old\nequation to opportunities in which we have reasonable confidence as to how many birds are in the bush and when\nthey will emerge (a formulation that my grandsons would probably update to “A girl in a convertible is worth five\nin the phonebook.”). Obviously, we can never precisely predict the timing of cash flows in and out of a business or\ntheir exact amount. We try, therefore, to keep our estimates conservative and to focus on industries where business\nsurprises are unlikely to wreak havoc on owners. Even so, we make many mistakes: I’m the fellow, remember,\nwho thought he understood the future economics of trading stamps, textiles, shoes and second-tier department\nstores.",
+          "unit_id": "berkshire-letter-2000:p13-8",
+          "verification": {
+            "original_page_image_visually_inspected_this_pass": true,
+            "word_sequence_matches_original_pdf_after_recorded_whitespace_dash_normalization": true
+          }
+        },
+        {
+          "extracted_text": "Lately, the most promising “bushes” have been negotiated transactions for entire businesses, and that\npleases us. You should clearly understand, however, that these acquisitions will at best provide us only reasonable\nreturns. Really juicy results from negotiated deals can be anticipated only when capital markets are severely\nconstrained and the whole business world is pessimistic. We are 180 degrees from that point.",
+          "extracted_text_sha256": "ed16071de237b123ca45afdec37e74f582c110e87a6ca68d7b198d3017cbc4b0",
+          "id": "p13-9",
+          "locator": {
+            "paragraph_on_page": 9,
+            "physical_pdf_page": 13,
+            "printed_page": 14,
+            "type": "pdf_paragraph_reading_layer"
+          },
+          "paragraph_on_page": 9,
+          "physical_pdf_page": 13,
+          "printed_page": 14,
+          "reading_text": "Lately, the most promising “bushes” have been negotiated transactions for entire businesses, and that pleases us. You should clearly understand, however, that these acquisitions will at best provide us only reasonable returns. Really juicy results from negotiated deals can be anticipated only when capital markets are severely constrained and the whole business world is pessimistic. We are 180 degrees from that point.",
+          "reading_text_sha256": "fdaf247899a31767b969f83ffc375fe4cc306df499fdd994f94f136284d06796",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder letter; Aesop is explicitly introduced as a quoted proverb.",
+          "text": "Lately, the most promising “bushes” have been negotiated transactions for entire businesses, and that\npleases us. You should clearly understand, however, that these acquisitions will at best provide us only reasonable\nreturns. Really juicy results from negotiated deals can be anticipated only when capital markets are severely\nconstrained and the whole business world is pessimistic. We are 180 degrees from that point.",
+          "unit_id": "berkshire-letter-2000:p13-9",
+          "verification": {
+            "original_page_image_visually_inspected_this_pass": true,
+            "word_sequence_matches_original_pdf_after_recorded_whitespace_dash_normalization": true
+          }
+        }
+      ],
+      "publication_date": null,
+      "publisher_reading_url": "https://www.berkshirehathaway.com/2000ar/2000letter.html",
+      "raw_sha256": "401a40b7011271dfc00c246a92aefd30887a6fdaf53ab0c8a1132b3d6c3078b9",
+      "report_year": 2000,
+      "signature_date": "2001-02-28",
+      "signature_locator": {
+        "physical_pdf_page": 20,
+        "printed_page": 21
+      },
+      "source_id": "berkshire-letter-2000",
+      "source_url": "https://www.berkshirehathaway.com/letters/2000pdf.pdf",
+      "title": "Cash-flow uncertainty, useful ranges, and errors despite confidence",
+      "verification_scope": "Original physical pages12–13 read in full, paragraph layout visually inspected, exact short anchors independently matched to pypdf extraction. Signature checked on original PDF physical page20. No contemporary market facts or whole-letter semantic verification claimed."
+    },
+    {
+      "boundary": "Continuous original appendix units 285–297, from the ownership questions after the printed separator through the final paragraph of the appendix. Includes the entire owner-earnings definition, uncertainty, working-capital/LIFO qualification, contrary capital-spending examples and final accounting limitations. The earlier O/N tables and purchase-accounting explanation are outside this segment; the separate required original companion units 209–210 identify O/N as the same Scott Fetzer business. Full appendix remains available as letter-1986-0154-0297. This segment and its companion are not a continuous combined excerpt.",
+      "canonical_units_sha256": "1b039fb9161079f40cf91db048a67fe6a874d1c35b1f61fc698e0116a60e1feb",
+      "context_id": "letter-1986-0285-0297",
+      "date": "1987-02-27",
+      "date_basis": "Signature date recorded in the reviewed original-source dossier; report year is separate.",
+      "date_kind": "signature_date",
+      "decoded_encoding": "cp1252",
+      "encoding_roundtrip_verified": true,
+      "event_date": null,
+      "originals_changed": false,
+      "paragraphs": [
+        {
+          "canonical_text_sha256": "9671d835e8bb436498de816fed0c0487ec653c3d09832e96cdcc54e4e6710470",
+          "id": "berkshire-letter-1986:u0285",
+          "locator": {
+            "extracted_text_character_end": 84012,
+            "extracted_text_character_start": 83544,
+            "html_line_end": 1847,
+            "html_line_start": 1847,
+            "paragraph": 285,
+            "type": "html_text_block"
+          },
+          "reading_text": "What does all this mean for owners? Did the shareholders of Berkshire buy a business that earned $40.2 million in 1986 or did they buy one earning $28.6 million? Were those $11.6 million of new charges a real economic cost to us? Should investors pay more for the stock of Company O than of Company N? And, if a business is worth some given multiple of earnings, was Scott Fetzer worth considerably more the day before we bought it than it was worth the following day?",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "text": "What does all this mean for owners? Did the shareholders of Berkshire buy a business that earned $40.2 million in 1986 or did they buy one earning $28.6 million? Were those $11.6 million of new charges a real economic cost to us? Should investors pay more for the stock of Company O than of Company N? And, if a business is worth some given multiple of earnings, was Scott Fetzer worth considerably more the day before we bought it than it was worth the following day?",
+          "unit_id": "berkshire-letter-1986:u0285",
+          "verification": {
+            "locator_lines_contain_normalized_text": true,
+            "normalized_text_present_in_original_html": true
+          }
+        },
+        {
+          "canonical_text_sha256": "12f5de664fb43b38a71bad9fb5636833a76641a60fc07af5b2e09744ba6ab834",
+          "id": "berkshire-letter-1986:u0286",
+          "locator": {
+            "extracted_text_character_end": 84771,
+            "extracted_text_character_start": 84018,
+            "html_line_end": 1848,
+            "html_line_start": 1848,
+            "paragraph": 286,
+            "type": "html_text_block"
+          },
+          "reading_text": "If we think through these questions, we can gain some insights about what may be called \"owner earnings.\" These represent (a) reported earnings plus (b) depreciation, depletion, amortization, and certain other non-cash charges such as Company N's items (1) and (4) less ( c) the average annual amount of capitalized expenditures for plant and equipment, etc. that the business requires to fully maintain its long-term competitive position and its unit volume. (If the business requires additional working capital to maintain its competitive position and unit volume, the increment also should be included in ( c) . However, businesses following the LIFO inventory method usually do not require additional working capital if unit volume does not change.)",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "text": "If we think through these questions, we can gain some insights about what may be called \"owner earnings.\" These represent (a) reported earnings plus (b) depreciation, depletion, amortization, and certain other non-cash charges such as Company N's items (1) and (4) less ( c) the average annual amount of capitalized expenditures for plant and equipment, etc. that the business requires to fully maintain its long-term competitive position and its unit volume. (If the business requires additional working capital to maintain its competitive position and unit volume, the increment also should be included in ( c) . However, businesses following the LIFO inventory method usually do not require additional working capital if unit volume does not change.)",
+          "unit_id": "berkshire-letter-1986:u0286",
+          "verification": {
+            "locator_lines_contain_normalized_text": true,
+            "normalized_text_present_in_original_html": true
+          }
+        },
+        {
+          "canonical_text_sha256": "48c54cb3e8bfc13fa0109c784ef9a6bf0961b3d67ba3ccadf87f13166e583f49",
+          "id": "berkshire-letter-1986:u0287",
+          "locator": {
+            "extracted_text_character_end": 85261,
+            "extracted_text_character_start": 84794,
+            "html_line_end": 1852,
+            "html_line_start": 1852,
+            "paragraph": 287,
+            "type": "html_text_block"
+          },
+          "reading_text": "Our owner-earnings equation does not yield the deceptively precise figures provided by GAAP, since( c) must be a guess - and one sometimes very difficult to make. Despite this problem, we consider the owner earnings figure, not the GAAP figure, to be the relevant item for valuation purposes - both for investors in buying stocks and for managers in buying entire businesses. We agree with Keynes's observation: \"I would rather be vaguely right than precisely wrong.\"",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "text": "Our owner-earnings equation does not yield the deceptively precise figures provided by GAAP, since( c) must be a guess - and one sometimes very difficult to make. Despite this problem, we consider the owner earnings figure, not the GAAP figure, to be the relevant item for valuation purposes - both for investors in buying stocks and for managers in buying entire businesses. We agree with Keynes's observation: \"I would rather be vaguely right than precisely wrong.\"",
+          "unit_id": "berkshire-letter-1986:u0287",
+          "verification": {
+            "locator_lines_contain_normalized_text": true,
+            "normalized_text_present_in_original_html": true
+          }
+        },
+        {
+          "canonical_text_sha256": "578e9003d8f2a03372a51a8986e7035c0d5a6327a5c99c49fe19874f465409b8",
+          "id": "berkshire-letter-1986:u0288",
+          "locator": {
+            "extracted_text_character_end": 85614,
+            "extracted_text_character_start": 85266,
+            "html_line_end": 1853,
+            "html_line_start": 1853,
+            "paragraph": 288,
+            "type": "html_text_block"
+          },
+          "reading_text": "The approach we have outlined produces \"owner earnings\" for Company O and Company N that are identical, which means valuations are also identical, just as common sense would tell you should be the case. This result is reached because the sum of (a) and (b) is the same in both columns O and N, and because( c) is necessarily the same in both cases.",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "text": "The approach we have outlined produces \"owner earnings\" for Company O and Company N that are identical, which means valuations are also identical, just as common sense would tell you should be the case. This result is reached because the sum of (a) and (b) is the same in both columns O and N, and because( c) is necessarily the same in both cases.",
+          "unit_id": "berkshire-letter-1986:u0288",
+          "verification": {
+            "locator_lines_contain_normalized_text": true,
+            "normalized_text_present_in_original_html": true
+          }
+        },
+        {
+          "canonical_text_sha256": "2e8f34e721738c58f42a7fd71dd6708878ffba7685e6875961e25979665853dc",
+          "id": "berkshire-letter-1986:u0289",
+          "locator": {
+            "extracted_text_character_end": 86167,
+            "extracted_text_character_start": 85619,
+            "html_line_end": 1854,
+            "html_line_start": 1854,
+            "paragraph": 289,
+            "type": "html_text_block"
+          },
+          "reading_text": "And what do Charlie and I, as owners and managers, believe is the correct figure for the owner earnings of Scott Fetzer? Under current circumstances, we believe ( c) is very close to the \"old\" company's (b) number of $8.3 million and much below the \"new\" company's (b) number of $19.9 million. Therefore, we believe that owner earnings are far better depicted by the reported earnings in the O column than by those in the N column. In other words, we feel owner earnings of Scott Fetzer are considerably larger than the GAAP figures that we report.",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "text": "And what do Charlie and I, as owners and managers, believe is the correct figure for the owner earnings of Scott Fetzer? Under current circumstances, we believe ( c) is very close to the \"old\" company's (b) number of $8.3 million and much below the \"new\" company's (b) number of $19.9 million. Therefore, we believe that owner earnings are far better depicted by the reported earnings in the O column than by those in the N column. In other words, we feel owner earnings of Scott Fetzer are considerably larger than the GAAP figures that we report.",
+          "unit_id": "berkshire-letter-1986:u0289",
+          "verification": {
+            "locator_lines_contain_normalized_text": true,
+            "normalized_text_present_in_original_html": true
+          }
+        },
+        {
+          "canonical_text_sha256": "07177c63662b8a93272b9392214e8abdb4c268a3e932a6e6d9ef1b13f46c317e",
+          "id": "berkshire-letter-1986:u0290",
+          "locator": {
+            "extracted_text_character_end": 86848,
+            "extracted_text_character_start": 86172,
+            "html_line_end": 1855,
+            "html_line_start": 1855,
+            "paragraph": 290,
+            "type": "html_text_block"
+          },
+          "reading_text": "That is obviously a happy state of affairs. But calculations of this sort usually do not provide such pleasant news. Most managers probably will acknowledge that they need to spend something more than (b) on their businesses over the longer term just to hold their ground in terms of both unit volume and competitive position. When this imperative exists - that is, when ( c) exceeds (b) - GAAP earnings overstate owner earnings. Frequently this overstatement is substantial. The oil industry has in recent years provided a conspicuous example of this phenomenon. Had most major oil companies spent only (b) each year, they would have guaranteed their shrinkage in real terms.",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "text": "That is obviously a happy state of affairs. But calculations of this sort usually do not provide such pleasant news. Most managers probably will acknowledge that they need to spend something more than (b) on their businesses over the longer term just to hold their ground in terms of both unit volume and competitive position. When this imperative exists - that is, when ( c) exceeds (b) - GAAP earnings overstate owner earnings. Frequently this overstatement is substantial. The oil industry has in recent years provided a conspicuous example of this phenomenon. Had most major oil companies spent only (b) each year, they would have guaranteed their shrinkage in real terms.",
+          "unit_id": "berkshire-letter-1986:u0290",
+          "verification": {
+            "locator_lines_contain_normalized_text": true,
+            "normalized_text_present_in_original_html": true
+          }
+        },
+        {
+          "canonical_text_sha256": "0fe1c4b51368eae59611c4f82cc48b4d809d5e452b08c2f2ea1865f9cce37906",
+          "id": "berkshire-letter-1986:u0291",
+          "locator": {
+            "extracted_text_character_end": 87586,
+            "extracted_text_character_start": 86853,
+            "html_line_end": 1856,
+            "html_line_start": 1856,
+            "paragraph": 291,
+            "type": "html_text_block"
+          },
+          "reading_text": "All of this points up the absurdity of the \"cash flow\" numbers that are often set forth in Wall Street reports. These numbers routinely include (a) plus (b) - but do not subtract ( c) . Most sales brochures of investment bankers also feature deceptive presentations of this kind. These imply that the business being offered is the commercial counterpart of the Pyramids - forever state-of-the-art, never needing to be replaced, improved or refurbished. Indeed, if all U.S. corporations were to be offered simultaneously for sale through our leading investment bankers - and if the sales brochures describing them were to be believed - governmental projections of national plant and equipment spending would have to be slashed by 90%.",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "text": "All of this points up the absurdity of the \"cash flow\" numbers that are often set forth in Wall Street reports. These numbers routinely include (a) plus (b) - but do not subtract ( c) . Most sales brochures of investment bankers also feature deceptive presentations of this kind. These imply that the business being offered is the commercial counterpart of the Pyramids - forever state-of-the-art, never needing to be replaced, improved or refurbished. Indeed, if all U.S. corporations were to be offered simultaneously for sale through our leading investment bankers - and if the sales brochures describing them were to be believed - governmental projections of national plant and equipment spending would have to be slashed by 90%.",
+          "unit_id": "berkshire-letter-1986:u0291",
+          "verification": {
+            "locator_lines_contain_normalized_text": true,
+            "normalized_text_present_in_original_html": true
+          }
+        },
+        {
+          "canonical_text_sha256": "e52725e995b645af3c3602d37bba1491b4c16846e7f49aff5b40431b138ee1bb",
+          "id": "berkshire-letter-1986:u0292",
+          "locator": {
+            "extracted_text_character_end": 88231,
+            "extracted_text_character_start": 87591,
+            "html_line_end": 1857,
+            "html_line_start": 1857,
+            "paragraph": 292,
+            "type": "html_text_block"
+          },
+          "reading_text": "\"Cash Flow\", true, may serve as a shorthand of some utility in descriptions of certain real estate businesses or other enterprises that make huge initial outlays and only tiny outlays thereafter. A company whose only holding is a bridge or an extremely long-lived gas field would be an example. But \"cash flow\" is meaningless in such businesses as manufacturing, retailing, extractive companies, and utilities because, for them, ( c) is always significant. To be sure, businesses of this kind may in a given year be able to defer capital spending. But over a five- or ten-year period, they must make the investment - or the business decays.",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "text": "\"Cash Flow\", true, may serve as a shorthand of some utility in descriptions of certain real estate businesses or other enterprises that make huge initial outlays and only tiny outlays thereafter. A company whose only holding is a bridge or an extremely long-lived gas field would be an example. But \"cash flow\" is meaningless in such businesses as manufacturing, retailing, extractive companies, and utilities because, for them, ( c) is always significant. To be sure, businesses of this kind may in a given year be able to defer capital spending. But over a five- or ten-year period, they must make the investment - or the business decays.",
+          "unit_id": "berkshire-letter-1986:u0292",
+          "verification": {
+            "locator_lines_contain_normalized_text": true,
+            "normalized_text_present_in_original_html": true
+          }
+        },
+        {
+          "canonical_text_sha256": "8ddb7684cda71e6e22092e5f78287a870fb8e8c24275a88fac3350c069a42ad1",
+          "id": "berkshire-letter-1986:u0293",
+          "locator": {
+            "extracted_text_character_end": 89057,
+            "extracted_text_character_start": 88237,
+            "html_line_end": 1858,
+            "html_line_start": 1858,
+            "paragraph": 293,
+            "type": "html_text_block"
+          },
+          "reading_text": "Why, then, are \"cash flow\" numbers so popular today? In answer, we confess our cynicism: we believe these numbers are frequently used by marketers of businesses and securities in attempts to justify the unjustifiable (and thereby to sell what should be the unsalable). When (a) - that is, GAAP earnings - looks by itself inadequate to service debt of a junk bond or justify a foolish stock price, how convenient it becomes for salesmen to focus on (a) + (b). But you shouldn't add (b) without subtracting ( c) : though dentists correctly claim that if you ignore your teeth they'll go away, the same is not true for ( c) . The company or investor believing that the debt-servicing ability or the equity valuation of an enterprise can be measured by totaling (a) and (b) while ignoring ( c) is headed for certain trouble.",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "text": "Why, then, are \"cash flow\" numbers so popular today? In answer, we confess our cynicism: we believe these numbers are frequently used by marketers of businesses and securities in attempts to justify the unjustifiable (and thereby to sell what should be the unsalable). When (a) - that is, GAAP earnings - looks by itself inadequate to service debt of a junk bond or justify a foolish stock price, how convenient it becomes for salesmen to focus on (a) + (b). But you shouldn't add (b) without subtracting ( c) : though dentists correctly claim that if you ignore your teeth they'll go away, the same is not true for ( c) . The company or investor believing that the debt-servicing ability or the equity valuation of an enterprise can be measured by totaling (a) and (b) while ignoring ( c) is headed for certain trouble.",
+          "unit_id": "berkshire-letter-1986:u0293",
+          "verification": {
+            "locator_lines_contain_normalized_text": true,
+            "normalized_text_present_in_original_html": true
+          }
+        },
+        {
+          "canonical_text_sha256": "109510644bb4c21f8eb3bdf0be4db1175a5311a1f6ce66b3f05a8bacae47a8b4",
+          "id": "berkshire-letter-1986:u0294",
+          "locator": {
+            "extracted_text_character_end": 89067,
+            "extracted_text_character_start": 89062,
+            "html_line_end": 1859,
+            "html_line_start": 1859,
+            "paragraph": 294,
+            "type": "html_text_block"
+          },
+          "reading_text": "* * *",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "text": "* * *",
+          "unit_id": "berkshire-letter-1986:u0294",
+          "verification": {
+            "locator_lines_contain_normalized_text": true,
+            "normalized_text_present_in_original_html": true
+          }
+        },
+        {
+          "canonical_text_sha256": "2aa2358ccd0152180da0cfeb1488913f2dc79853f75270a2f4b2d8a67677ed8e",
+          "id": "berkshire-letter-1986:u0295",
+          "locator": {
+            "extracted_text_character_end": 89834,
+            "extracted_text_character_start": 89073,
+            "html_line_end": 1860,
+            "html_line_start": 1860,
+            "paragraph": 295,
+            "type": "html_text_block"
+          },
+          "reading_text": "To sum up: in the case of both Scott Fetzer and our other businesses, we feel that (b) on an historical-cost basis - i.e., with both amortization of intangibles and other purchase-price adjustments excluded - is quite close in amount to ( c) . (The two items are not identical, of course. For example, at See's we annually make capitalized expenditures that exceed depreciation by $500,000 to $1 million, simply to hold our ground competitively.) Our conviction about this point is the reason we show our amortization and other purchase-price adjustment items separately in the table on page 8 and is also our reason for viewing the earnings of the individual businesses as reported there as much more closely approximating owner earnings than the GAAP figures.",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "text": "To sum up: in the case of both Scott Fetzer and our other businesses, we feel that (b) on an historical-cost basis - i.e., with both amortization of intangibles and other purchase-price adjustments excluded - is quite close in amount to ( c) . (The two items are not identical, of course. For example, at See's we annually make capitalized expenditures that exceed depreciation by $500,000 to $1 million, simply to hold our ground competitively.) Our conviction about this point is the reason we show our amortization and other purchase-price adjustment items separately in the table on page 8 and is also our reason for viewing the earnings of the individual businesses as reported there as much more closely approximating owner earnings than the GAAP figures.",
+          "unit_id": "berkshire-letter-1986:u0295",
+          "verification": {
+            "locator_lines_contain_normalized_text": true,
+            "normalized_text_present_in_original_html": true
+          }
+        },
+        {
+          "canonical_text_sha256": "f22665538b711bcb9ef390f8594cc5eabc9e0242f99d237be8ef1d0638242cc6",
+          "id": "berkshire-letter-1986:u0296",
+          "locator": {
+            "extracted_text_character_end": 90107,
+            "extracted_text_character_start": 89840,
+            "html_line_end": 1861,
+            "html_line_start": 1861,
+            "paragraph": 296,
+            "type": "html_text_block"
+          },
+          "reading_text": "Questioning GAAP figures may seem impious to some. After all, what are we paying the accountants for if it is not to deliver us the \"truth\" about our business. But the accountants' job is to record, not to evaluate. The evaluation job falls to investors and managers.",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "text": "Questioning GAAP figures may seem impious to some. After all, what are we paying the accountants for if it is not to deliver us the \"truth\" about our business. But the accountants' job is to record, not to evaluate. The evaluation job falls to investors and managers.",
+          "unit_id": "berkshire-letter-1986:u0296",
+          "verification": {
+            "locator_lines_contain_normalized_text": true,
+            "normalized_text_present_in_original_html": true
+          }
+        },
+        {
+          "canonical_text_sha256": "5e1c54827ecb2e62bd866c082915296e2310575dd15858980df593ef6e9e04c5",
+          "id": "berkshire-letter-1986:u0297",
+          "locator": {
+            "extracted_text_character_end": 90554,
+            "extracted_text_character_start": 90113,
+            "html_line_end": 1862,
+            "html_line_start": 1862,
+            "paragraph": 297,
+            "type": "html_text_block"
+          },
+          "reading_text": "Accounting numbers, of course, are the language of business and as such are of enormous help to anyone evaluating the worth of a business and tracking its progress. Charlie and I would be lost without these numbers: they invariably are the starting point for us in evaluating our own businesses and those of others. Managers and owners need to remember, however, that accounting is but an aid to business thinking, never a substitute for it.",
+          "speaker": "Warren Buffett",
+          "speaker_basis": "Signed shareholder-letter authorship; embedded quotations retain their original introduction.",
+          "text": "Accounting numbers, of course, are the language of business and as such are of enormous help to anyone evaluating the worth of a business and tracking its progress. Charlie and I would be lost without these numbers: they invariably are the starting point for us in evaluating our own businesses and those of others. Managers and owners need to remember, however, that accounting is but an aid to business thinking, never a substitute for it.",
+          "unit_id": "berkshire-letter-1986:u0297",
+          "verification": {
+            "locator_lines_contain_normalized_text": true,
+            "normalized_text_present_in_original_html": true
+          }
+        }
+      ],
+      "parent_context_id": "letter-1986-0154-0297",
+      "publication_date": null,
+      "raw_sha256": "7a1c77d00cd18b0ce312eae72c95bf45c8da7d0169451f4ed67924dbff2562e8",
+      "report_year": 1986,
+      "required_companion_context_ids": [
+        "letter-1986-0209-0210"
+      ],
+      "review_status": "Paragraph text inherited unchanged from source-verified context. Compact selection boundaries submitted separately for independent review.",
+      "signature_date": "1987-02-27",
+      "source_id": "berkshire-letter-1986",
+      "source_url": "https://www.berkshirehathaway.com/letters/1986.html",
+      "title": "Owner earnings: full concluding discussion and qualifications",
+      "title_kind": "Editorial locator label; paragraph text is unchanged original.",
+      "verification_scope": "Key statements and qualifications read directly in the archived original HTML and compared with canonical units. Whitespace-only reading layer. No current accounting, tax, market or company condition is established."
+    },
+    {
+      "boundary": "Whole publisher Q&A chapter, including questions and all labelled and unlabelled paragraphs. Other chapters may contain delayed follow-ups; they are not silently assumed included.",
+      "complete_within_boundary": true,
+      "context_id": "chapter:cnbc-meeting-1996-morning-ch39",
+      "date": "1996-05-06",
+      "date_basis": {
+        "catalog_date": "1996-05-06",
+        "catalog_year": 1996,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 6, 1996)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "216f01dad83c0fde6fc925cdd5ec6e0fead0f73ab6f2e9a291c055f4a167aac5",
+          "source_url": "https://buffett.cnbc.com/1996-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "date_kind": "event_date",
+      "event_date": "1996-05-06",
+      "kind": "complete_publisher_chapter",
+      "paragraphs": [
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1996-morning-ch39-p001",
+          "locator": {
+            "chapter_number": 39,
+            "paragraph_index": 1,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: Zone 8, please.",
+          "unit_id": "cnbc-meeting-1996-morning-ch39"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-1996-morning-ch39-p002",
+          "locator": {
+            "chapter_number": 39,
+            "paragraph_index": 2,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Audience member",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "AUDIENCE MEMBER",
+          "text": "AUDIENCE MEMBER: Yes. Mr. Buffett, good morning. My name's Ed Walzak (PH) from New York. I'm a student and an admirer of your investment philosophy. I have a question.",
+          "unit_id": "cnbc-meeting-1996-morning-ch39"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-1996-morning-ch39-p003",
+          "locator": {
+            "chapter_number": 39,
+            "paragraph_index": 3,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "In determining a company's intrinsic value, you seem to write or indicate that you project out a company's owner earnings for a number of years, and then discount that back by prevailing rates.",
+          "unit_id": "cnbc-meeting-1996-morning-ch39"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-1996-morning-ch39-p004",
+          "locator": {
+            "chapter_number": 39,
+            "paragraph_index": 4,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "My question is, how much of a premium, if any, to prevailing risk-free rates do you demand when you discount back the owner earnings of a company?",
+          "unit_id": "cnbc-meeting-1996-morning-ch39"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-1996-morning-ch39-p005",
+          "locator": {
+            "chapter_number": 39,
+            "paragraph_index": 5,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "Or stated differently, for example, today, with loan rates at about 7 percent, if you did the same exercise with Coca-Cola, at what rate of interest would you discount back their owner earnings?",
+          "unit_id": "cnbc-meeting-1996-morning-ch39"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1996-morning-ch39-p006",
+          "locator": {
+            "chapter_number": 39,
+            "paragraph_index": 6,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: Yeah. We get asked that question a lot. And we've answered it to some extent in past annual reports about what discount rate to use.",
+          "unit_id": "cnbc-meeting-1996-morning-ch39"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1996-morning-ch39-p007",
+          "locator": {
+            "chapter_number": 39,
+            "paragraph_index": 7,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "We basically think in terms of the long-term government rate.",
+          "unit_id": "cnbc-meeting-1996-morning-ch39"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1996-morning-ch39-p008",
+          "locator": {
+            "chapter_number": 39,
+            "paragraph_index": 8,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "And there may be times, when in a very — because we don't think we're any good at predicting interest rates, but probably in times of very — what would seem like very low rates — we might use a little higher rate.",
+          "unit_id": "cnbc-meeting-1996-morning-ch39"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1996-morning-ch39-p009",
+          "locator": {
+            "chapter_number": 39,
+            "paragraph_index": 9,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "But we don't put the risk factor in, per se, because essentially, the purity of the idea is that you're discounting future cash. And it doesn't make any difference whether cash comes from a risky business or a safe business — so-called safe business.",
+          "unit_id": "cnbc-meeting-1996-morning-ch39"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1996-morning-ch39-p010",
+          "locator": {
+            "chapter_number": 39,
+            "paragraph_index": 10,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "So, the value of the cash delivered by a water company, which is going to be around for a hundred years, is not different than the value of the cash derived from some high-tech company, if any, that — (laughter) — you might be looking at.",
+          "unit_id": "cnbc-meeting-1996-morning-ch39"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1996-morning-ch39-p011",
+          "locator": {
+            "chapter_number": 39,
+            "paragraph_index": 11,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "It may be harder for you to make the estimate. And you may, therefore, want a bigger discount when you get all through with the calculation. But up to the point where you decide what you're willing to pay — you may decide you can't estimate it at all. I mean, that's what happens with us with most companies.",
+          "unit_id": "cnbc-meeting-1996-morning-ch39"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1996-morning-ch39-p012",
+          "locator": {
+            "chapter_number": 39,
+            "paragraph_index": 12,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "But we believe in using a government bond-type interest rate. We believe in trying to stick with businesses where we think we can see the future reasonably well — you never see it perfectly, obviously — but where we think we have a reasonable handle on it.",
+          "unit_id": "cnbc-meeting-1996-morning-ch39"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1996-morning-ch39-p013",
+          "locator": {
+            "chapter_number": 39,
+            "paragraph_index": 13,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "And we would differentiate to some extent. We don't want to go below a certain threshold of understanding. So, we want to stick with businesses we think we understand quite well, and not try to have the whole panoply with all different kinds of risk rates, because, frankly, we think that'd just be playing games with numbers.",
+          "unit_id": "cnbc-meeting-1996-morning-ch39"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1996-morning-ch39-p014",
+          "locator": {
+            "chapter_number": 39,
+            "paragraph_index": 14,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "I mean, we — I don't think you can stick something — numbers on a highly speculative business, where the whole industry's going to change in five years, and have it mean anything when you get through.",
+          "unit_id": "cnbc-meeting-1996-morning-ch39"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1996-morning-ch39-p015",
+          "locator": {
+            "chapter_number": 39,
+            "paragraph_index": 15,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "If you say I'm going to stick an extra 6 percent in on the interest rate to allow for the fact — I tend to think that's kind of nonsense. I mean, it may look mathematical. But it's mathematical gibberish in my view.",
+          "unit_id": "cnbc-meeting-1996-morning-ch39"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1996-morning-ch39-p016",
+          "locator": {
+            "chapter_number": 39,
+            "paragraph_index": 16,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "You better just stick with businesses that you can understand, use the government bond rate. And when you can buy them — something you understand well — at a significant discount, then, you should start getting excited.",
+          "unit_id": "cnbc-meeting-1996-morning-ch39"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1996-morning-ch39-p017",
+          "locator": {
+            "chapter_number": 39,
+            "paragraph_index": 17,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "Charlie? (Laughter)",
+          "unit_id": "cnbc-meeting-1996-morning-ch39"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Charlie Munger",
+          "id": "cnbc-meeting-1996-morning-ch39-p018",
+          "locator": {
+            "chapter_number": 39,
+            "paragraph_index": 18,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Charlie Munger",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "CHARLIE MUNGER",
+          "text": "CHARLIE MUNGER: Yeah. The discounts were once greater than we now see.",
+          "unit_id": "cnbc-meeting-1996-morning-ch39"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1996-morning-ch39-p019",
+          "locator": {
+            "chapter_number": 39,
+            "paragraph_index": 19,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: That's all you're going to get, folks. (Laughter)",
+          "unit_id": "cnbc-meeting-1996-morning-ch39"
+        }
+      ],
+      "publication_date": null,
+      "report_year": null,
+      "signature_date": null,
+      "source_id": "cnbc-meeting-1996-morning",
+      "source_raw_sha256": "34dc9ef56cf148644e34f24e7155ee45a0ff2b20b7b4dbd3a9942cd071e75a88",
+      "source_url": "https://buffett.cnbc.com/video/1996/05/06/morning-session---1996-berkshire-hathaway-annual-meeting.html",
+      "title": "39. Discount rate for estimating intrinsic value",
+      "verification_scope": "Source extraction; complete semantic and audio review not established."
+    },
+    {
+      "boundary": "Whole publisher Q&A chapter, including questions and all labelled and unlabelled paragraphs. Other chapters may contain delayed follow-ups; they are not silently assumed included.",
+      "complete_within_boundary": true,
+      "context_id": "chapter:cnbc-meeting-2009-morning-ch09",
+      "date": "2009-05-02",
+      "date_basis": {
+        "catalog_date": "2009-05-02",
+        "catalog_year": 2009,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 2, 2009)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "f47d6d340a580122e40a471a6d80b0594923bf3de44633aab870c488ebfe59e2",
+          "source_url": "https://buffett.cnbc.com/2009-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "date_kind": "event_date",
+      "event_date": "2009-05-02",
+      "kind": "complete_publisher_chapter",
+      "paragraphs": [
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2009-morning-ch09-p001",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 1,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: OK, we'll go to area 2.",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-2009-morning-ch09-p002",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 2,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Audience member",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "AUDIENCE MEMBER",
+          "text": "AUDIENCE MEMBER: Yeah, thank you, Mr. Buffett and Mr. Munger. My name's Rick Franklin (PH). I'm from St. Louis, Missouri. I'd like to follow up on the microphone 1's question on financial literacy. And my own question from two years ago on your discount rate.",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-2009-morning-ch09-p003",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 3,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "But before I do that, I hope you'll indulge me. Torstol's (PH) wife, Rosemary Coons (PH), if you could come to section 222. I found your husband. (Laughter)",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-2009-morning-ch09-p004",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 4,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "You can come to microphone 2, if that's easier.",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2009-morning-ch09-p005",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 5,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: You get a little of everything here. (Laughter)",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-2009-morning-ch09-p006",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 6,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Audience member",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "AUDIENCE MEMBER",
+          "text": "AUDIENCE MEMBER: So my question is, free cash flow: sell-side analysts like to do a 10-year discounted cash flow analysis with a terminal value.",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-2009-morning-ch09-p007",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 7,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "Even some of the books written about your style — \"The Warren Buffett Way\", \"Buffettology\" — imply that you go through that exercise.",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-2009-morning-ch09-p008",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 8,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "But I know you're famous for not using computers or calculators. I'm wondering if those type of exercises fall into the \"too hard\" file, and you just do a simple free cash flow — normalized free cash flow — over a discount rate?",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-2009-morning-ch09-p009",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 9,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "And if you care to augment the answer with your numerical analysis of Coke, I'd appreciate that. (Laughter)",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2009-morning-ch09-p010",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 10,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: Well, the answer is that investing — all investing is, is laying out cash now to get more cash back at a later date. Now, the question is how much do you get back, how sure are you of getting it, when do you get it? It goes back to Aesop's fables. You know, \"A bird in the hand is worth two in the bush.\"",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2009-morning-ch09-p011",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 11,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "Now, that was said by Aesop in 600 B.C. He was a very smart man. He didn't know it was 600 B.C. But I mean, he couldn't know everything. (Laughter)",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2009-morning-ch09-p012",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 12,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "But the — but that's what's being taught in the finance — you got a Ph.D. now and you do it more complicated, and you don't say, \"A bird in the hand is worth two in the bush,\" because you can't really impress the laity with that sort of thing.",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2009-morning-ch09-p013",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 13,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "But the real question is, how many birds are in the bush? You know you're laying out a bird today, the dollar. And then how many birds are in the bush? How sure are you they're in the bush? How many birds are in other bushes? What's the discount rate?",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2009-morning-ch09-p014",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 14,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "In other words, if interest rates are 20 percent, you got to get those two birds faster than if interest rates are 5 percent and so on.",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2009-morning-ch09-p015",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 15,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "That's what we do. I mean, we are looking at putting out cash now to get back more cash later on.",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2009-morning-ch09-p016",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 16,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "You mentioned that I don't use a computer or a calculator. If you need to use a computer or a calculator to make the calculation, you shouldn't buy it.",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2009-morning-ch09-p017",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 17,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "I mean, it should be so obvious that you don't have to carry it out to tenths of a percent or hundredths of the percent. It should scream at you.",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2009-morning-ch09-p018",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 18,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "So if you really need a calculator to figure out that it's — the discount rate is 9.6 percent instead of 9.8 percent — forget about the whole exercise. Just go onto something that shouts at you. And essentially, we look at every business that way.",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2009-morning-ch09-p019",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 19,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "But you're right, we do not make — we do not sit down with spreadsheets and do all that sort of thing. We just see something that obviously is better than anything else around, that we understand. And then we act.",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2009-morning-ch09-p020",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 20,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "And Charlie, do you want to add to that?",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Charlie Munger",
+          "id": "cnbc-meeting-2009-morning-ch09-p021",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 21,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Charlie Munger",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "CHARLIE MUNGER",
+          "text": "CHARLIE MUNGER: Well, I'd go further. I'd say some of the worst business decisions I've ever seen are those that are done with a lot of formal projections and discounts back.",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Charlie Munger",
+          "id": "cnbc-meeting-2009-morning-ch09-p022",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 22,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "Shell Oil Company did that when they bought the Belridge Oil Company. And they had all these engineers make all these elaborate figures.",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Charlie Munger",
+          "id": "cnbc-meeting-2009-morning-ch09-p023",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 23,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "And the trouble is you get to believe the figures. And it seems that the higher mathematics, with more false precision, should help you. But it doesn't.",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Charlie Munger",
+          "id": "cnbc-meeting-2009-morning-ch09-p024",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 24,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "The effects, averaged out, are negative when you try and formalize it to the degree you're talking about. They do that in business schools because, well, they got to do something. (Laughter and applause)",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2009-morning-ch09-p025",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 25,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: There's a lot of truth to that. I mean, if you stand up in front of a class and you say, \"A bird in the hand is worth two in the bush,\" you know, you're not going to get tenure. (Laughter)",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2009-morning-ch09-p026",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 26,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "It's very important if you're in the priesthood to look, at least, like you know a whole more lot more than the people you're preaching to.",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2009-morning-ch09-p027",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 27,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "And if you come down and just — if you're a priest, and you just hand down the 10 Commandments and you say, \"This is it,\" and we'll all go home, you know, it just isn't the way to progress in the world.",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2009-morning-ch09-p028",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 28,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "So, the false precision that goes into saying that this is a two standard deviation event or this is a three  standard deviation event, and therefore we can afford to take this much risk and all that, it's totally crazy.",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2009-morning-ch09-p029",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 29,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "I mean, you saw it with Long-Term Capital Management in 1998. You've seen it time and time and time again.",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2009-morning-ch09-p030",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 30,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "And it only happens to people with high IQs. You know, those of you who are — have 120 IQs are all safe. (Laughter)",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2009-morning-ch09-p031",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 31,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "But if you have a very high IQ, and you've learned all this stuff, you know, you feel you have to use it. And the markets are not that way.",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2009-morning-ch09-p032",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 32,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "The markets of mid-September last year, when people who ran huge institutions were wondering how they were going to get funding the next week, you know, that doesn't appear on a — you can't calculate the standard deviation with — that that arises at.",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2009-morning-ch09-p033",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 33,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "It's going to arise much more often than people think, in markets that are made by people that get scared and get greedy. And they don't observe the laws of flipping coins, it's — in terms of the distribution of results.",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2009-morning-ch09-p034",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 34,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "And it's a terrible mistake to think that mathematics will take you a long place in investing. You have to understand certain aspects of mathematics. But you don't have to understand higher mathematics.",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-2009-morning-ch09-p035",
+          "locator": {
+            "chapter_number": 9,
+            "paragraph_index": 35,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "And higher mathematics may actually be dangerous and it will lead you down pathways that are better left untrod.",
+          "unit_id": "cnbc-meeting-2009-morning-ch09"
+        }
+      ],
+      "publication_date": null,
+      "report_year": null,
+      "signature_date": null,
+      "source_id": "cnbc-meeting-2009-morning",
+      "source_raw_sha256": "6455799838e9edc4eb17168135ae5731eb19cef8e5ff3ac4db9902fb42b8d73f",
+      "source_url": "https://buffett.cnbc.com/video/2009/05/02/morning-session---2009--berkshire-hathaway-annual-meeting.html",
+      "title": "9. Higher mathematics can be dangerous for investing",
+      "verification_scope": "Source extraction; complete semantic and audio review not established."
+    },
+    {
+      "boundary": "Whole publisher Q&A chapter, including questions and all labelled and unlabelled paragraphs. Other chapters may contain delayed follow-ups; they are not silently assumed included.",
+      "complete_within_boundary": true,
+      "context_id": "chapter:cnbc-meeting-1997-morning-ch14",
+      "date": "1997-05-05",
+      "date_basis": {
+        "catalog_date": "1997-05-05",
+        "catalog_year": 1997,
+        "date_note": null,
+        "source_date_basis": {
+          "anchor": "(May 5, 1997)",
+          "kind": "publisher_event_landing_description",
+          "source_raw_sha256": "ae7ba97697ce548f88d54daef8533124d5ce0933e7d15c29977751efe9f47b65",
+          "source_url": "https://buffett.cnbc.com/1997-berkshire-hathaway-annual-meeting/"
+        }
+      },
+      "date_kind": "event_date",
+      "event_date": "1997-05-05",
+      "kind": "complete_publisher_chapter",
+      "paragraphs": [
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1997-morning-ch14-p001",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 1,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: Zone 8, please.",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-1997-morning-ch14-p002",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 2,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Audience member",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "AUDIENCE MEMBER",
+          "text": "AUDIENCE MEMBER: Gentlemen, my name is Richard Sercer from Tucson, Arizona.",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1997-morning-ch14-p003",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 3,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: Let's give him a hand. This is the gentleman that led to the FlightSafety purchase. (Applause)",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Audience member",
+          "id": "cnbc-meeting-1997-morning-ch14-p004",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 4,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Audience member",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "AUDIENCE MEMBER",
+          "text": "AUDIENCE MEMBER: My question relates to owner earnings. What guidance can you give us as to the calculation of item (c), which is maintenance capital spending and working capital requirements?",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1997-morning-ch14-p005",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 5,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: Item (c)? Richard, I was going to ask you a question. How about another company? (Laughter)",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1997-morning-ch14-p006",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 6,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "Richard and his wife Alma have attended, what, maybe eight or so meetings, and what he did is covered in the annual report. But if it had not been for Richard we would not have merged with FlightSafety. And for that we owe him a lot of thanks.",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1997-morning-ch14-p007",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 7,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "Now, the item (c), I don't remember item (c).",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Charlie Munger",
+          "id": "cnbc-meeting-1997-morning-ch14-p008",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 8,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Charlie Munger",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "CHARLIE MUNGER",
+          "text": "CHARLIE MUNGER: He's talking about maintenance expenditures and working capital —",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1997-morning-ch14-p009",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 9,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: Yeah, I know.",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Charlie Munger",
+          "id": "cnbc-meeting-1997-morning-ch14-p010",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 10,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Charlie Munger",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "CHARLIE MUNGER",
+          "text": "CHARLIE MUNGER: — and so forth. The compulsory reinvestment.",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1997-morning-ch14-p011",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 11,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: Oh, oh, back on the — goes back some years on that description. Yeah.",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1997-morning-ch14-p012",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 12,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "In the case of the businesses that we're in, both wholly owned and major investee companies, we regard the reported earnings — with the exception of the — some major purchase accounting adjustment, which will usually be an amortization of intangibles item — we regard the reported earnings — actually the reported earnings plus — plus or minus, but usually plus — purchase accounting adjustments, to be a pretty good representation of the real earnings of the business.",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1997-morning-ch14-p013",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 13,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "Now you can make the argument that when Coca-Cola's spending a ton of money each year in marketing and advertising that they're expensing, that really a portion of that's creating an asset just as if they were building a factory, because it is creating more value for the company in the future, in addition to doing something for them in the present. And I wouldn't argue with that.",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1997-morning-ch14-p014",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 14,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "But of course, that was true in the past, too. And if you'd capitalized those expenditures in those earlier years, you'd be amortizing the cost of them at the present time.",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1997-morning-ch14-p015",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 15,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "I think with a relatively low inflation situation, with the kind of businesses we own, I think that reported earnings plus amortization of any — well, it's really amortization of intangibles. Other purchase accounting adjustments usually aren't that important. I would say that they give a good representation to us of owner earnings.",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1997-morning-ch14-p016",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 16,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "Can you think of any exceptions in our businesses particularly, Charlie?",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Charlie Munger",
+          "id": "cnbc-meeting-1997-morning-ch14-p017",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 17,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Charlie Munger",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "CHARLIE MUNGER",
+          "text": "CHARLIE MUNGER: No. We have — after some unpleasant early experience, we have tried to avoid places where there was a lot of compulsory reinvestment just in order to stand still.",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Charlie Munger",
+          "id": "cnbc-meeting-1997-morning-ch14-p018",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 18,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "But there are businesses out there that are still like that. It's just that we don't have any.",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1997-morning-ch14-p019",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 19,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: Yeah. I would say that in the case of GEICO, for example, the earnings — the gain in intrinsic value — will be substantially greater than represented by the annual earnings.",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1997-morning-ch14-p020",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 20,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "Whether you want to call that extra amount owner earnings or not is another question. But as we build float from that business, as long as it's represented by the same kind of policyholders that we've had in the past, there is an added element to the gain in intrinsic value that goes well beyond the reported earnings for the year.",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1997-morning-ch14-p021",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 21,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "But whether you want to really think of that as earnings, or whether you just want to think of that as an increment to intrinsic value, you know, I sort of leave to you.",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1997-morning-ch14-p022",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 22,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "But I would say that there's no question that in our insurance business, where our float was $20 million or so when we went into it in 1967, and where it is now, that there have been earnings, in effect, through the buildup of the float that have been above and beyond the reported earnings that we've given to you.",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1997-morning-ch14-p023",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 23,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "I think our look-through earnings are — they're very rough. And we don't try to — we don't believe in carrying things out to four decimal places where, you know, we really don't know what the first digit is very well.",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1997-morning-ch14-p024",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 24,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "So, I don't want — I never want you to think of them as too precise, but I think they give a good rough indication of the actual earnings that are taking place, attributable to our situation every year.",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1997-morning-ch14-p025",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 25,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "And I think the pace at which they move gives you a good idea as to the progress, or the lack of progress, that we've made. The only big adjustment I would make in those is in the super-cat insurance business, we're going to have a really bad year occasionally. And you probably should take something off all of the good years, and you probably should not regard — when the bad year comes — you should not regard that as something to be projected into the future.",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1997-morning-ch14-p026",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 26,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": null,
+          "speaker_basis": "preceding_label_in_same_chapter_pending_review",
+          "text": "Charlie?",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Charlie Munger",
+          "id": "cnbc-meeting-1997-morning-ch14-p027",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 27,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Charlie Munger",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "CHARLIE MUNGER",
+          "text": "CHARLIE MUNGER: No more.",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        },
+        {
+          "audio_checked": false,
+          "candidate_speaker": "Warren Buffett",
+          "id": "cnbc-meeting-1997-morning-ch14-p028",
+          "locator": {
+            "chapter_number": 14,
+            "paragraph_index": 28,
+            "selector": "div.Chapter-chapter p[data-speaker]"
+          },
+          "speaker": "Warren Buffett",
+          "speaker_basis": "explicit_text_label",
+          "speaker_label": "WARREN BUFFETT",
+          "text": "WARREN BUFFETT: No more.",
+          "unit_id": "cnbc-meeting-1997-morning-ch14"
+        }
+      ],
+      "publication_date": null,
+      "report_year": null,
+      "signature_date": null,
+      "source_id": "cnbc-meeting-1997-morning",
+      "source_raw_sha256": "fb6620067dc169a7499bbee33b2345f5c9aa7e55ec0f41f91c6493d4d90066c7",
+      "source_url": "https://buffett.cnbc.com/video/1997/05/05/morning-session---1997-berkshire-hathaway-annual-meeting.html",
+      "title": "14. Compulsory reinvestment and \"owner earnings\"",
+      "verification_scope": "Source extraction; complete semantic and audio review not established."
+    }
+  ],
+  "scope": "Exact cited context IDs and original paragraphs from repository archive. Not all selected unused contexts."
+}

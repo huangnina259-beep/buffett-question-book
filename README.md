@@ -1,10 +1,14 @@
 # Buffett Question Book — review handoff
 
-**Status: the current website is a private prototype with unreliable free-form answering. This repository preserves the failure for independent engineering review; it is not a completed fix.**
+**Status: a new isolated free-form runtime candidate is implemented; the hosted owner-private website remains version 6. This is not a completed reliability or deployment claim.**
 
 Start with [the engineering handoff](HANDOFF.md) and [the review request](docs/REVIEW-REQUEST.md). Application source comes from Site commit `58bca6e0857e898c453261e01956be51e2a17c5f` (live version 5 when exported, 2026-11-05). The original seven-commit application history is retained.
 
-## The failure to reproduce
+The [18 November assessment](diagnostics/model-quality-2026-11-18.json) records five real local requests: two generated answers (129.736s and143.130s), three failures, and remaining material source-fidelity defects in both completed answers. The runtime changes and verification limits are described at the top of [HANDOFF.md](HANDOFF.md). The full offline runner still fails four pre-existing raw-retrieval cases; the baseline/current comparison is preserved.
+
+The [14 November local candidate assessment](diagnostics/model-quality-2026-11-14.json) records a reproduced phrase-ranking fix, four actual model-planned questions and remaining source-fidelity failures using the available domestic MarsAPI models. Candidate code also handles strictly redundant paragraph citation markers. These changes have not been deployed or accepted as a complete answering pipeline. The dated export description below remains historical; use the candidate assessment for the latest local test scope.
+
+## Historical hosted failure to reproduce (version5 export)
 
 `how to be a great investor` returns no source contexts in the hosted application's router. The included local archive retriever finds relevant originals for the same question. The website currently uses fixed phrases over **19 selected contexts**; it does not search the full archive. Its seven prepared answers use a separate exact-match path and therefore do not prove that free-form answering works.
 

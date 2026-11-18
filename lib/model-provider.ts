@@ -109,7 +109,7 @@ function endpointFor(config: ProviderConfig) {
 function requestBody(request: ChatCompletionRequest) {
   if (typeof request.model !== "string" || !request.model.trim() || request.model.length > 160 || /[\r\n]/.test(request.model) ||
       !Number.isSafeInteger(request.maxTokens) || request.maxTokens < 1 || request.maxTokens > 8192 ||
-      !Number.isSafeInteger(request.timeoutMs) || request.timeoutMs < 1 || request.timeoutMs > 90_000 ||
+      !Number.isSafeInteger(request.timeoutMs) || request.timeoutMs < 1 || request.timeoutMs > 120_000 ||
       (request.enableThinking !== undefined && typeof request.enableThinking !== "boolean") ||
       (request.reasoningEffort !== undefined && !["low", "medium", "xhigh"].includes(request.reasoningEffort)) ||
       !Array.isArray(request.messages) || request.messages.length < 1 || request.messages.length > 24 ||

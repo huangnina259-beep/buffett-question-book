@@ -1,0 +1,300 @@
+{
+  "date": "2026-11-18",
+  "status": "not_ready_for_release",
+  "hosted": {
+    "projectId": "appgprj_6ae999e1889c8191a829a777bf687520",
+    "version": 6,
+    "environmentRevision": 5,
+    "audience": "owner-private",
+    "model": "Qwen3.8-Flash-Next-W8A8",
+    "absoluteCallLimit": 9,
+    "freshHostedUsageRead": false,
+    "changedThisRun": false,
+    "publicationBlock": "Official Sites source helper credential stdin was rejected by automatic approval policy; no alternate credential channel attempted."
+  },
+  "runtimeChanges": [
+    "Independent planner/writer/source-editor model profiles, bounded timeout/output limits and separate durable reservations.",
+    "Opt-in raw draft \u2192 original-source edit \u2192 final exact citation/quotation parser; no automatic model retry.",
+    "Private bounded diagnostic drafts and per-stage usage; public responses exclude diagnostics.",
+    "Browser waits on the configured finite stage deadline.",
+    "Straight quoted exact terms followed by em/en dash are recognized; exact cited text remains mandatory.",
+    "A new explicit submission can retry a terminal failed question; same request ID remains pinned and duplicate processing/success keeps existing deduplication. Distinct retry submissions remain separately charged. No automatic retry or historical counter reset."
+  ],
+  "experimentScope": {
+    "isolatedSourceEditorCalls": 5,
+    "actualWorkerRequests": 5,
+    "actualWorkerProviderCalls": 13,
+    "questionsUnique": 3,
+    "actualGenerated": 2,
+    "actualWithheld": 3,
+    "acceptedGeneratedAnswers": 0,
+    "controlledModelComparison": false,
+    "warning": "Small convenience sample with repeated valuation question; not a production success-rate benchmark. First four Worker runs all used MiniMax writer. A changed .dev.vars only became active after explicit restart for run5."
+  },
+  "workerRuns": [
+    {
+      "run": 1,
+      "question": "How would I work out what a company is worth before deciding whether its shares are a bargain?",
+      "kind": "unavailable",
+      "failureCode": "timeout",
+      "profiles": {
+        "planner": "MiniMax-M3-W8A8",
+        "writer": "MiniMax-M3-W8A8",
+        "editor": "DeepSeek-V4-Flash"
+      },
+      "timings": {
+        "version": 1,
+        "scope": "original_preparation",
+        "planning": {
+          "status": "completed",
+          "durationMs": 13134
+        },
+        "retrieval": {
+          "status": "completed",
+          "durationMs": 212
+        },
+        "writer": {
+          "status": "failed",
+          "durationMs": 120105
+        },
+        "reviewer": {
+          "status": "not_started",
+          "durationMs": null
+        },
+        "totalMs": 133465,
+        "editor": {
+          "status": "not_started",
+          "durationMs": null
+        }
+      },
+      "usage": {
+        "inputTokens": null,
+        "outputTokens": null,
+        "allStagesReported": false
+      },
+      "providerCalls": 2,
+      "semanticStatus": "withheld"
+    },
+    {
+      "run": 2,
+      "question": "How can I tell whether I really understand a business, rather than just know its products?",
+      "kind": "unavailable",
+      "failureCode": "timeout",
+      "profiles": {
+        "planner": "MiniMax-M3-W8A8",
+        "writer": "MiniMax-M3-W8A8",
+        "editor": "DeepSeek-V4-Flash"
+      },
+      "timings": {
+        "version": 1,
+        "scope": "original_preparation",
+        "planning": {
+          "status": "completed",
+          "durationMs": 23529
+        },
+        "retrieval": {
+          "status": "completed",
+          "durationMs": 204
+        },
+        "writer": {
+          "status": "failed",
+          "durationMs": 120007
+        },
+        "reviewer": {
+          "status": "not_started",
+          "durationMs": null
+        },
+        "totalMs": 143756,
+        "editor": {
+          "status": "not_started",
+          "durationMs": null
+        }
+      },
+      "usage": {
+        "inputTokens": null,
+        "outputTokens": null,
+        "allStagesReported": false
+      },
+      "providerCalls": 2,
+      "semanticStatus": "withheld"
+    },
+    {
+      "run": 3,
+      "question": "How would I work out what a company is worth before deciding whether its shares are a bargain?",
+      "kind": "generated",
+      "failureCode": null,
+      "profiles": {
+        "planner": "MiniMax-M3-W8A8",
+        "writer": "MiniMax-M3-W8A8",
+        "editor": "DeepSeek-V4-Flash"
+      },
+      "timings": {
+        "version": 1,
+        "scope": "original_preparation",
+        "planning": {
+          "status": "completed",
+          "durationMs": 10540
+        },
+        "retrieval": {
+          "status": "completed",
+          "durationMs": 222
+        },
+        "writer": {
+          "status": "completed",
+          "durationMs": 97874
+        },
+        "reviewer": {
+          "status": "not_started",
+          "durationMs": null
+        },
+        "totalMs": 129736,
+        "editor": {
+          "status": "completed",
+          "durationMs": 21083
+        }
+      },
+      "usage": {
+        "inputTokens": 25140,
+        "outputTokens": 6390,
+        "allStagesReported": true
+      },
+      "providerCalls": 3,
+      "semanticStatus": "not_accepted_as_written"
+    },
+    {
+      "run": 4,
+      "question": "What makes reported profit different from cash an owner can actually take out of a business?",
+      "kind": "unavailable",
+      "failureCode": "editor_validation_quotation",
+      "profiles": {
+        "planner": "MiniMax-M3-W8A8",
+        "writer": "MiniMax-M3-W8A8",
+        "editor": "DeepSeek-V4-Flash"
+      },
+      "timings": {
+        "version": 1,
+        "scope": "original_preparation",
+        "planning": {
+          "status": "completed",
+          "durationMs": 11078
+        },
+        "retrieval": {
+          "status": "completed",
+          "durationMs": 187
+        },
+        "writer": {
+          "status": "completed",
+          "durationMs": 49091
+        },
+        "reviewer": {
+          "status": "not_started",
+          "durationMs": null
+        },
+        "totalMs": 81527,
+        "editor": {
+          "status": "completed",
+          "durationMs": 21148
+        }
+      },
+      "usage": {
+        "inputTokens": 31320,
+        "outputTokens": 3631,
+        "allStagesReported": true
+      },
+      "providerCalls": 3,
+      "semanticStatus": "withheld"
+    },
+    {
+      "run": 5,
+      "question": "How would I work out what a company is worth before deciding whether its shares are a bargain?",
+      "kind": "generated",
+      "failureCode": null,
+      "profiles": {
+        "planner": "MiniMax-M3-W8A8",
+        "writer": "DeepSeek-V4-Flash",
+        "editor": "DeepSeek-V4-Flash"
+      },
+      "timings": {
+        "version": 1,
+        "scope": "original_preparation",
+        "planning": {
+          "status": "completed",
+          "durationMs": 16700
+        },
+        "retrieval": {
+          "status": "completed",
+          "durationMs": 225
+        },
+        "writer": {
+          "status": "completed",
+          "durationMs": 47030
+        },
+        "reviewer": {
+          "status": "not_started",
+          "durationMs": null
+        },
+        "totalMs": 143130,
+        "editor": {
+          "status": "completed",
+          "durationMs": 79150
+        }
+      },
+      "usage": {
+        "inputTokens": 25263,
+        "outputTokens": 10472,
+        "allStagesReported": true
+      },
+      "providerCalls": 3,
+      "semanticStatus": "not_accepted_as_written"
+    }
+  ],
+  "findings": [
+    "Real source retrieval completed in about0.2 seconds in these tests; generation stages dominate latency.",
+    "Run1 and2 timed out in the writer after120 seconds.",
+    "Run3 completed at129736ms but still simplified owner earnings and inferred unresolved speaker attribution.",
+    "Run4 was mechanically rejected for a quote-dash boundary bug. Replaying unchanged output after the parser fix passes quotation checks but still reverses the working-capital adjustment and truncates noncash addbacks. It remains a known semantic failure.",
+    "Run5 completed at143130ms and its citation drawer displayed the original1986 paragraph. Independent source audit found total business value compared directly with a per-share price, omitting the necessary unit conversion.",
+    "AI source editing can improve prose and fix some claims; it missed material errors. It is not semantic certification."
+  ],
+  "verification": {
+    "typeScript": true,
+    "backendMockScenarios": 54,
+    "transportMockChecks": 28,
+    "responseFormatChecks": 24,
+    "quoteBoundaryGroups": 7,
+    "sourceEditorCompositionCheck": true,
+    "actualHttpDuplicateReplayAndHistory": true,
+    "actualBrowserCitationDrawer": true,
+    "fullOfflineSuitePassed": false,
+    "offlineSuiteFailure": "Four of nine direct raw-query fixtures fail identically at baseline HEAD1e0d459 and current tree; no new regression demonstrated, but gate remains failing.",
+    "productionBuild": "passed_final_candidate",
+    "explicitFailureRetry": "Focused mocked route/state regression; no additional paid live request after the five recorded runs.",
+    "independentRetryReview": "No blocking replay/concurrency/budget defect found; different explicit retry IDs remain separately charged, and successful retries are not promoted into the base cache."
+  },
+  "accounting": {
+    "oldLocalLedgerAttempts": 11,
+    "finalLocalLedgerAttempts": 24,
+    "newWorkerCalls": 13,
+    "finalLocalReservationMicroCny": 7410384,
+    "billVerified": false,
+    "unknownUsagePreserved": true,
+    "oldLedgerUnchanged": true,
+    "isolatedEditorCallsSeparatelyAccounted": 5,
+    "allNewCallsThisRun": 18,
+    "noLiveBudgetMutation": true
+  },
+  "acceptanceStillRequired": [
+    "Resolve source-fidelity defects and test unseen paraphrases with independent checks against full originals.",
+    "Measure useful-answer yield and latency without interpreting cached or reviewed answers as generated successes.",
+    "Publish candidate through authorized Sites path, preserve private audience, and test actual hosted free-form request end to end."
+  ],
+  "fixtures": {
+    "diagnostics/fixtures/source-editor-2026-11-18/deepseek-active-browser-valuation-audit.json": "9cb8ad814bf4282b5d8a447a441990e059ee6c0835b80996ecb43d02227e3112",
+    "diagnostics/fixtures/source-editor-2026-11-18/deepseek-active-browser-valuation-evidence.json": "80ba3aac4dd52df6e6254640a1dd53271f939eb8de4465a4fe32e22e1dfe3fe6",
+    "diagnostics/fixtures/source-editor-2026-11-18/deepseek-http-valuation-audit.json": "4e75f4879fa838465885f9b82534df5e41d09ff8815cbb017da3ce2f6516fa0e",
+    "diagnostics/fixtures/source-editor-2026-11-18/deepseek-http-valuation-evidence.json": "902f1bbfe68faf97a9ee0d5f150b0b2d575108b3c866a6f0baf5453756468624",
+    "diagnostics/fixtures/source-editor-2026-11-18/owner-earnings-validation-after-dash-fix.json": "a44ef8cf9690b8e090384db87678303682cf5c67bd23be76542b5dc978656516",
+    "diagnostics/fixtures/source-editor-2026-11-18/profile-activation-correction.json": "21a7de39eaba4bb68dca7313daadf0dc3a8c9fe4899d192fd3ac8caf11608225",
+    "diagnostics/fixtures/source-editor-2026-11-18/retrieval-baseline-comparison.json": "7d715066e9627666d10a296e31822ddd3a6b4d187eb1d3730125ec3c8d2fa15e"
+  }
+}

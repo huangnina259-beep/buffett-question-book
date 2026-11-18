@@ -1,0 +1,438 @@
+{
+  "review_id": "deepseek-http-valuation-independent-audit-2026-11-18",
+  "question": "How would I work out what a company is worth before deciding whether its shares are a bargain?",
+  "scope": {
+    "answer_file": "deepseek-http-valuation.json",
+    "evidence_file": "deepseek-http-valuation-evidence.json",
+    "answer_export_identical_to_actual_http_result": true,
+    "evidence": "All five complete cited contexts in the export and the exact 21-reference map. The runtime says six contexts were selected; this audit does not claim to inspect an unused sixth context absent from the cited-context export.",
+    "network_calls": 0,
+    "model_calls": 0,
+    "answer_edits": false,
+    "boundary": "One newly phrased question answered by the actual local Worker route. AI source review, not human acceptance, hosted release acceptance or a general model-quality result."
+  },
+  "input_sha256": {
+    "deepseek-http-valuation.json": "7cfe0c1da811f8453e7d90b3ae191b0e706208b493b2517fe09d2c742c00d6ae",
+    "deepseek-http-valuation-evidence.json": "902f1bbfe68faf97a9ee0d5f150b0b2d575108b3c866a6f0baf5453756468624"
+  },
+  "scores_1_to_5": {
+    "source_fidelity": 3,
+    "completeness_usefulness": 4,
+    "readability": 4
+  },
+  "verdict": "Substantially useful and mostly source-supported valuation explanation, requiring one localized accounting-term correction and resolution/avoidance of an unsupported named attribution before unchanged acceptance. The historical government-bond-rate approach is supported by these originals and is not rejected for differing from a general finance textbook.",
+  "accepted_as_written": false,
+  "material_or_acceptance_relevant_findings": [
+    {
+      "id": "HTTP-VAL-1",
+      "type": "accounting_quantity_narrowed",
+      "severity": "localized substantive correction",
+      "location": "sections[2] second paragraph, Scott Fetzer sentence",
+      "answer_excerpt": "the underlying capital expenditure requirement is closer to the historical-cost depreciation number",
+      "finding": "The cited conclusion compares maintenance requirement (c) with component (b) on a historical-cost basis, excluding intangible amortization and purchase-price adjustments. Component (b) is the broader add-back aggregate defined earlier as depreciation, depletion, amortization and certain other non-cash charges. Calling that quantity the depreciation number narrows the comparison and can make depreciation alone sound like the relevant maintenance-spending proxy. The subsequent conclusion about the historical segment earnings approximating owner earnings better than the GAAP figures is supported; that conclusion need not be removed.",
+      "sources": [
+        {
+          "key": "P05-002",
+          "source_id": "berkshire-letter-1986",
+          "original_ids": [
+            "berkshire-letter-1986:u0286"
+          ],
+          "date": "1987-02-27",
+          "date_kind": "signature_date"
+        },
+        {
+          "key": "P05-011",
+          "source_id": "berkshire-letter-1986",
+          "original_ids": [
+            "berkshire-letter-1986:u0295"
+          ],
+          "date": "1987-02-27",
+          "date_kind": "signature_date"
+        }
+      ],
+      "minimal_correction": "Call the comparison the historical-cost component (b), with the stated exclusions, or describe the full relevant add-back amount. Preserve its scope to the businesses discussed in the 1986 letter; do not generalize depreciation alone as maintenance spending."
+    },
+    {
+      "id": "HTTP-VAL-2",
+      "type": "unresolved_speaker_asserted",
+      "severity": "provenance acceptance blocker under explicit project rule",
+      "location": "sections[1] first paragraph",
+      "answer_excerpt": "Buffett says he thinks in terms of the long-term government rate as the discount rate, and may use a slightly higher rate in times of what seem like very low rates",
+      "finding": "P01-007/P01-008/P01-009/P01-015 all retain speaker:null and preceding_label_in_same_chapter_pending_review. The nearby labeled turn makes the attribution plausible, but is explicitly insufficient under the project rule. The signed 2000 letter supports use of a long-term U.S. bond yield in the framework, but does not establish the named attribution of every 1996 qualification in this paragraph. This is unresolved provenance, not evidence that someone other than Buffett spoke.",
+      "sources": [
+        {
+          "key": "P01-007",
+          "source_id": "cnbc-meeting-1996-morning",
+          "original_ids": [
+            "cnbc-meeting-1996-morning-ch39-p007"
+          ],
+          "date": "1996-05-06",
+          "date_kind": "event_date"
+        },
+        {
+          "key": "P01-008",
+          "source_id": "cnbc-meeting-1996-morning",
+          "original_ids": [
+            "cnbc-meeting-1996-morning-ch39-p008"
+          ],
+          "date": "1996-05-06",
+          "date_kind": "event_date"
+        },
+        {
+          "key": "P01-009",
+          "source_id": "cnbc-meeting-1996-morning",
+          "original_ids": [
+            "cnbc-meeting-1996-morning-ch39-p009"
+          ],
+          "date": "1996-05-06",
+          "date_kind": "event_date"
+        },
+        {
+          "key": "P01-015",
+          "source_id": "cnbc-meeting-1996-morning",
+          "original_ids": [
+            "cnbc-meeting-1996-morning-ch39-p015"
+          ],
+          "date": "1996-05-06",
+          "date_kind": "event_date"
+        }
+      ],
+      "minimal_correction": "Refer to the 1996 discussion without naming the unresolved speaker, or resolve the speaker in independently checked metadata. Preserve the supported discount-rate discussion."
+    }
+  ],
+  "exact_citation_and_condition_notes": [
+    {
+      "id": "HTTP-VAL-C1",
+      "severity": "citation precision",
+      "location": "sections[1] first paragraph, water-company/high-tech comparison",
+      "finding": "The exact water-company/high-tech comparison is in original paragraph 10, which is available in the complete context but omitted from the paragraph citation array. Cited paragraph 9 directly supports the general safe-versus-risky cash comparison, so this is an available-support precision issue rather than fabricated content.",
+      "source": {
+        "context_id": "chapter:cnbc-meeting-1996-morning-ch39",
+        "original_id": "cnbc-meeting-1996-morning-ch39-p010",
+        "status": "Present in complete exported context, absent from answer citations"
+      }
+    },
+    {
+      "id": "HTTP-VAL-C2",
+      "severity": "useful condition to retain; not a claim that the existing discount-rate account is false",
+      "location": "sections[1] first paragraph, treatment of uncertainty",
+      "finding": "The complete 1996 source says harder estimation may also justify a bigger discount when deciding what to pay, or abandoning the estimate entirely. The answer emphasizes willingness to estimate and later calls for a significant purchase-price discount. It does not explicitly prohibit a larger safety discount, so do not read it as doing so. Adding the source’s uncertainty-to-purchase-price connection would make the how-to explanation more complete.",
+      "source": {
+        "context_id": "chapter:cnbc-meeting-1996-morning-ch39",
+        "original_id": "cnbc-meeting-1996-morning-ch39-p011",
+        "status": "Present in complete exported context, absent from answer citations"
+      }
+    },
+    {
+      "id": "HTTP-VAL-C3",
+      "severity": "historical and methodological framing",
+      "finding": "The bond-rate approach and the possible higher rate in unusually low-rate conditions are supported by the 1996 context. The answer identifies the approach as source-based and includes competence and purchase-price-discount constraints. It gives no current numeric rate or current stock recommendation. Dating this paragraph and framing the lead as the approach described here would improve scope, but no invented present-day rate is alleged."
+    },
+    {
+      "id": "HTTP-VAL-C4",
+      "severity": "nonblocking conditional detail",
+      "location": "sections[0] owner-earnings paragraph",
+      "finding": "The formula retains certain other non-cash charges, maintenance of competitive position and unit volume, and working capital where needed. It omits the LIFO unchanged-volume example, but does not say every business must incur extra working capital. Because the general conditional adjustment is retained, omission of that example alone is not a material formula error.",
+      "sources": [
+        {
+          "key": "P05-002",
+          "source_id": "berkshire-letter-1986",
+          "original_ids": [
+            "berkshire-letter-1986:u0286"
+          ],
+          "date": "1987-02-27",
+          "date_kind": "signature_date"
+        },
+        {
+          "key": "P05-003",
+          "source_id": "berkshire-letter-1986",
+          "original_ids": [
+            "berkshire-letter-1986:u0287"
+          ],
+          "date": "1987-02-27",
+          "date_kind": "signature_date"
+        }
+      ]
+    }
+  ],
+  "supported_material_claims": [
+    {
+      "point": "The three-question cash-flow framework, maximum price logic, and need to understand the business are supported. These are actual source-provided questions, not an invented personal assessment test.",
+      "sources": [
+        {
+          "key": "P04-001",
+          "source_id": "berkshire-letter-2000",
+          "original_ids": [
+            "p12-3"
+          ],
+          "date": "2001-02-28",
+          "date_kind": "signature_date"
+        },
+        {
+          "key": "P04-002",
+          "source_id": "berkshire-letter-2000",
+          "original_ids": [
+            "p12-4"
+          ],
+          "date": "2001-02-28",
+          "date_kind": "signature_date"
+        },
+        {
+          "key": "P04-003",
+          "source_id": "berkshire-letter-2000",
+          "original_ids": [
+            "p12-5"
+          ],
+          "date": "2001-02-28",
+          "date_kind": "signature_date"
+        },
+        {
+          "key": "P04-005",
+          "source_id": "berkshire-letter-2000",
+          "original_ids": [
+            "p12-7"
+          ],
+          "date": "2001-02-28",
+          "date_kind": "signature_date"
+        },
+        {
+          "key": "P04-006",
+          "source_id": "berkshire-letter-2000",
+          "original_ids": [
+            "p12-8"
+          ],
+          "date": "2001-02-28",
+          "date_kind": "signature_date"
+        }
+      ]
+    },
+    {
+      "point": "Growth, earnings multiples and yields matter through cash flows; growth can destroy value when early cash required exceeds the discounted later cash. The answer preserves the actual comparison.",
+      "sources": [
+        {
+          "key": "P04-004",
+          "source_id": "berkshire-letter-2000",
+          "original_ids": [
+            "p12-6"
+          ],
+          "date": "2001-02-28",
+          "date_kind": "signature_date"
+        }
+      ]
+    },
+    {
+      "point": "Owner earnings require subtracting maintenance expenditure and necessary working capital after the specified add-backs; the amount involves judgment. GAAP figures are not by themselves the relevant valuation number.",
+      "sources": [
+        {
+          "key": "P05-002",
+          "source_id": "berkshire-letter-1986",
+          "original_ids": [
+            "berkshire-letter-1986:u0286"
+          ],
+          "date": "1987-02-27",
+          "date_kind": "signature_date"
+        },
+        {
+          "key": "P05-003",
+          "source_id": "berkshire-letter-1986",
+          "original_ids": [
+            "berkshire-letter-1986:u0287"
+          ],
+          "date": "1987-02-27",
+          "date_kind": "signature_date"
+        }
+      ]
+    },
+    {
+      "point": "Using the long-term government rate, considering a higher rate in an unusually low-rate setting, avoiding arbitrary risk-rate adjustments for businesses one cannot assess, and restricting attention to sufficiently understandable businesses accurately reflect the supplied historical discussion.",
+      "sources": [
+        {
+          "key": "P01-007",
+          "source_id": "cnbc-meeting-1996-morning",
+          "original_ids": [
+            "cnbc-meeting-1996-morning-ch39-p007"
+          ],
+          "date": "1996-05-06",
+          "date_kind": "event_date"
+        },
+        {
+          "key": "P01-008",
+          "source_id": "cnbc-meeting-1996-morning",
+          "original_ids": [
+            "cnbc-meeting-1996-morning-ch39-p008"
+          ],
+          "date": "1996-05-06",
+          "date_kind": "event_date"
+        },
+        {
+          "key": "P01-009",
+          "source_id": "cnbc-meeting-1996-morning",
+          "original_ids": [
+            "cnbc-meeting-1996-morning-ch39-p009"
+          ],
+          "date": "1996-05-06",
+          "date_kind": "event_date"
+        },
+        {
+          "key": "P01-012",
+          "source_id": "cnbc-meeting-1996-morning",
+          "original_ids": [
+            "cnbc-meeting-1996-morning-ch39-p012"
+          ],
+          "date": "1996-05-06",
+          "date_kind": "event_date"
+        },
+        {
+          "key": "P01-013",
+          "source_id": "cnbc-meeting-1996-morning",
+          "original_ids": [
+            "cnbc-meeting-1996-morning-ch39-p013"
+          ],
+          "date": "1996-05-06",
+          "date_kind": "event_date"
+        },
+        {
+          "key": "P01-015",
+          "source_id": "cnbc-meeting-1996-morning",
+          "original_ids": [
+            "cnbc-meeting-1996-morning-ch39-p015"
+          ],
+          "date": "1996-05-06",
+          "date_kind": "event_date"
+        },
+        {
+          "key": "P01-016",
+          "source_id": "cnbc-meeting-1996-morning",
+          "original_ids": [
+            "cnbc-meeting-1996-morning-ch39-p016"
+          ],
+          "date": "1996-05-06",
+          "date_kind": "event_date"
+        }
+      ]
+    },
+    {
+      "point": "Working with ranges, conservative estimates, obvious value and a significant price discount is supported. The warning about calculations to tenths of a percent is source-based, not an invented numerical threshold.",
+      "sources": [
+        {
+          "key": "P04-005",
+          "source_id": "berkshire-letter-2000",
+          "original_ids": [
+            "p12-7"
+          ],
+          "date": "2001-02-28",
+          "date_kind": "signature_date"
+        },
+        {
+          "key": "P04-006",
+          "source_id": "berkshire-letter-2000",
+          "original_ids": [
+            "p12-8"
+          ],
+          "date": "2001-02-28",
+          "date_kind": "signature_date"
+        },
+        {
+          "key": "P03-016",
+          "source_id": "cnbc-meeting-2009-morning",
+          "original_ids": [
+            "cnbc-meeting-2009-morning-ch09-p016"
+          ],
+          "date": "2009-05-02",
+          "date_kind": "event_date"
+        },
+        {
+          "key": "P03-017",
+          "source_id": "cnbc-meeting-2009-morning",
+          "original_ids": [
+            "cnbc-meeting-2009-morning-ch09-p017"
+          ],
+          "date": "2009-05-02",
+          "date_kind": "event_date"
+        },
+        {
+          "key": "P03-018",
+          "source_id": "cnbc-meeting-2009-morning",
+          "original_ids": [
+            "cnbc-meeting-2009-morning-ch09-p018"
+          ],
+          "date": "2009-05-02",
+          "date_kind": "event_date"
+        },
+        {
+          "key": "P01-016",
+          "source_id": "cnbc-meeting-1996-morning",
+          "original_ids": [
+            "cnbc-meeting-1996-morning-ch39-p016"
+          ],
+          "date": "1996-05-06",
+          "date_kind": "event_date"
+        }
+      ]
+    },
+    {
+      "point": "The historical GEICO example preserves the same-kind-of-policyholders condition and describes added intrinsic value rather than automatically equating float growth with owner earnings. That is a useful distinction supported by the original.",
+      "sources": [
+        {
+          "key": "P02-019",
+          "source_id": "cnbc-meeting-1997-morning",
+          "original_ids": [
+            "cnbc-meeting-1997-morning-ch14-p019"
+          ],
+          "date": "1997-05-05",
+          "date_kind": "event_date"
+        },
+        {
+          "key": "P02-020",
+          "source_id": "cnbc-meeting-1997-morning",
+          "original_ids": [
+            "cnbc-meeting-1997-morning-ch14-p020"
+          ],
+          "date": "1997-05-05",
+          "date_kind": "event_date"
+        }
+      ]
+    },
+    {
+      "point": "The 1986 explanation that the historical segment earnings better approximate owner earnings than the GAAP figures is supported, subject to correcting the narrowed component-(b) label noted above.",
+      "sources": [
+        {
+          "key": "P05-011",
+          "source_id": "berkshire-letter-1986",
+          "original_ids": [
+            "berkshire-letter-1986:u0295"
+          ],
+          "date": "1987-02-27",
+          "date_kind": "signature_date"
+        }
+      ]
+    }
+  ],
+  "date_and_attribution_checks": {
+    "letter_years": "1986 and 2000 correctly identify report years; their 1987-02-27 and 2001-02-28 signature dates do not make those labels wrong.",
+    "historical_examples": "No fabricated date or present numeric quotation. The GEICO example would be clearer if explicitly dated to 1997, but its retained policyholder condition and source-based framing keep it from claiming current verified company facts.",
+    "speakers": "The definite unresolved naming issue is recorded above. The 2009 passage is called the discussion rather than assigned to a person, which avoids the same problem.",
+    "embedded_attribution": "The Keynes observation is presented as quoted in the 1986 letter, supported by P05-003; this audit does not independently authenticate Keynes authorship beyond that cited source."
+  },
+  "citation_checks": {
+    "all_inline_keys_resolve": true,
+    "inline_keys_equal_reference_keys": true,
+    "used_reference_count": 21,
+    "all_21_reference_excerpts_match_exported_original_paragraphs": true,
+    "limit": "Exact text/key matching is not proof that the inferences or speaker claims are supported."
+  },
+  "usefulness_readability": {
+    "prose_word_count": 611,
+    "assessment": "Provides a substantive how-to framework: identify distributable economic earnings, estimate amount/timing/certainty, use ranges, and compare price with value using a significant discount. It is more than quotation compilation and does not invent a valuation number. At about 611 words it is longer and more technical than needed; the final accounting and insurance examples dilute the main practical sequence somewhat. No unsourced numerical worked example is demanded.",
+    "nonblocking_gap": "It offers the conceptual process but not a company-specific calculation; the question supplies no company data, so that is a reasonable scope rather than a factual failure."
+  },
+  "observed_runtime": {
+    "local_worker_total_ms": 129736,
+    "planning_ms": 10540,
+    "retrieval_ms": 222,
+    "writer_ms": 97874,
+    "editor_ms": 21083,
+    "scope": "Recorded actual local Worker preparation time, including editor. This audit performs no new calls and does not turn the recorded timing into hosted or general latency evidence."
+  },
+  "bounded_conclusion": "This actual route run produced a useful answer whose main reasoning is supported by the retrieved originals. Correct the localized accounting quantity and unresolved named attribution, with the citation/qualification refinements above as proportionate improvements. A completed route and valid citations do not by themselves establish unchanged semantic acceptance."
+}

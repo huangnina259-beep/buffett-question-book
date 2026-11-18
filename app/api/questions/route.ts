@@ -49,7 +49,7 @@ function publicTimings(value: unknown): GenerationTimings {
     return { status: item.status as GenerationTimings["writer"]["status"], durationMs };
   };
   return { version: 1, scope: "original_preparation", ...(timing.planning === undefined ? {} : { planning: stage(timing.planning) }), retrieval: stage(timing.retrieval),
-    writer: stage(timing.writer), reviewer: stage(timing.reviewer), totalMs: duration(timing.totalMs) };
+    writer: stage(timing.writer), reviewer: stage(timing.reviewer), ...(timing.editor === undefined ? {} : { editor: stage(timing.editor) }), totalMs: duration(timing.totalMs) };
 }
 
 // Version 1 stored public results directly. Version 2 wraps them with a private
@@ -130,7 +130,7 @@ export async function GET(request: Request) {
         const envelope = object(JSON.parse(row.responseJson));
         const recovered = typeof envelope.generationJobId === "string" ? await storedGeneration(session.id, envelope.generationJobId) : null;
         const payload = recovered?.payload ?? (row.createdAt + GENERATION_LEASE_MS < Date.now()
-          ? { kind: "unavailable" as const, message: "This answer did not finish. Please rephrase your question to start a new attempt.", timings: unknownGenerationTimings() } : null);
+          ? { kind: "unavailable" as const, message: "This answer did not finish. You can submit the same question again to start a new attempt.", timings: unknownGenerationTimings() } : null);
         if (payload && payload.kind !== "processing") {
           result = { id: row.id, question: row.question, ...payload, elapsedMs: payload.timings?.totalMs ?? Math.max(0, (recovered?.finishedAt ?? Date.now()) - row.createdAt) };
           const [saved] = await db.update(answers).set({ kind: result.kind, responseJson: JSON.stringify({ ...envelope, result }), elapsedMs: result.elapsedMs })
@@ -233,7 +233,7 @@ export async function POST(request: Request) {
     }
     if (curated) return respond(initial);
     let generationJobId: string | undefined = pinnedGenerationJobId;
-    const generated = pinnedGenerationJobId ? await pollGeneration(session.id, pinnedGenerationJobId, pendingCreatedAt) : await resolveGeneration({ sessionId: session.id, question, previousQuestion, previousAnswerText, previousIdentity, signal: request.signal,
+    const generated = pinnedGenerationJobId ? await pollGeneration(session.id, pinnedGenerationJobId, pendingCreatedAt) : await resolveGeneration({ sessionId: session.id, question, attemptId: id, previousQuestion, previousAnswerText, previousIdentity, signal: request.signal,
       onJob: async (jobId) => {
         generationJobId = jobId;
         const [linked] = await db.update(answers).set({ responseJson: JSON.stringify({ storageVersion: 2, requestFingerprint: fingerprint, generationJobId, result: initial }) })

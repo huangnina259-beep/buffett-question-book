@@ -10,7 +10,7 @@ const app = resolve(process.env.BUFFETT_APP_ROOT || resolve(here, '..'));
 const require = createRequire(resolve(app, 'package.json'));
 const { build } = require('esbuild');
 const migrations = await Promise.all(['0000_clear_iron_lad.sql', '0001_wandering_cloak.sql', '0002_private_generation_diagnostics.sql'].map(name => readFile(resolve(app, 'drizzle', name), 'utf8')));
-let database, rejectFinalUpdate = false, mode = 'valid', fetchCount = 0, writerFetchCount = 0, reviewerFetchCount = 0, plannerFetchCount = 0, requests = [], release, entered;
+let database, rejectFinalUpdate = false, mode = 'valid', fetchCount = 0, writerFetchCount = 0, reviewerFetchCount = 0, plannerFetchCount = 0, editorFetchCount = 0, requests = [], release, entered;
 class Statement {
   constructor(sql, params = []) { this.sql = sql; this.params = params; }
   bind(...params) { return new Statement(this.sql, params); }
@@ -28,8 +28,8 @@ function reset(overrides = {}) {
   database?.close(); database = new DatabaseSync(':memory:'); database.exec('PRAGMA foreign_keys=ON');
   migrations.forEach(sql => database.exec(sql));
   for (const key of Object.keys(values)) if (key !== 'DB') delete values[key];
-  Object.assign(values, { GENERATION_ENABLED:'true', MODEL_PROVIDER_NAME:'Offline test', MODEL_BASE_URL:'https://openapi.wtsht.cn/v1', MODEL_PROTOCOL:'chat-completions', MODEL_API_KEY:'offline-mock-token-no-secret', MODEL_NAME:'MiniMax-M3-W8A8', MODEL_DAILY_REQUEST_LIMIT:'20', ...overrides });
-  mode='valid'; fetchCount=0; writerFetchCount=0; reviewerFetchCount=0; plannerFetchCount=0; requests=[]; rejectFinalUpdate=false;
+  Object.assign(values, { GENERATION_ENABLED:'true', MODEL_PROVIDER_NAME:'Offline test', MODEL_BASE_URL:'https://openapi.wtsht.cn/v1', MODEL_PROTOCOL:'chat-completions', MODEL_API_KEY:'offline-mock-token-no-secret', MODEL_NAME:'MiniMax-M3-W8A8', MODEL_DAILY_REQUEST_LIMIT:'20', MODEL_PLANNER_MAX_TOKENS:'512', MODEL_PLANNER_JSON_OBJECT:'true', MODEL_PLANNER_ENABLE_THINKING:'false', MODEL_REVIEWER_JSON_OBJECT:'true', MODEL_REVIEWER_ENABLE_THINKING:'false', ...overrides });
+  mode='valid'; fetchCount=0; writerFetchCount=0; reviewerFetchCount=0; plannerFetchCount=0; editorFetchCount=0; requests=[]; rejectFinalUpdate=false;
 }
 const originalFetch = globalThis.fetch;
 globalThis.fetch = async (url, options) => {
@@ -38,14 +38,24 @@ globalThis.fetch = async (url, options) => {
   assert.equal(options.headers.Authorization, 'Bearer offline-mock-token-no-secret');
   fetchCount++;
   if(mode==='timed')await new Promise(resolve=>setTimeout(resolve,12));
-  const request = JSON.parse(options.body); const data = JSON.parse(request.messages[1].content); const isReview=Object.hasOwn(data,'draft'),isPlan=request.max_tokens===512; requests.push({ request, data, isReview, isPlan });
+  const request = JSON.parse(options.body); const data = JSON.parse(request.messages[1].content); const isReview=Object.hasOwn(data,'draft'),isEditor=Object.hasOwn(data,'draft_not_evidence'),isPlan=!data.sources&&!isReview&&!isEditor; requests.push({ request, data, isReview, isPlan, isEditor });
   if(isPlan){
-    plannerFetchCount++;assert.equal(request.chat_template_kwargs.enable_thinking,false);assert.equal(request.reasoning_effort,undefined);assert.equal(request.response_format.type,'json_object');assert.ok(Buffer.byteLength(options.body)<=12000);
+    plannerFetchCount++;assert.equal(request.reasoning_effort,undefined);assert.ok(Buffer.byteLength(options.body)<=12000);
     if(mode==='plan-network')throw new Error('PRIVATE_PLANNER_ERROR');
     if(mode==='plan-hold'){entered?.();await new Promise(resolve=>{release=resolve;});}
     const outOfScope=mode==='plan-outside'||/rain tomorrow/i.test(data.question);
     const answer=mode==='plan-invalid'?{inScope:true,queries:['invented instruction'],usePreviousQuestion:false,answer:'PRIVATE_PLANNER_ANSWER'}:{inScope:!outOfScope,queries:outOfScope?[]:[data.previousQuestion&&/^Explain|^give|^why/i.test(data.question)?data.previousQuestion:data.question],usePreviousQuestion:Boolean(data.previousQuestion&&/^Explain|^give|^why/i.test(data.question))};
     return Response.json({model:request.model,choices:[{finish_reason:mode==='plan-truncated'?'length':'stop',message:{role:'assistant',content:JSON.stringify(answer)}}],...(mode==='plan-unknown'?{}:{usage:{prompt_tokens:100,completion_tokens:10,total_tokens:110}})});
+  }
+  if(isEditor){
+    editorFetchCount++;
+    assert.equal(request.response_format,undefined);assert.equal(request.chat_template_kwargs,undefined);assert.equal(request.reasoning_effort,undefined);
+    if(mode==='editor-network')throw new Error('PRIVATE_EDITOR_NETWORK');
+    if(mode==='editor-hold'){entered?.();await new Promise(resolve=>{release=resolve;});}
+    const key=data.sources[0].paragraphs[0].cite_key;
+    const paragraph={text:mode==='editor-fabricated-quote'?'The source says "PRIVATE_INVENTED_QUOTATION_XYZ".':'The edited test double is a state-machine fixture, not a source-quality assessment.',citations:[mode==='editor-invalid'?'P99-999':key]};
+    const answer={title:'Edited test answer',lead:paragraph,sections:[]};
+    return Response.json({model:request.model,choices:[{finish_reason:mode==='editor-truncated'?'length':'stop',message:{role:'assistant',content:JSON.stringify(answer)}}],...(mode==='editor-unknown'?{}:{usage:{prompt_tokens:600,completion_tokens:50,total_tokens:650}})});
   }
   if(isReview){
     reviewerFetchCount++;
@@ -64,6 +74,8 @@ globalThis.fetch = async (url, options) => {
   if (mode === 'hold') { entered?.(); await new Promise(resolve => { release=resolve; }); }
   const key = data.sources[0].paragraphs[0].cite_key;
   const paragraph = { text:'This is a mechanical test double; its prose is not a semantic quality assessment.', citations:[mode === 'bad-reference' ? 'P99-999' : key] };
+  if(mode==='editor-large-draft')return Response.json({choices:[{finish_reason:'stop',message:{role:'assistant',content:'x'.repeat(60001)}}],usage:{prompt_tokens:1000,completion_tokens:120,total_tokens:1120}});
+  if(mode==='editor-raw')return Response.json({choices:[{finish_reason:'stop',message:{role:'assistant',content:'PRIVATE_UNPARSED_DRAFT: malformed JSON and unsupported headings'}}],usage:{prompt_tokens:1000,completion_tokens:120,total_tokens:1120}});
   const answer = mode === 'refusal' ? { unavailable:true, reason:'Buy unsupported shares immediately because they will double.' } : { title:'Mechanical test answer', lead:paragraph, sections:mode==='lead-only'?[]:[{heading:'Source relationship',paragraphs:[paragraph]}] };
   return Response.json({ model:'MiniMax-M3-W8A8', choices:[{ finish_reason:'stop', message:{role:'assistant',content:JSON.stringify(answer),tool_calls:[]} }], ...(mode==='writer-unknown'?{}:{usage:{prompt_tokens:1000,completion_tokens:120,total_tokens:1120}}) });
 };
@@ -137,7 +149,7 @@ try {
     const user=await session();mode='network';const body=input();const out=await submit(user,body);assert.equal(out.data.kind,'unavailable');assert.doesNotMatch(JSON.stringify(out.data),/PRIVATE_DETAIL/);
     assert.equal(out.data.timings.writer.status,'failed');assert.ok(out.data.timings.writer.durationMs>=0);assert.deepEqual(out.data.timings.reviewer,{status:'not_started',durationMs:null});
     const job=database.prepare('select * from generation_jobs').get();assert.equal(job.input_tokens,null);assert.equal(job.output_tokens,null);assert.equal(job.usage_reported,0);assert.equal(budget().attempts,2);
-    await submit(user,body);await submit(user,input());assert.equal(fetchCount,2);assert.equal(budget().attempts,2);
+    await submit(user,body);await submit(user,body);assert.equal(fetchCount,2);assert.equal(budget().attempts,2);
   });
   await check('a negative source check withholds all draft and reviewer prose and retains both reservations',async()=>{
     const user=await session(),body=input();mode='review-reject';const out=await submit(user,body);
@@ -163,7 +175,7 @@ try {
     const sessionId=database.prepare('select id from sessions where csrf_token=?').get(user.csrf).id;
     assert.doesNotMatch(JSON.stringify(await routes.generation.storedGeneration(sessionId,row.id)),/PRIVATE_UNSUPPORTED_REVIEW_REASON|private_parsed_generation_diagnostics/);
     assert.doesNotMatch(JSON.stringify(await routes.generation.pollGeneration(sessionId,row.id,Date.now())),/PRIVATE_UNSUPPORTED_REVIEW_REASON|private_parsed_generation_diagnostics/);
-    await submit(user,body);await submit(user,input());assert.equal(fetchCount,3);assert.equal(budget().attempts,3);
+    await submit(user,body);await submit(user,body);assert.equal(fetchCount,3);assert.equal(budget().attempts,3);
     assert.equal(database.prepare('select diagnostics_json from generation_jobs').get().diagnostics_json,row.diagnostics_json);
   });
   await check('malformed or truncated reviewer output is never approval',async()=>{
@@ -328,7 +340,7 @@ try {
       assert.equal(out.data.kind,'unavailable');assert.equal(out.data.answer,undefined);assert.doesNotMatch(JSON.stringify(out.data),/PRIVATE_PLANNER|invented instruction/);
       assert.deepEqual(out.data.timings.retrieval,{status:'not_started',durationMs:null});assert.deepEqual(out.data.timings.writer,{status:'not_started',durationMs:null});
       const row=database.prepare('select * from generation_jobs order by created_at desc').get();assert.equal(row.failure_code,testMode==='plan-invalid'?'planning_validation':'planning_truncated');assert.equal(row.input_tokens,100);
-      await submit(user,body);await submit(user,input());
+      await submit(user,body);await submit(user,body);
     }
     assert.equal(plannerFetchCount,2);assert.equal(fetchCount,2);assert.equal(budget().attempts,2);assert.equal(writerFetchCount,0);assert.equal(reviewerFetchCount,0);
   });
@@ -339,7 +351,7 @@ try {
     const diagnostic=JSON.parse(row.diagnostics_json);assert.equal(diagnostic.planner,null);assert.equal(diagnostic.selection,null);assert.equal(diagnostic.draft,null);assert.equal(diagnostic.groundingVerdict,null);
     assert.deepEqual(diagnostic.stageUsage.planning,{attempted:true,usage:{inputTokens:null,outputTokens:null,totalTokens:null,reported:false}});
     assert.deepEqual(diagnostic.stageUsage.writer,{attempted:false,usage:null});assert.deepEqual(diagnostic.stageUsage.reviewer,{attempted:false,usage:null});assert.doesNotMatch(row.diagnostics_json,/PRIVATE_PLANNER|offline-mock-token/);
-    await submit(user,body);await submit(user,input());assert.equal(fetchCount,1);assert.equal(budget().attempts,1);assert.equal(writerFetchCount,0);
+    await submit(user,body);await submit(user,body);assert.equal(fetchCount,1);assert.equal(budget().attempts,1);assert.equal(writerFetchCount,0);
   });
   await check('concurrent duplicate while planner is pending shares one paid planner',async()=>{
     const user=await session(),body=input();mode='plan-hold';let notice;const ready=new Promise(r=>notice=r);entered=notice;
@@ -353,8 +365,9 @@ try {
     const row=database.prepare('select * from generation_jobs').get();assert.equal(row.failure_code,'global_budget');assert.equal(row.input_tokens,100);assert.equal(row.output_tokens,10);
     await submit(user,body);assert.equal(fetchCount,1);assert.equal(plannerFetchCount,1);assert.equal(writerFetchCount,0);assert.equal(budget().attempts,1);
   });
-  await check('trial configuration cannot raise hard lifetime or cost ceilings',async()=>{
-    assert.throws(()=>routes.generation.liveConfigFrom({...values,MODEL_TOTAL_REQUEST_LIMIT:'21'}));assert.throws(()=>routes.generation.liveConfigFrom({...values,MODEL_TOTAL_BUDGET_CNY:'5.01'}));assert.throws(()=>routes.generation.liveConfigFrom({...values,MODEL_NAME:'unverified-model'}));
+  await check('explicit finite expanded allowance is accepted but unbounded configuration is rejected',async()=>{
+    assert.equal(routes.generation.liveConfigFrom({...values,MODEL_TOTAL_REQUEST_LIMIT:'100',MODEL_TOTAL_BUDGET_CNY:'100'}).attempts,100);
+    for(const override of [{MODEL_TOTAL_REQUEST_LIMIT:'10001'},{MODEL_TOTAL_BUDGET_CNY:'1000.01'},{MODEL_TOTAL_BUDGET_CNY:'Infinity'},{MODEL_DAILY_REQUEST_LIMIT:'1001'},{MODEL_NAME:'unverified-model'}])assert.throws(()=>routes.generation.liveConfigFrom({...values,...override}));
   });
   await check('diagnostic migration is additive and preserves historical responses and permanent budget',async()=>{
     const prior=new DatabaseSync(':memory:');try{
@@ -387,9 +400,97 @@ try {
     const cached=await submit(user,input());assert.equal(cached.data.generation.cached,true);assert.equal(fetchCount,3);assert.equal(budget().attempts,3);
     const row=database.prepare('select response_json,diagnostics_json from generation_jobs').get();assert.equal(row.diagnostics_json,null);assert.equal(row.response_json,snapshot);
   });
+  function enableEditor() {
+    Object.assign(values,{SOURCE_EDITOR_ENABLED:'true',MODEL_EDITOR_NAME:'DeepSeek-V4-Flash',MODEL_EDITOR_INPUT_CNY_PER_MILLION:'10',MODEL_EDITOR_OUTPUT_CNY_PER_MILLION:'20',MODEL_TOTAL_REQUEST_LIMIT:'100',MODEL_DAILY_REQUEST_LIMIT:'100',MODEL_TOTAL_BUDGET_CNY:'100'});
+    delete values.MODEL_PLANNER_JSON_OBJECT;delete values.MODEL_PLANNER_ENABLE_THINKING;delete values.MODEL_PLANNER_MAX_TOKENS;
+  }
+  await check('raw draft reaches editor before final validation with explicit stage models and exact reservations',async()=>{
+    enableEditor();mode='editor-raw';const user=await session(),body=input();
+    assert.equal(user.data.generationDeadlineMs,330000);
+    const result=await submit(user,body);assert.equal(result.data.kind,'generated');assert.equal(result.data.answer.title,'Edited test answer');assert.equal(fetchCount,3);assert.equal(editorFetchCount,1);assert.equal(reviewerFetchCount,0);
+    assert.match(result.data.generation.scope,/AI pass edited/);assert.equal(result.data.generation.humanReviewed,false);
+    for(const {request} of requests){assert.equal(request.response_format,undefined);assert.equal(request.chat_template_kwargs,undefined);assert.equal(request.reasoning_effort,undefined);}
+    assert.equal(requests[0].request.max_tokens,4096);assert.equal(requests[1].request.max_tokens,8192);assert.equal(requests[2].request.model,'DeepSeek-V4-Flash');
+    const expected=requests.reduce((total,{request,isEditor})=>total+routes.generation.reservedMicroCny(Buffer.byteLength(JSON.stringify(request)),request.max_tokens,isEditor?10:2,isEditor?20:4),0);
+    assert.equal(budget().reserved_micro_cny,expected);
+    const job=database.prepare('select * from generation_jobs').get(),diag=JSON.parse(job.diagnostics_json);
+    assert.equal(diag.schemaVersion,2);assert.match(diag.rawDraft,/PRIVATE_UNPARSED_DRAFT/);assert.equal(diag.editedAnswer.title,'Edited test answer');assert.equal(diag.draft,null);assert.equal(diag.groundingVerdict,null);
+    assert.equal(diag.stageUsage.editor.attempted,true);assert.equal(diag.profiles.editor.reservationBasis,'configured_conservative_cap');assert.equal(job.input_tokens,1700);assert.equal(job.output_tokens,180);
+    assert.equal(result.data.timings.editor.status,'completed');assert.equal(result.data.timings.reviewer.status,'not_started');
+    assert.deepEqual((await submit(user,body)).data,result.data);const loaded=await history(user);assert.deepEqual(loaded.data.results[0],result.data);assert.equal(fetchCount,3);
+    assert.doesNotMatch(JSON.stringify(loaded.data),/PRIVATE_UNPARSED_DRAFT|rawDraft|editedAnswer|stageUsage|profiles|diagnostics/);
+  });
+  await check('invalid edited citations and fabricated quotations withhold the final answer without retry',async()=>{
+    enableEditor();
+    for(const failure of ['editor-invalid','editor-fabricated-quote']){
+      mode=failure;const user=await session(),body=input(),out=await submit(user,body);assert.equal(out.data.kind,'unavailable');assert.equal(out.data.answer,undefined);assert.doesNotMatch(JSON.stringify(out.data),/PRIVATE_INVENTED|Edited test/);
+      const job=database.prepare('select * from generation_jobs order by created_at desc').get();assert.match(job.failure_code,/^editor_validation_/);assert.ok(JSON.parse(job.diagnostics_json).rawDraft);assert.ok(JSON.parse(job.diagnostics_json).rawEditedAnswer);await submit(user,body);
+    }assert.equal(fetchCount,6);assert.equal(budget().attempts,6);
+  });
+  await check('editor network and truncation failures retain attempts and unknown usage',async()=>{
+    enableEditor();
+    for(const failure of ['editor-network','editor-truncated']){
+      mode=failure;const user=await session(),body=input(),out=await submit(user,body);assert.equal(out.data.kind,'unavailable');assert.equal(out.data.timings.editor.status,'failed');await submit(user,body);
+      const job=database.prepare('select * from generation_jobs order by created_at desc').get();assert.match(job.failure_code,/^editor_(network|truncated)$/);assert.equal(JSON.parse(job.diagnostics_json).stageUsage.editor.attempted,true);
+      if(failure==='editor-network'){assert.equal(job.usage_reported,0);assert.equal(job.input_tokens,null);}
+    }assert.equal(fetchCount,6);assert.equal(budget().attempts,6);
+  });
+  await check('editor reservation failure never calls editor or publishes draft',async()=>{
+    enableEditor();values.MODEL_TOTAL_REQUEST_LIMIT='2';const out=await submit(await session(),input());assert.equal(out.data.kind,'unavailable');assert.equal(fetchCount,2);assert.equal(editorFetchCount,0);
+    const job=database.prepare('select * from generation_jobs').get();assert.equal(job.failure_code,'editor_budget');assert.equal(job.input_tokens,1100);assert.equal(JSON.parse(job.diagnostics_json).stageUsage.editor.attempted,false);assert.equal(budget().attempts,2);
+  });
+  await check('concurrent editor replay is pinned and never duplicates the third paid call',async()=>{
+    enableEditor();mode='editor-hold';const user=await session(),body=input();const ready=new Promise(resolve=>{entered=resolve;});const owner=submit(user,body);await ready;
+    assert.equal((await submit(user,body)).status,202);assert.equal(editorFetchCount,1);assert.equal(budget().attempts,3);release();const done=await owner;assert.equal(done.data.kind,'generated');assert.deepEqual((await submit(user,body)).data,done.data);assert.equal(fetchCount,3);
+  });
+  await check('expanded limits preserve exhausted historical counters and add actual new calls',async()=>{
+    enableEditor();database.prepare('insert into generation_budget values(?,?,?,?,?)').run('private-source-grounded-trial',20,5000000,new Date().toISOString().slice(0,10),20);
+    const out=await submit(await session(),input());assert.equal(out.data.kind,'generated');assert.equal(budget().attempts,23);assert.equal(budget().day_attempts,23);assert.ok(budget().reserved_micro_cny>5000000);assert.equal(fetchCount,3);
+  });
+  await check('editor profile changes invalidate cache but exact UUID replay remains immutable',async()=>{
+    enableEditor();const user=await session(),body=input();const first=await submit(user,body);values.MODEL_EDITOR_MAX_TOKENS='7000';assert.deepEqual((await submit(user,body)).data,first.data);assert.equal(fetchCount,3);
+    assert.equal((await submit(user,input())).data.kind,'generated');assert.equal(fetchCount,6);
+  });
+  await check('stage bounds and unknown-price alias require explicit finite configuration',async()=>{
+    enableEditor();const active=routes.generation.liveConfigFrom(values);assert.equal(active.stages.editor.timeoutMs,120000);assert.equal(active.stages.editor.maxTokens,8192);
+    for(const override of [{MODEL_EDITOR_TIMEOUT_MS:'120001'},{MODEL_EDITOR_MAX_TOKENS:'8193'},{MODEL_EDITOR_INPUT_CNY_PER_MILLION:'NaN'},{MODEL_EDITOR_JSON_OBJECT:'yes'},{SOURCE_EDITOR_ENABLED:'yes'}])assert.throws(()=>routes.generation.liveConfigFrom({...values,...override}));
+    const missing={...values};delete missing.MODEL_EDITOR_INPUT_CNY_PER_MILLION;delete missing.MODEL_EDITOR_OUTPUT_CNY_PER_MILLION;assert.throws(()=>routes.generation.liveConfigFrom(missing));
+  });
+  await check('oversized raw draft is bounded before editing',async()=>{
+    enableEditor();mode='editor-large-draft';const out=await submit(await session(),input());assert.equal(out.data.kind,'unavailable');assert.equal(fetchCount,2);assert.equal(editorFetchCount,0);assert.equal(database.prepare('select failure_code from generation_jobs').get().failure_code,'editor_draft_limit');
+  });
+  await check('missing editor usage is unknown in aggregate and survives saved history without diagnostic leakage',async()=>{
+    enableEditor();mode='editor-unknown';const user=await session(),out=await submit(user,input());assert.equal(out.data.kind,'generated');const job=database.prepare('select * from generation_jobs').get();assert.equal(job.input_tokens,null);assert.equal(job.output_tokens,null);assert.equal(job.usage_reported,0);assert.equal(JSON.parse(job.diagnostics_json).stageUsage.editor.usage.reported,false);assert.doesNotMatch(JSON.stringify((await history(user)).data),/stageUsage|rawDraft|profiles/);
+  });
+
+  await check('explicit new submission retries a transient failure without changing old results or reservations',async()=>{
+    enableEditor();mode='network';const user=await session(),failedBody=input();const failed=await submit(user,failedBody);
+    assert.equal(failed.data.kind,'unavailable');assert.equal(fetchCount,2);const before=database.prepare('select * from generation_jobs').get();const oldReserve=budget().reserved_micro_cny;
+    mode='valid';assert.deepEqual((await submit(user,failedBody)).data,failed.data);assert.equal(fetchCount,2);
+    const retryBody=input();const success=await submit(user,retryBody);assert.equal(success.data.kind,'generated');assert.equal(fetchCount,5);assert.equal(budget().attempts,5);assert.ok(budget().reserved_micro_cny>oldReserve);
+    assert.deepEqual(database.prepare('select * from generation_jobs where id=?').get(before.id),before);
+    assert.equal(database.prepare('select count(*) as n from generation_jobs').get().n,2);
+    assert.deepEqual((await submit(user,retryBody)).data,success.data);assert.deepEqual((await submit(user,failedBody)).data,failed.data);assert.equal(fetchCount,5);
+    const loaded=await history(user);assert.equal(loaded.data.results.length,2);assert.equal(loaded.data.results.find(row=>row.id===failed.data.id).kind,'unavailable');assert.equal(loaded.data.results.find(row=>row.id===success.data.id).kind,'generated');
+  });
+  await check('same retry UUID and polling share one in-flight retry job',async()=>{
+    enableEditor();mode='plan-network';const user=await session();await submit(user,input());assert.equal(fetchCount,1);
+    mode='editor-hold';const body=input();const ready=new Promise(resolve=>{entered=resolve;});const owner=submit(user,body);await ready;
+    const duplicates=await Promise.all([submit(user,body),submit(user,body)]);assert.ok(duplicates.every(r=>r.status===202));assert.equal(fetchCount,4);assert.equal(editorFetchCount,1);
+    release();const done=await owner;assert.equal(done.data.kind,'generated');assert.deepEqual((await submit(user,body)).data,done.data);assert.equal(fetchCount,4);assert.equal(budget().attempts,4);
+  });
+  await check('different initial submission IDs share processing base then reuse successful base',async()=>{
+    enableEditor();mode='editor-hold';const user=await session(),a=input(),b=input();const ready=new Promise(resolve=>{entered=resolve;});const owner=submit(user,a);await ready;
+    assert.equal((await submit(user,b)).status,202);assert.equal(fetchCount,3);release();const done=await owner;assert.equal(done.data.kind,'generated');
+    assert.equal((await submit(user,b)).data.kind,'generated');const cached=await submit(user,input());assert.equal(cached.data.kind,'generated');assert.equal(cached.data.generation.cached,true);assert.equal(fetchCount,3);assert.equal(budget().attempts,3);assert.equal(database.prepare('select count(*) as n from generation_jobs').get().n,1);
+  });
+  await check('legacy direct generation without submission ID retains terminal failure without retry',async()=>{
+    mode='network';const user=await session(),body=input();await submit(user,body);assert.equal(fetchCount,2);
+    const sessionId=database.prepare('select id from sessions where csrf_token=?').get(user.csrf).id;mode='valid';const direct=await routes.generation.resolveGeneration({sessionId,question:body.question});assert.equal(direct.kind,'unavailable');assert.equal(fetchCount,2);assert.equal(budget().attempts,2);
+  });
 } finally {
   globalThis.fetch=originalFetch;
-  report.passed=report.checks.length===40&&report.checks.every(c=>c.passed);
+  report.passed=report.checks.length===54&&report.checks.every(c=>c.passed);
   await writeReport('offline-backend-report.json', report);
   await rm(temp,{recursive:true,force:true});database?.close();
   console.log(JSON.stringify({passed:report.passed,checks:report.checks.length,networkCalls:0}));

@@ -38,6 +38,7 @@ export type GenerationTimings = {
   retrieval: GenerationStageTiming;
   writer: GenerationStageTiming;
   reviewer: GenerationStageTiming;
+  editor?: GenerationStageTiming;
   totalMs: number | null;
 };
 export type PilotResult = {
